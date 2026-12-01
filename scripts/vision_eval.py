@@ -24,8 +24,16 @@ Recipes, in order of preference:
   3. otherwise the pruning is re-run with the group's code and calibration (always the case for 2:4, whose masks
      are not in the JSON).
 Output: results/vision/<model>/<tag>.json (results/vision_c4/ for --calib c4): scores, per-category scores, timing,
-per-question records.
+per-question records. TextVQA also records `contains` (VQA accuracy with containment instead of equality: the right
+text in any phrasing) and `short` (four words or fewer), which separate reading from the short-answer format.
 Existing outputs are skipped, so an interrupted run resumes.
+
+Text-only recovery (does it bring vision back?): a config <setting>+<run> loads the LoRA adapter that
+scripts/recover.py saved for that run and merges it after pruning, e.g.
+
+    python scripts/vision_eval.py --adapter_root adapters/<model> --configs width_0.2+proportional_4000_kd0.5
+
+--rescore re-scores TextVQA in existing outputs from their stored predictions (no model, no generation).
 """
 import argparse
 import dataclasses
@@ -97,11 +105,15 @@ def load_items(n, seed=0):
                       "category": _text(ex.get("L2-category") or ex.get("l2-category") or ex.get("category")),
                       "image": _rgb(ex["image"]), "prompt": prompt, "answer": _text(ex["answer"]), "letters": letters})
 
+    return items + load_textvqa(n, seed)
+
+
+def load_textvqa(n, seed=0):
+    """TextVQA's subset does not use the shared RNG, so it can be loaded on its own (e.g. by --rescore)."""
+    from datasets import load_dataset
     ds = load_dataset("lmms-lab/textvqa", split="validation", streaming=True).shuffle(seed=seed, buffer_size=1000)
-    for ex in ds.take(n):
-        items.append({"task": "textvqa", "id": f"textvqa/{ex['question_id']}", "category": "all",
-                      "image": _rgb(ex["image"]), "prompt": ex["question"] + SHORT_ANSWER, "answers": ex["answers"]})
-    return items
+    return [{"task": "textvqa", "id": f"textvqa/{ex['question_id']}", "category": "all", "image": _rgb(ex["image"]),
+             "prompt": ex["question"] + SHORT_ANSWER, "answers": ex["answers"]} for ex in ds.take(n)]
 
 
 # ------------------------------------------------------------------------------------------------- scoring
@@ -112,8 +124,8 @@ NUMBERS = {"none": "0", "zero": "0", "one": "1", "two": "2", "three": "3", "four
 
 def vqa_normalize(s):
     s = s.lower().replace("\n", " ").replace("\t", " ").strip()
-    s = re.sub(r"(?<=\d),(?=\d)", "", s)          # 1,000 -> 1000
-    s = re.sub(r"[^\w\s.]|(?<!\d)\.(?!\d)", " ", s)  # drop punctuation, keep decimal points
+    s = re.sub(r"(?<=\d),(?=\d)", "", s)    # 1,000 -> 1000
+    s = re.sub(r"[^\w\s.]|\.(?!\d)", " ", s)  # drop punctuation; a period stays only as a decimal point ("4." -> "4")
     words = [NUMBERS.get(w, w) for w in s.split() if w not in ARTICLES]
     return " ".join(words)
 
@@ -122,6 +134,18 @@ def vqa_accuracy(pred, answers):
     """Standard VQA accuracy, min(1, #annotators who gave this answer / 3)."""
     p = vqa_normalize(pred)
     return min(1.0, sum(vqa_normalize(a) == p for a in answers) / 3)
+
+
+def vqa_contains(pred, answers):
+    """VQA accuracy with containment instead of equality: an annotator's answer counts if it appears in the
+    prediction as whole words. Separates reading (right text, any phrasing) from the short-answer format."""
+    p = f" {vqa_normalize(pred)} "
+    return min(1.0, sum(bool(a) and f" {a} " in p for a in map(vqa_normalize, answers)) / 3)
+
+
+def textvqa_fields(pred, answers):
+    return {"score": vqa_accuracy(pred, answers), "contains": vqa_contains(pred, answers),
+            "short": len(pred.split()) <= 4}
 
 
 def first_token_ids(tok, words):
@@ -165,7 +189,8 @@ def score_item(model, processor, tok, it, ids, dtype, max_new_tokens):
     if it["task"] == "textvqa":
         out = model.generate(**inputs, max_new_tokens=max_new_tokens, do_sample=False)
         pred = tok.decode(out[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True).strip().split("\n")[0]
-        return {"pred": pred, "score": vqa_accuracy(pred, it["answers"]), "format_ok": bool(pred)}
+        return {"pred": pred, **textvqa_fields(pred, it["answers"]), "format_ok": bool(pred),
+                "answers": list(it["answers"])}
     logits = model(**inputs, use_cache=False).logits[0, -1].float()
     classes = ids["pope"] if it["task"] == "pope" else {L: ids["mmbench"][L] for L in it["letters"]}
     best = {c: logits[v].max().item() if v else float("-inf") for c, v in classes.items()}
@@ -224,6 +249,63 @@ def apply_config(model, tok, name, cfg, args, calib_cache):
     return "re-pruned"
 
 
+def apply_adapter(model, args, base, run):
+    """Text-only LoRA recovery (scripts/recover.py) on top of the pruned model: load the adapter and merge it."""
+    from kdcore.recovery.train import load_recovered
+    root = Path(args.adapter_root) if args.adapter_root else \
+        ROOT / "checkpoints" / "recovered" / args.model.replace("/", "__")
+    adapter = root / base / run
+    if not (adapter / "adapter_config.json").exists():
+        raise FileNotFoundError(f"no LoRA adapter in {adapter}")
+    recipe = None
+    if base == "24":  # the merged update is dense; recover.py re-applies the 2:4 masks, which need the .pt recipe
+        if not (args.recipes_dir and (Path(args.recipes_dir) / "24.pt").exists()):
+            raise FileNotFoundError("2:4 + LoRA needs --recipes_dir with 24.pt to re-apply the masks")
+        recipe = torch.load(Path(args.recipes_dir) / "24.pt", weights_only=False)
+    return load_recovered(model, str(adapter), recipe)
+
+
+def summarize(records, tasks, t_task=None, old=None):
+    scores = {}
+    for task in tasks:
+        rs = [r for r in records if r["task"] == task]
+        if not rs:
+            continue
+        cats = sorted({r["category"] for r in rs})
+        s = {"acc": round(sum(r["score"] for r in rs) / len(rs), 4), "n": len(rs),
+             "format_ok": round(sum(r["format_ok"] for r in rs) / len(rs), 4),
+             "s_per_item": round(t_task[task] / len(rs), 3) if t_task else (old or {}).get(task, {}).get("s_per_item"),
+             "by_category": {c: round(sum(r["score"] for r in rs if r["category"] == c) /
+                                      sum(r["category"] == c for r in rs), 4) for c in cats}}
+        if task == "textvqa" and all("contains" in r for r in rs):
+            s["contains"] = round(sum(r["contains"] for r in rs) / len(rs), 4)
+            s["short"] = round(sum(r["short"] for r in rs) / len(rs), 4)
+        scores[task] = s
+    return scores
+
+
+def rescore(args, out_dir):
+    """Re-score TextVQA in existing outputs from their stored predictions (current normalization, plus the
+    contains / short fields); gold answers are read again from the dataset. No model is loaded."""
+    answers = {it["id"]: it["answers"] for it in load_textvqa(args.n)}
+    for path in sorted(out_dir.glob("*.json")):
+        row = json.loads(path.read_text(encoding="utf-8"))
+        if "items" not in row:
+            continue
+        n_changed = 0
+        for r in row["items"]:
+            if r["task"] == "textvqa" and r["id"] in answers:
+                old = r["score"]
+                r.update(textvqa_fields(r["pred"], answers[r["id"]]), answers=list(answers[r["id"]]))
+                n_changed += r["score"] != old
+        row["scores"] = summarize(row["items"], TASKS, old=row.get("scores"))
+        row["rescored"] = time.strftime("%Y-%m-%d")
+        path.write_text(json.dumps(row, indent=1, ensure_ascii=False), encoding="utf-8")
+        tv = row["scores"].get("textvqa", {})
+        log(f"{path.name}: {n_changed} TextVQA scores changed; acc {tv.get('acc')}, contains {tv.get('contains')}, "
+            f"short {tv.get('short')}")
+
+
 # ------------------------------------------------------------------------------------------------- main
 def main():
     p = argparse.ArgumentParser()
@@ -240,6 +322,11 @@ def main():
     p.add_argument("--wiki_segments", type=int, default=8, help="same as prune_all.py; 0 skips the check")
     p.add_argument("--calib", default=DEFAULT_CALIB, choices=["chat", "c4"], help="calibration used for pruning")
     p.add_argument("--out_dir", default=None, help="default: results/vision (results/vision_c4 for --calib c4)")
+    p.add_argument("--adapter_root", default=None,
+                   help="LoRA adapters from recover.py, as <setting>/<run>/ (default checkpoints/recovered/<model>/); "
+                        "select one with a config <setting>+<run>, e.g. width_0.2+proportional_4000_kd0.5")
+    p.add_argument("--rescore", action="store_true",
+                   help="only re-score TextVQA in the existing outputs from their stored predictions")
     p.add_argument("--overwrite", action="store_true")
     args = p.parse_args()
 
@@ -252,6 +339,8 @@ def main():
     dtype = getattr(torch, args.dtype)
     out_dir = Path(args.out_dir or ROOT / "results" / f"vision{suffix(args.calib)}") / args.model.replace("/", "__")
     out_dir.mkdir(parents=True, exist_ok=True)
+    if args.rescore:
+        return rescore(args, out_dir)
     todo = [c for c in args.configs if args.overwrite or not (out_dir / f"{c}.json").exists()]
     log(f"model {args.model} | {args.dtype} on {args.device} | calib {args.calib} | {args.n} per task | to do: {todo}")
     if not todo:
@@ -270,9 +359,15 @@ def main():
         t0 = time.time()
         model, tok = load_model(args.model, dtype=dtype, device=args.device)
         processor.tokenizer = tok  # the group's tokenizer (Mistral regex fix); same vocabulary
-        source = apply_config(model, tok, args.model, cfg, args, calib_cache)
+        base, _, run = cfg.partition("+")
+        source = apply_config(model, tok, args.model, base, args, calib_cache)
+        if run:
+            model = apply_adapter(model, args, base, run)
+            source += "+lora"
         row = {"model": args.model, "config": cfg, "calib": args.calib, "recipe_source": source, "dtype": args.dtype,
                "n_per_task": args.n, "max_image_size": args.max_image_size, **summary(model)}
+        if run:
+            row["recovery"] = {"setting": base, "run": run}
         if args.wiki_segments:
             if wiki is None:
                 wiki = bos_first(wikitext_test(tok, args.wiki_segments), tok)
@@ -298,15 +393,7 @@ def main():
             if (k + 1) % 50 == 0:
                 log(f"  {k + 1}/{len(items)} ({(time.time() - t0) / 60:.1f} min)")
 
-        scores = {}
-        for task in args.tasks:
-            rs = [r for r in records if r["task"] == task]
-            cats = sorted({r["category"] for r in rs})
-            scores[task] = {"acc": round(sum(r["score"] for r in rs) / len(rs), 4), "n": len(rs),
-                            "format_ok": round(sum(r["format_ok"] for r in rs) / len(rs), 4),
-                            "s_per_item": round(t_task[task] / len(rs), 3),
-                            "by_category": {c: round(sum(r["score"] for r in rs if r["category"] == c) /
-                                                     sum(r["category"] == c for r in rs), 4) for c in cats}}
+        scores = summarize(records, args.tasks, t_task)
         row.update(scores=scores, minutes=round((time.time() - t0) / 60, 1), items=records)
         (out_dir / f"{cfg}.json").write_text(json.dumps(row, indent=1, ensure_ascii=False), encoding="utf-8")
         log(f"[{cfg}] " + "  ".join(f"{t} {s['acc']:.3f}" for t, s in scores.items()) + f"  ({row['minutes']} min)")
