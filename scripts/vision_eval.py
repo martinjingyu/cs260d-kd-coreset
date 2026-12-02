@@ -364,6 +364,12 @@ def main():
         if run:
             model = apply_adapter(model, args, base, run)
             source += "+lora"
+        gc.collect()
+        torch.cuda.empty_cache()  # pruning and the LoRA merge leave freed blocks behind; return them before evaluating
+        if torch.cuda.is_available():
+            log("  GPU memory in use: " + ", ".join(
+                f"cuda:{d} {torch.cuda.memory_allocated(d) / 2**30:.1f}/{torch.cuda.mem_get_info(d)[1] / 2**30:.1f} GiB"
+                for d in range(torch.cuda.device_count())))
         row = {"model": args.model, "config": cfg, "calib": args.calib, "recipe_source": source, "dtype": args.dtype,
                "n_per_task": args.n, "max_image_size": args.max_image_size, **summary(model)}
         if run:
@@ -371,9 +377,14 @@ def main():
         if args.wiki_segments:
             if wiki is None:
                 wiki = bos_first(wikitext_test(tok, args.wiki_segments), tok)
-            row["ppl_wikitext"] = round(perplexity(model, wiki, model_device(model)), 3)
+            try:
+                row["ppl_wikitext"] = round(perplexity(model, wiki, model_device(model)), 3)
+            except torch.OutOfMemoryError:  # the check is a sanity check; never lose the vision run over it
+                log("  WARNING: out of memory in the perplexity check; skipped it")
+                gc.collect()
+                torch.cuda.empty_cache()
             ref = (pruning_json(args.model, cfg, args.calib) or {}).get("ppl_wikitext")
-            if ref:
+            if ref and row.get("ppl_wikitext"):
                 row["ppl_wikitext_ref"] = ref
                 if abs(row["ppl_wikitext"] / ref - 1) > 0.05:
                     log(f"  WARNING: perplexity {row['ppl_wikitext']} vs the group's {ref}: the dtype or the "
