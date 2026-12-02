@@ -19,7 +19,7 @@ CS 260D (UCLA, Fall 2026) course project on pruning LLMs and recovering them wit
   - **Recovery without an online teacher.** The dense model answers prompts offline; we store the answers plus the top-20 token probabilities. The pruned student is then trained with bf16 LoRA (no QLoRA: 4-bit quantization would add its own damage). Teacher and student never share the GPU. Prompts: `data/recovery_pool.jsonl` (55k, train splits, same 7 capabilities as the suite, 13-gram decontaminated).
   - **Recovery candidates.** Pruning takes minutes, recovery hours, so only two settings per model are recovered: accuracy-first (most compressed setting keeping ~90% of the dense score) and speed-first (depth or 2:4). Budgets 1k / 2k / 4k from 1,000 teacher prompts per capability (3,000 took ~20 GPU-hours for 6 models); allocation rules compared on two models.
   - **Damage-aware data allocation.** Compare uniform, damage-proportional, highest-damage and damage-weighted coverage.
-  - **Vision extension (§2.6, owned by Yidian Chen).** Pruning effects on the vision of Gemma 4 / Ministral 3: language model vs. vision encoder vs. visual-token pruning, and whether text-only recovery brings vision back.
+  - **Vision extension (§2.6, owned by Yidian Chen).** What pruning the language model does to the vision of Ministral 3 3B / 8B (POPE, MMBench, TextVQA, 300 each; kept as in the text study), and whether text-only recovery brings vision back. Runs on Kaggle (2x T4, float16); results in `results/vision/`, write-up in `docs/vision.md`. Vision-encoder and visual-token pruning and Gemma 4 were not run.
 - **Models.** The single source of truth is `kdcore/models.py`.
   - **Pruned (6):** `PRUNED_MODELS`.
     - Qwen3: 1.7B, 8B
@@ -32,7 +32,8 @@ CS 260D (UCLA, Fall 2026) course project on pruning LLMs and recovering them wit
 - **Deadlines.** One-page summary to Bruinlearn on Nov 30, 2026. Final report on Dec 11, 2026.
 
 ## Code layout
-Design docs: `docs/damage_map.md` (pruning + evaluation), `docs/recovery.md` (teacher, LoRA, allocation).
+Design docs: `docs/damage_map.md` (pruning + evaluation), `docs/recovery.md` (teacher, LoRA, allocation), `docs/vision.md`
+(vision extension: setup, results, how to reproduce).
 ```
 kdcore/   models.py (PRUNED / REFERENCE / DROPPED_MODELS), data.py (C4 pool / WikiText-2), evaluate.py (perplexity),
           select.py (selection methods)
@@ -116,5 +117,5 @@ Pruning implementation notes:
 - [x] Qwen3-8B recipe experiments at 4k: width 20% (0.85), 3 epochs (0.78), LoRA r64 (0.77)
 - [x] Depth 10% recovery at 1k / 2k / 4k for all 6 (recovers 26-52% of the loss vs. 10-31% for width)
 - [ ] Allocation-rule comparison on two models
-- [ ] Vision extension (Yidian Chen)
+- [x] Vision extension (Yidian Chen): 3B and 8B vision damage maps, text-only recovery -> vision (`docs/vision.md`); image-text calibration running
 - [ ] Recovery curves, analysis, final report (Dec 11)
