@@ -52,7 +52,7 @@ sys.path.insert(0, str(ROOT))
 from kdcore.data import wikitext_test  # noqa: E402
 from kdcore.evaluate import perplexity  # noqa: E402
 from kdcore.pruning import bos_first, depth, load_model, semistructured, width  # noqa: E402
-from kdcore.pruning.arch import live_layers, mlp_projections, model_device  # noqa: E402
+from kdcore.pruning.arch import block_linears, live_layers, mlp_projections, model_device  # noqa: E402
 from kdcore.pruning.calibration import get_calibration  # noqa: E402
 from kdcore.pruning.recipe import DEFAULT_CALIB, GRID, apply_recipe, channels_from_b64, tag  # noqa: E402
 from kdcore.pruning.stats import summary  # noqa: E402
@@ -200,6 +200,77 @@ def score_item(model, processor, tok, it, ids, dtype, max_new_tokens):
             "format_ok": any(top in v for v in classes.values())}  # would greedy decoding even answer in format?
 
 
+# --------------------------------------------------------------------------------------- image calibration
+CAPTION = "Describe this image in one or two sentences."
+
+
+@torch.no_grad()
+def image_calibration(model, processor, n=128, seed=0, max_new_tokens=96):
+    """Image-text calibration, the image analogue of the group's chat calibration: Flickr30k photos (disjoint from
+    the COCO, MMBench and TextVQA evaluation images) with a caption request in the chat template, answered by the
+    dense model itself. Returns processor-input dicts (CPU) for run_calibration_any. Call on the dense model."""
+    from datasets import load_dataset
+    ds = load_dataset("lmms-lab/flickr30k", split="test", streaming=True).shuffle(seed=seed, buffer_size=1000)
+    device, dtype = model_device(model), next(model.parameters()).dtype
+    messages = [{"role": "user", "content": [{"type": "image"}, {"type": "text", "text": CAPTION}]}]
+    prompt = processor.apply_chat_template(messages, add_generation_prompt=True, tokenize=False)
+    items = []
+    for ex in ds.take(n):
+        img = _rgb(ex["image"])
+        inputs = encode(processor, img, CAPTION, device, dtype)
+        out = model.generate(**inputs, max_new_tokens=max_new_tokens, do_sample=False)
+        answer = processor.tokenizer.decode(out[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True).strip()
+        full = processor(text=prompt + answer, images=[img], return_tensors="pt")
+        items.append({k: v for k, v in full.items() if torch.is_tensor(v)})
+    return items
+
+
+@torch.no_grad()
+def run_calibration_any(model, calib):
+    """kdcore's run_calibration, also accepting processor-input dicts (image + text) as calibration items."""
+    device, dtype = model_device(model), next(model.parameters()).dtype
+    for x in calib:
+        if isinstance(x, dict):
+            model(**{k: v.to(device, dtype) if v.is_floating_point() else v.to(device) for k, v in x.items()},
+                  use_cache=False)
+        else:
+            model(input_ids=x[None].to(device), use_cache=False)
+
+
+width.run_calibration = run_calibration_any  # width.channel_stats streams calibration through this name
+
+
+def get_calib(model, tok, args, n):
+    """Calibration for --calib: the group's sources, or "image" (cached in checkpoints/calib/ like chat)."""
+    if args.calib != "image":
+        return get_calibration(model, tok, source=args.calib, n=n)
+    path = ROOT / "checkpoints" / "calib" / f"{args.model.replace('/', '__')}_image_{n}.pt"
+    if path.exists():
+        return torch.load(path, weights_only=False)
+    calib = image_calibration(model, args.processor, n=n)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    torch.save(calib, path)
+    return calib
+
+
+@torch.no_grad()
+def semi_prune_cpu(model, calib, n=2, m=4):
+    """2:4 pruning as kdcore.pruning.semistructured.prune (Wanda scores, n of every m inputs), with the masks
+    computed on the CPU. Fallback for the 8B model split over two GPUs, where the GPU version hit an illegal memory
+    access."""
+    linears = {(i, name): lin for i, l in live_layers(model) for name, lin in block_linears(l)
+               if lin.in_features % m == 0}
+    norms = semistructured.input_norms(model, calib, linears)
+    for key, lin in linears.items():
+        if key not in norms:
+            continue
+        W = lin.weight.data
+        score = (W.float().cpu().abs() * norms[key].float().cpu()[None, :]).view(W.shape[0], -1, m)
+        mask = torch.zeros_like(score, dtype=torch.bool).scatter_(-1, score.topk(n, dim=-1).indices, True)
+        W.mul_(mask.view(W.shape).to(W.device, W.dtype))
+    torch.cuda.synchronize() if torch.cuda.is_available() else None
+
+
 # ------------------------------------------------------------------------------------------------- recipes
 def suffix(calib):
     return "" if calib == DEFAULT_CALIB else f"_{calib}"
@@ -214,16 +285,21 @@ def apply_config(model, tok, name, cfg, args, calib_cache):
     """Prune `model` in place like the group's recipe `cfg` (e.g. width_0.2, depth_0.1, 24). Returns the source used."""
     if cfg == "dense":
         return "dense"
+    method, target = next((m, t) for m, t in GRID if tag(m, t) == cfg)
+    if args.calib == "image":  # the recipes and JSON copies are all chat-calibrated: prune here
+        if method != "width":
+            raise ValueError("--calib image is implemented for width pruning only")
+        width.prune(model, get_calib(model, tok, args, args.n_image_calib), target=target)
+        return "re-pruned"
     if args.recipes_dir and (Path(args.recipes_dir) / f"{cfg}.pt").exists():
         apply_recipe(model, torch.load(Path(args.recipes_dir) / f"{cfg}.pt", weights_only=False))
         return "pt"
-    method, target = next((m, t) for m, t in GRID if tag(m, t) == cfg)
     js = pruning_json(name, cfg, args.calib)
 
     def calib():  # always called while the model is still dense (chat calibration needs the dense model)
         n = (js or {}).get("n_calib", 64)
         if n not in calib_cache:
-            calib_cache[n] = get_calibration(model, tok, source=args.calib, n=n)
+            calib_cache[n] = get_calib(model, tok, args, n)
         return calib_cache[n]
 
     if method == "depth" and js and "removed_layers" in js:
@@ -245,7 +321,7 @@ def apply_config(model, tok, name, cfg, args, calib_cache):
     elif method == "depth":
         depth.prune(model, calib(), target=target)
     else:
-        semistructured.prune(model, calib(), n=2, m=4)
+        (semi_prune_cpu if args.semi_cpu else semistructured.prune)(model, calib(), n=2, m=4)
     return "re-pruned"
 
 
@@ -306,6 +382,24 @@ def rescore(args, out_dir):
             f"short {tv.get('short')}")
 
 
+def text_eval(model, tok, args, cfg, source, text_dir):
+    """The group's 1,000-question text suite on this pruned model, in run_eval.py's format, so text and vision kept
+    come from the same GPU and dtype (the group's results/eval/ runs are bf16 on a 4090)."""
+    from kdcore.eval.runner import evaluate_suite, summarize as summarize_text
+    from kdcore.eval.suite import load_suite
+    t0 = time.time()
+    suite = load_suite()
+    results = evaluate_suite(model, tok, suite, batch_size=None if torch.cuda.is_available() else 4, log=log)
+    summ = summarize_text(suite, results)
+    method, target = ("dense", None) if cfg == "dense" else next((m, t) for m, t in GRID if tag(m, t) == cfg)
+    text_dir.mkdir(parents=True, exist_ok=True)
+    (text_dir / f"{cfg}.json").write_text(json.dumps(
+        {"model": args.model, "method": method, "target": target, "calib": args.calib, "weights": args.dtype,
+         "recipe_source": source, "size": summary(model), "minutes": round((time.time() - t0) / 60, 1),
+         "summary": summ, "items": results}, indent=1, ensure_ascii=False), encoding="utf-8")
+    log(f"[{cfg}] text suite: overall {summ['overall']['all']['acc']:.3f} ({(time.time() - t0) / 60:.1f} min)")
+
+
 # ------------------------------------------------------------------------------------------------- main
 def main():
     p = argparse.ArgumentParser()
@@ -320,7 +414,12 @@ def main():
     p.add_argument("--max_new_tokens", type=int, default=16)
     p.add_argument("--recipes_dir", default=None, help="folder with prune_all.py recipes (<tag>.pt)")
     p.add_argument("--wiki_segments", type=int, default=8, help="same as prune_all.py; 0 skips the check")
-    p.add_argument("--calib", default=DEFAULT_CALIB, choices=["chat", "c4"], help="calibration used for pruning")
+    p.add_argument("--calib", default=DEFAULT_CALIB, choices=["chat", "c4", "image"],
+                   help="calibration used for pruning; image: Flickr30k captions by the dense model (width only)")
+    p.add_argument("--n_image_calib", type=int, default=128, help="image-text calibration items (about 300 tokens each)")
+    p.add_argument("--semi_cpu", action="store_true", help="2:4: compute the masks on the CPU (multi-GPU fallback)")
+    p.add_argument("--text_eval", action="store_true",
+                   help="also score the 1,000-question text suite on the same GPU and dtype -> results/eval_t4<calib>/")
     p.add_argument("--out_dir", default=None, help="default: results/vision (results/vision_c4 for --calib c4)")
     p.add_argument("--adapter_root", default=None,
                    help="LoRA adapters from recover.py, as <setting>/<run>/ (default checkpoints/recovered/<model>/); "
@@ -341,7 +440,15 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     if args.rescore:
         return rescore(args, out_dir)
-    todo = [c for c in args.configs if args.overwrite or not (out_dir / f"{c}.json").exists()]
+    text_dir = ROOT / "results" / f"eval_t4{suffix(args.calib)}" / args.model.replace("/", "__")
+
+    def need_vision(c):
+        return args.overwrite or not (out_dir / f"{c}.json").exists()
+
+    def need_text(c):  # recovered runs have their text scores in results/recovery/
+        return args.text_eval and "+" not in c and (args.overwrite or not (text_dir / f"{c}.json").exists())
+
+    todo = [c for c in args.configs if need_vision(c) or need_text(c)]
     log(f"model {args.model} | {args.dtype} on {args.device} | calib {args.calib} | {args.n} per task | to do: {todo}")
     if not todo:
         return
@@ -349,6 +456,7 @@ def main():
     from transformers import AutoProcessor
     processor = AutoProcessor.from_pretrained(args.model)
     cap_image_size(processor, args.max_image_size)
+    args.processor = processor  # image calibration needs it
 
     t0 = time.time()
     items = [it for it in load_items(args.n) if it["task"] in args.tasks]
@@ -374,6 +482,13 @@ def main():
                "n_per_task": args.n, "max_image_size": args.max_image_size, **summary(model)}
         if run:
             row["recovery"] = {"setting": base, "run": run}
+        if need_text(cfg):
+            text_eval(model, tok, args, cfg, source, text_dir)
+        if not need_vision(cfg):
+            del model
+            gc.collect()
+            torch.cuda.empty_cache()
+            continue
         if args.wiki_segments:
             if wiki is None:
                 wiki = bos_first(wikitext_test(tok, args.wiki_segments), tok)
