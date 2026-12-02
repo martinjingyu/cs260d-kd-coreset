@@ -45,7 +45,9 @@
    "s_per_item": 2.055,
    "by_category": {
     "all": 0.1089
-   }
+   },
+   "contains": 0.3156,
+   "short": 0.3033
   }
  },
  "minutes": 25.9,
@@ -4856,7 +4858,21 @@
    "category": "all",
    "pred": "The letter is addressed to Senator Mike Lee from Washington, DC.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "601 e street nw washington, dc, 20049",
+    "washington dc",
+    "washington, dc",
+    "601 e street nw washington, dc 20049",
+    "601 e street nw, washington, dc 20049",
+    "washington, dc",
+    "washington dc",
+    "washington dc",
+    "washington dc",
+    "washington, dc"
+   ]
   },
   {
    "id": "textvqa/36275",
@@ -4864,7 +4880,21 @@
    "category": "all",
    "pred": "Corinne Lepage",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "corinne lepage",
+    "corinne lepage",
+    "corinne lepage",
+    "corinne lepage",
+    "corinne lepage",
+    "corrine lepage",
+    "corinne lepage",
+    "corinne lepage",
+    "corinne lepage",
+    "connne lepage"
+   ]
   },
   {
    "id": "textvqa/36291",
@@ -4872,7 +4902,21 @@
    "category": "all",
    "pred": "Nintendo Wii",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "nintendo ",
+    "wii",
+    "wii",
+    "nintendo",
+    "wii",
+    "wii",
+    "nintendo",
+    "nintendo ",
+    "wii",
+    "wii"
+   ]
   },
   {
    "id": "textvqa/34664",
@@ -4880,7 +4924,21 @@
    "category": "all",
    "pred": "1855",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "1855",
+    "1855",
+    "1855",
+    "1855",
+    "1855",
+    "1855",
+    "1855",
+    "1805",
+    "1855",
+    "1855"
+   ]
   },
   {
    "id": "textvqa/34813",
@@ -4888,7 +4946,21 @@
    "category": "all",
    "pred": "The brand is a laptop.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo"
+   ]
   },
   {
    "id": "textvqa/36483",
@@ -4896,7 +4968,21 @@
    "category": "all",
    "pred": "The van does not have wheels. It is a car. The question is about",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "yebisu",
+    "4",
+    "4",
+    "4",
+    "4"
+   ]
   },
   {
    "id": "textvqa/38086",
@@ -4904,7 +4990,21 @@
    "category": "all",
    "pred": "The image is not a direct answer to the question, but it's a visual",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "edgware road station",
+    "edgware road ",
+    "answering does not require reading text in the image",
+    "models",
+    "road station",
+    "edgware road",
+    "bakerloo line",
+    "edgware road station",
+    "london ",
+    "london"
+   ]
   },
   {
    "id": "textvqa/36559",
@@ -4912,7 +5012,21 @@
    "category": "all",
    "pred": "Zorra Faber",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "zorba the greek",
+    "zobra",
+    "the greek",
+    "zorba the greek",
+    "zorba",
+    "zorba the greek",
+    "zorba the greek",
+    "zorba the greek",
+    "zorba the greek",
+    "zorba"
+   ]
   },
   {
    "id": "textvqa/36387",
@@ -4920,7 +5034,21 @@
    "category": "all",
    "pred": "Ludwig Norrington is not allowed to be mentioned in the image. Instead,",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "swr",
+    "swr",
+    "swr",
+    "swr",
+    "swr",
+    "swr",
+    "swr",
+    "swr",
+    "swr",
+    "swr"
+   ]
   },
   {
    "id": "textvqa/36333",
@@ -4928,7 +5056,21 @@
    "category": "all",
    "pred": "The button that is printed in red is a Dodge panic button. It is a",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "left",
+    "panic",
+    "panic",
+    "panic",
+    "panic",
+    "panic",
+    "panic",
+    "panic",
+    "panic",
+    "panic"
+   ]
   },
   {
    "id": "textvqa/38219",
@@ -4936,7 +5078,21 @@
    "category": "all",
    "pred": "The image is of a car parked in front of a car dealership. The",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "lexus",
+    "lexus",
+    "lexus",
+    "lexus",
+    "lexus",
+    "215 g",
+    "lexus",
+    "lexus",
+    "lexus",
+    "the make of car is lexus."
+   ]
   },
   {
    "id": "textvqa/38210",
@@ -4944,7 +5100,21 @@
    "category": "all",
    "pred": "The question is about a baseball player wearing a baseball cap. The image is of",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "for pirates tickets",
+    "for pirates tickets",
+    "for pirates tickets",
+    "for pirates tickets",
+    "for pirates tickets",
+    "for pirate tickets",
+    "for pirates tickets",
+    "for pirates tickets",
+    "for pirates tickets",
+    "for pirates tickets"
+   ]
   },
   {
    "id": "textvqa/36380",
@@ -4952,7 +5122,21 @@
    "category": "all",
    "pred": "Peggy Sue",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "family fun",
+    "family fun game",
+    "family fun",
+    "the family fun game",
+    "family fun",
+    "family fun",
+    "family fun",
+    "family fun",
+    "the family fun game ",
+    "family fun"
+   ]
   },
   {
    "id": "textvqa/38127",
@@ -4960,7 +5144,21 @@
    "category": "all",
    "pred": "The brand of the drink is Ricola, a brand of energy drinks.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "rio",
+    "rio",
+    "rio",
+    "rio",
+    "rio",
+    "ric",
+    "rio",
+    "rio",
+    "rio",
+    "rio"
+   ]
   },
   {
    "id": "textvqa/38065",
@@ -4968,7 +5166,21 @@
    "category": "all",
    "pred": "The company that made this machine is not available to answer.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "coca-cola",
+    "coca cola",
+    "coca cola",
+    "cocacola",
+    "coca cola",
+    "coco cola",
+    "coca cola",
+    "coca cola",
+    "coca cola ",
+    "coca cola"
+   ]
   },
   {
    "id": "textvqa/38061",
@@ -4976,7 +5188,21 @@
    "category": "all",
    "pred": "The image shows a wristwatch with a digital display. The number 8:",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "12",
+    "12",
+    "12",
+    "12",
+    "12",
+    "11:44",
+    "12",
+    "12",
+    "12",
+    "12"
+   ]
   },
   {
    "id": "textvqa/38017",
@@ -4984,7 +5210,21 @@
    "category": "all",
    "pred": "Apple",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "macbook",
+    "apple macbook",
+    "mac",
+    "macbook",
+    "macbook",
+    "macbook",
+    "macbook",
+    "macbook",
+    "macbook",
+    "apple macbook"
+   ]
   },
   {
    "id": "textvqa/36270",
@@ -4992,7 +5232,21 @@
    "category": "all",
    "pred": "Bienvenue means welcome in a friendly manner. It means that you are welcome to",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "welcome",
+    "welcome",
+    "welcome",
+    "welcome",
+    "welcome",
+    "rail canada",
+    "welcome",
+    "beer",
+    "welcome",
+    "answering does not require reading text in the image"
+   ]
   },
   {
    "id": "textvqa/36451",
@@ -5000,7 +5254,21 @@
    "category": "all",
    "pred": "M&L Bank",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "m & i",
+    "korean bank",
+    "m & l",
+    "m&i",
+    "m&l bank",
+    "mn bank",
+    "m&l bank",
+    "m&i",
+    "unanswerable",
+    "m & i"
+   ]
   },
   {
    "id": "textvqa/38116",
@@ -5008,7 +5276,21 @@
    "category": "all",
    "pred": "The United Kingdom",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "unanswerable",
+    "luxembourg ",
+    "letzbuerg",
+    "letzebuerg",
+    "letzebuerg",
+    "unanswerable",
+    "letzebuerg",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable"
+   ]
   },
   {
    "id": "textvqa/38281",
@@ -5016,7 +5298,21 @@
    "category": "all",
    "pred": "Hueber is a brand name.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "cremant d'alsace",
+    "hueber",
+    "cermant d'alsace",
+    "hueber",
+    "cremant d'alsace ",
+    "cremant d'alsace",
+    "hueber",
+    "hueber",
+    "hueber",
+    "hueber"
+   ]
   },
   {
    "id": "textvqa/38306",
@@ -5024,7 +5320,21 @@
    "category": "all",
    "pred": "The image shows a smartphone with a map of Barcelona, Spain, and the city",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "sushi",
+    "sushi",
+    "sushi",
+    "sushi",
+    "sushi",
+    "sushi ",
+    "sushi",
+    "sushi",
+    "sushi",
+    "sushi"
+   ]
   },
   {
    "id": "textvqa/36482",
@@ -5032,7 +5342,21 @@
    "category": "all",
    "pred": "No, he is not on Iguana.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/34836",
@@ -5040,7 +5364,21 @@
    "category": "all",
    "pred": "No, they are not. They are books.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "no",
+    "yes",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no"
+   ]
   },
   {
    "id": "textvqa/38188",
@@ -5048,7 +5386,21 @@
    "category": "all",
    "pred": "The image is from a movie poster for \"Lost in Iran\" from 2",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "in iran",
+    "in iran",
+    "in iran",
+    "iran",
+    "iran",
+    "iran",
+    "iran",
+    "iran",
+    "iran",
+    "iran"
+   ]
   },
   {
    "id": "textvqa/36378",
@@ -5056,7 +5408,21 @@
    "category": "all",
    "pred": "17-27 August",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "17-27 august",
+    "august 17-27",
+    "17-27 august",
+    "17-27 august",
+    "17-27 august",
+    "17-27 august ",
+    "17-27 august",
+    "17-27 august",
+    "17-27 august",
+    "17-27 august"
+   ]
   },
   {
    "id": "textvqa/37961",
@@ -5064,7 +5430,21 @@
    "category": "all",
    "pred": "The image is from the website beckycortino.me",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "14",
+    "14",
+    "akhabara",
+    "14 oz",
+    "14",
+    "14 oz",
+    "14",
+    "14",
+    "14",
+    "14 ounces"
+   ]
   },
   {
    "id": "textvqa/36453",
@@ -5072,7 +5452,21 @@
    "category": "all",
    "pred": "Rackspace",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.6666666666666666,
+   "short": true,
+   "answers": [
+    "fanatical",
+    "fanatical",
+    "cloud",
+    "fanatical",
+    "fanatical",
+    "rackspace",
+    "fanatical support",
+    "fans",
+    "fanatical support",
+    "rackspace"
+   ]
   },
   {
    "id": "textvqa/37972",
@@ -5080,7 +5474,21 @@
    "category": "all",
    "pred": "The image is of a church interior space with wooden pews and stained glass windows",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "catedraleseiglesias.com",
+    "catedralseiglesias.com",
+    "catedraleseiglesias.com",
+    "catedraleseiglesias.com",
+    "catedraleseiglesias.com",
+    "catedralseiglesias.com",
+    "catedraleseiglesias.com",
+    "catedraleseiglesias.com",
+    "catedraleseiglesias.com",
+    "cateredalesiglesias.com"
+   ]
   },
   {
    "id": "textvqa/38187",
@@ -5088,7 +5496,21 @@
    "category": "all",
    "pred": "The question is about the plane wing. The image shows a plane with a large",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix"
+   ]
   },
   {
    "id": "textvqa/36452",
@@ -5096,7 +5518,21 @@
    "category": "all",
    "pred": "I can't see the entire image in detail, but I can confirm that I",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "answering does not require reading text in the image",
+    "3",
+    "answering does not require reading text in the image",
+    "3",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "not a question",
+    "3",
+    "3"
+   ]
   },
   {
    "id": "textvqa/34646",
@@ -5104,7 +5540,21 @@
    "category": "all",
    "pred": "Chase does not exist. The image is of a bottle of vodton.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "chase",
+    "chase",
+    "chase",
+    "chase",
+    "chase",
+    "chase",
+    "chase",
+    "chase",
+    "chase",
+    "chase"
+   ]
   },
   {
    "id": "textvqa/36278",
@@ -5112,7 +5562,21 @@
    "category": "all",
    "pred": "The manufacturer is Acer.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "acer",
+    "acer",
+    "acer",
+    "acer",
+    "acer",
+    "acer",
+    "acer",
+    "acer",
+    "acer",
+    "acer"
+   ]
   },
   {
    "id": "textvqa/37944",
@@ -5120,7 +5584,21 @@
    "category": "all",
    "pred": "The website designed by 16th Avenue",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.3333333333333333,
+   "short": false,
+   "answers": [
+    "sean mcgrath",
+    "sean mcgrath",
+    "sean mcgrath",
+    "sean mcgrath",
+    "sean mcgrath",
+    "16th avenue",
+    "sean mcgrath",
+    "sean mcgrath",
+    "sean mcrath",
+    "sean mcgrath"
+   ]
   },
   {
    "id": "textvqa/34769",
@@ -5128,7 +5606,21 @@
    "category": "all",
    "pred": "I know how to use a typewriter, but I don't know what it",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "jack of hearts",
+    "9 of clubs",
+    "9",
+    "spades",
+    "unanswerable",
+    "queen of hearts",
+    "ace of hearts",
+    "9 of spades",
+    "9",
+    "jack of hearts"
+   ]
   },
   {
    "id": "textvqa/34666",
@@ -5136,7 +5628,21 @@
    "category": "all",
    "pred": "The player is wearing a red jersey with white shorts. The number 19",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "white",
+    "red",
+    "red",
+    "white",
+    "white",
+    "white",
+    "white",
+    "white",
+    "white",
+    "white"
+   ]
   },
   {
    "id": "textvqa/34796",
@@ -5144,7 +5650,21 @@
    "category": "all",
    "pred": "Canada",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "canada",
+    "canada",
+    "canada",
+    "canda",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada"
+   ]
   },
   {
    "id": "textvqa/34870",
@@ -5152,7 +5672,21 @@
    "category": "all",
    "pred": "The image shows a helicopter with the word \"FOX\" on it. FOX",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "hd",
+    "hd",
+    "hd",
+    "hd",
+    "hd",
+    "hd",
+    "hd",
+    "hd",
+    "hd",
+    "hd"
+   ]
   },
   {
    "id": "textvqa/38124",
@@ -5160,7 +5694,21 @@
    "category": "all",
    "pred": "2023",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013"
+   ]
   },
   {
    "id": "textvqa/34660",
@@ -5168,7 +5716,21 @@
    "category": "all",
    "pred": "The question is too vague and does not provide enough information to answer. I need",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "25",
+    "25 paise",
+    "20",
+    "25",
+    "25",
+    "25",
+    "25",
+    "25",
+    "25",
+    "25"
+   ]
   },
   {
    "id": "textvqa/38167",
@@ -5176,7 +5738,21 @@
    "category": "all",
    "pred": "SESSION 1: LASER CUTTING",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "laser cutting",
+    "laser cutting",
+    "creative coders",
+    "laser cutting",
+    "laser cutting",
+    "laser cutting",
+    "laser cutting",
+    "laser cutting",
+    "laser cutting",
+    "laser cutting"
+   ]
   },
   {
    "id": "textvqa/38262",
@@ -5184,7 +5760,21 @@
    "category": "all",
    "pred": "The beans in the image are black beans.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "black beans",
+    "goya",
+    "black beans",
+    "black",
+    "goya",
+    "goya",
+    "goya",
+    "black beans ",
+    "goya",
+    "goya"
+   ]
   },
   {
    "id": "textvqa/36567",
@@ -5192,7 +5782,21 @@
    "category": "all",
    "pred": "The question is about the time shown on the clock, but it's not clear",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "8:05",
+    "8:05",
+    "08:05",
+    "8:06",
+    "8.04,8.07",
+    "8:06",
+    "8:05",
+    "8:05",
+    "8:05",
+    "8:07"
+   ]
   },
   {
    "id": "textvqa/38020",
@@ -5200,7 +5804,21 @@
    "category": "all",
    "pred": "Koeln (Köln) is a German city in the state of Nordrhein",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "kompass",
+    "kompass fur aldenhoven ",
+    "kompass",
+    "kompass",
+    "kompass",
+    "kompass aldenhoven",
+    "kompass fur aldenhoven",
+    "kompass",
+    "kompass",
+    "kompass"
+   ]
   },
   {
    "id": "textvqa/38243",
@@ -5208,7 +5826,21 @@
    "category": "all",
    "pred": "Could you please clarify what you mean? I need to know the time.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "9:12",
+    "9:12",
+    "09",
+    "9:11",
+    "9:12",
+    "yes",
+    "9:11",
+    "9:12",
+    "09:12",
+    "9:12"
+   ]
   },
   {
    "id": "textvqa/38230",
@@ -5216,7 +5848,21 @@
    "category": "all",
    "pred": "The question is about a specific location, but it's not clear what city or",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "\"el capitan\"",
+    "el capitan",
+    "el capitan",
+    "el capitan",
+    "el capitan",
+    "el capitan",
+    "el capitan",
+    "el capitan",
+    "el capitan",
+    "el capitan"
+   ]
   },
   {
    "id": "textvqa/34723",
@@ -5224,7 +5870,21 @@
    "category": "all",
    "pred": "The cups are not a mug. The cups are mugs. The cups are",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "racing",
+    "stars",
+    "answering does not require reading text in the image",
+    "star",
+    "answering does not require reading text in the image",
+    "star",
+    "star",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image"
+   ]
   },
   {
    "id": "textvqa/38290",
@@ -5232,7 +5892,21 @@
    "category": "all",
    "pred": "The clock is not showing the time.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "11:45",
+    "10:45",
+    "11:45",
+    "11:45",
+    "10:45",
+    "10:45",
+    "10:45",
+    "10:45",
+    "10:45",
+    "10:45"
+   ]
   },
   {
    "id": "textvqa/34608",
@@ -5240,7 +5914,21 @@
    "category": "all",
    "pred": "The question is about the time shown on a Rolex watch.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "5:41",
+    "5:41",
+    "8:00",
+    "5:41",
+    "5:40",
+    "5:41",
+    "5:42",
+    "5:41",
+    "8:00",
+    "5:41"
+   ]
   },
   {
    "id": "textvqa/38005",
@@ -5248,7 +5936,21 @@
    "category": "all",
    "pred": "Edgy Magazine",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "edge",
+    "edge",
+    "edge",
+    "edge",
+    "edge",
+    "edge",
+    "legend of the zedla",
+    "edge",
+    "stop",
+    "edge"
+   ]
   },
   {
    "id": "textvqa/34753",
@@ -5256,7 +5958,21 @@
    "category": "all",
    "pred": "The number 39 is on the back of the jersey of the pitcher.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "39",
+    "39",
+    "19",
+    "39",
+    "39",
+    "19",
+    "39",
+    "39",
+    "39",
+    "39"
+   ]
   },
   {
    "id": "textvqa/38309",
@@ -5264,7 +5980,21 @@
    "category": "all",
    "pred": "No, it is not.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "unanswerable",
+    "answering does not require reading text in the image",
+    "yes",
+    "yes",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "tom langley",
+    "yes",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image"
+   ]
   },
   {
    "id": "textvqa/36314",
@@ -5272,7 +6002,21 @@
    "category": "all",
    "pred": "The question is about a microwave, but it's unclear what it's referring to",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "help!",
+    "help!",
+    "help",
+    "help",
+    "help",
+    "help",
+    "help",
+    "help",
+    "help",
+    "help!"
+   ]
   },
   {
    "id": "textvqa/36368",
@@ -5280,7 +6024,21 @@
    "category": "all",
    "pred": "I can't see the image clearly, but I can confirm that the furthest",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "0",
+    "0",
+    "0",
+    "u, i, o, p, n, j, k, l, m",
+    ";",
+    "0",
+    "0",
+    "h",
+    "0",
+    "0"
+   ]
   },
   {
    "id": "textvqa/36391",
@@ -5288,7 +6046,21 @@
    "category": "all",
    "pred": "The time shown is 11:51 AM with the time and date",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "11:51 am",
+    "old chub",
+    "11:51am",
+    "11:51",
+    "11:51 am",
+    "11:51",
+    "11:51",
+    "11:51 am",
+    "11:51 am",
+    "11:51 am"
+   ]
   },
   {
    "id": "textvqa/34864",
@@ -5296,7 +6068,21 @@
    "category": "all",
    "pred": "The image is of a recording from Carnegie Hall. The album cover is from a",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall"
+   ]
   },
   {
    "id": "textvqa/36342",
@@ -5304,7 +6090,21 @@
    "category": "all",
    "pred": "The band \"De Benedictis\" is orbiting in your town.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "the lisa debereditis bana",
+    "tonight",
+    "tonight",
+    "tonight",
+    "tonight",
+    "tonight",
+    "tonight",
+    "tonight",
+    "tonight",
+    "the lisa deberedictis"
+   ]
   },
   {
    "id": "textvqa/36522",
@@ -5312,7 +6112,21 @@
    "category": "all",
    "pred": "Scotland",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland"
+   ]
   },
   {
    "id": "textvqa/38256",
@@ -5320,7 +6134,21 @@
    "category": "all",
    "pred": "The question is about a specific type of technology, but it's not clear from",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "computer",
+    "apricot portable",
+    "apricot portable ",
+    "answering does not require reading text in the image",
+    "apricot portable",
+    "apricot portable technology",
+    "answering does not require reading text in the image",
+    "apricot portable computer",
+    "answering does not require reading text in the image",
+    "apricot portable"
+   ]
   },
   {
    "id": "textvqa/38070",
@@ -5328,7 +6156,21 @@
    "category": "all",
    "pred": "The brand of phone: HTC",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc"
+   ]
   },
   {
    "id": "textvqa/37938",
@@ -5336,7 +6178,21 @@
    "category": "all",
    "pred": "The jersey number 1 is 47. It is not possible to determine",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "white",
+    "white",
+    "white",
+    "white",
+    "7",
+    "white",
+    "white",
+    "white",
+    "blue",
+    "white"
+   ]
   },
   {
    "id": "textvqa/34708",
@@ -5344,7 +6200,21 @@
    "category": "all",
    "pred": "Best Cellars",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "best cellar",
+    "best cellars",
+    "best cellars",
+    "best cellars",
+    "best cellars",
+    "best cellars",
+    "best cellars",
+    "best cellar",
+    "dolphin",
+    "best cellars"
+   ]
   },
   {
    "id": "textvqa/34788",
@@ -5352,7 +6222,21 @@
    "category": "all",
    "pred": "Yes, it does. The image shows a woman with tattoos on her arm",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "yes",
+    "hates you",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/38315",
@@ -5360,7 +6244,21 @@
    "category": "all",
    "pred": "The image is from a character named Hair from Exile, not a real person",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "exile",
+    "exile",
+    "exile",
+    "exile ",
+    "exile",
+    "exile",
+    "exile",
+    "exile",
+    "exile",
+    "exile"
+   ]
   },
   {
    "id": "textvqa/34602",
@@ -5368,7 +6266,21 @@
    "category": "all",
    "pred": "Dakota Digital",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "nous les gosses",
+    "dakota",
+    "clos culombu",
+    "dakota digital",
+    "dakota",
+    "dakota",
+    "dakota digital",
+    "dakota digital",
+    "dakota",
+    "dakota"
+   ]
   },
   {
    "id": "textvqa/38136",
@@ -5376,7 +6288,21 @@
    "category": "all",
    "pred": "Yes, it is.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "unanswerable",
+    "no, laptop",
+    "answering does not require reading text in the image",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no"
+   ]
   },
   {
    "id": "textvqa/34619",
@@ -5384,7 +6310,21 @@
    "category": "all",
    "pred": "The poster shows 5% off.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "5 and 10",
+    "0",
+    "0%",
+    "0",
+    "5% and 10% ",
+    "0",
+    "0",
+    "0",
+    "10",
+    "0"
+   ]
   },
   {
    "id": "textvqa/38222",
@@ -5392,7 +6332,21 @@
    "category": "all",
    "pred": "No, it is not in Europe.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "unanswerable",
+    "yes",
+    "yes",
+    "answering does not require reading text in the image",
+    "if that flag is of the country the city is in, then yes",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "unanswerable",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/38107",
@@ -5400,7 +6354,21 @@
    "category": "all",
    "pred": "Beer",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "v",
+    "v",
+    "v",
+    "v",
+    "v",
+    "s",
+    "v",
+    "v",
+    "s",
+    "v"
+   ]
   },
   {
    "id": "textvqa/36446",
@@ -5408,7 +6376,21 @@
    "category": "all",
    "pred": "Camelback Beverage",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "mountain dew",
+    "mountain dew",
+    "mountain dew soda",
+    "mountain dew",
+    "soda",
+    "mountain dew ",
+    "mountain dew",
+    "mountain dew",
+    "dew",
+    "mountain dew"
+   ]
   },
   {
    "id": "textvqa/34809",
@@ -5416,7 +6398,21 @@
    "category": "all",
    "pred": "The image shows a man standing in front of a tent. He is wearing a",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "same same ",
+    "same same",
+    "same same",
+    "same same",
+    "same",
+    "same same",
+    "same same",
+    "same",
+    "same same",
+    "same same"
+   ]
   },
   {
    "id": "textvqa/38201",
@@ -5424,7 +6420,21 @@
    "category": "all",
    "pred": "The question is about a specific company, not a team. However, I don",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "turbine",
+    "dkb",
+    "dkb",
+    "dkb",
+    "dkb",
+    "turbine",
+    "turbine",
+    "dkb",
+    "turbine",
+    "ewp"
+   ]
   },
   {
    "id": "textvqa/36339",
@@ -5432,7 +6442,21 @@
    "category": "all",
    "pred": "I can't answer that.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "x-men",
+    "xmen",
+    "x-men, avengers, batman",
+    "the amazing spiderman, devi lish",
+    "devilish and batman",
+    "unanswerable",
+    "x-men",
+    "x-men, avengers, the amazing spider-man",
+    "x-men, batman, and halo",
+    "final crisis, wow, x-men"
+   ]
   },
   {
    "id": "textvqa/36403",
@@ -5440,7 +6464,21 @@
    "category": "all",
    "pred": "The question is about the coins shown in the image. The image shows coins from",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "freedom",
+    "freedom",
+    "freedom",
+    "freedom ",
+    "freedom, 2010, one troy oz. .999 fine silver ",
+    "freedom",
+    "fredo 2010 one troy oz. .999 fine silver",
+    "freedom  one troy oz. 999 fine silver",
+    "one troy oz",
+    "one troy oz. .999 fine silver"
+   ]
   },
   {
    "id": "textvqa/38010",
@@ -5448,7 +6486,21 @@
    "category": "all",
    "pred": "The plane says \"China Cargo\" in large letters. It says \"China Cargo",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo"
+   ]
   },
   {
    "id": "textvqa/36281",
@@ -5456,7 +6508,21 @@
    "category": "all",
    "pred": "The image shows a person in a casual setting, possibly at a café or a",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "food",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe"
+   ]
   },
   {
    "id": "textvqa/38283",
@@ -5464,7 +6530,21 @@
    "category": "all",
    "pred": "Royal Legacy Whiskey",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "the royal legacy",
+    "royal legacy",
+    "the royal legacy of 1745",
+    "the royal legacy of 1745",
+    "31337",
+    "the royal legacy of 1745",
+    "the royal legacy of 1745",
+    "the royal legacy",
+    "the royal legacy",
+    "royal legacy"
+   ]
   },
   {
    "id": "textvqa/36343",
@@ -5472,7 +6552,21 @@
    "category": "all",
    "pred": "De Benedictis",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "the lisa debenedictis band",
+    "the lisa debenedictis band",
+    "the lisa deberedictis band",
+    "the lisa debenedictis band",
+    "the lisa debenedictis",
+    "the lisa deberedictis",
+    "the lisa debenedicts band",
+    "the lisa debenedictis band",
+    "the lisa debenedictis band",
+    "tv"
+   ]
   },
   {
    "id": "textvqa/36353",
@@ -5480,7 +6574,21 @@
    "category": "all",
    "pred": "The abbreviation \"PRADO\" is a wine brand name. It is a",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "unanswerable",
+    "rioia",
+    "rioja",
+    "prado",
+    "unanswerable",
+    "rioja",
+    "prado",
+    "unanswerable",
+    "prado",
+    "there are no abbreviations"
+   ]
   },
   {
    "id": "textvqa/34628",
@@ -5488,7 +6596,21 @@
    "category": "all",
    "pred": "Centurion Athletics",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "willis ",
+    "willis",
+    "willis",
+    "willis",
+    "willis",
+    "willis",
+    "willis",
+    "willis",
+    "willis",
+    "willis"
+   ]
   },
   {
    "id": "textvqa/38161",
@@ -5496,7 +6618,21 @@
    "category": "all",
    "pred": "The question is about food, specifically about a restaurant named \"English's Fine Food",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "fine food",
+    "fine foods",
+    "fine",
+    "fine",
+    "ac",
+    "fine food",
+    "fine food",
+    "fine",
+    "fine",
+    "fine food"
+   ]
   },
   {
    "id": "textvqa/34747",
@@ -5504,7 +6640,21 @@
    "category": "all",
    "pred": "The question is about the branch of the military, not the image. The image",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "army",
+    "army",
+    "army",
+    "army",
+    "everlast",
+    "army",
+    "army",
+    "army",
+    "it is army",
+    "army"
+   ]
   },
   {
    "id": "textvqa/38177",
@@ -5512,7 +6662,21 @@
    "category": "all",
    "pred": "I can't see the image clearly, but I can tell you that there are",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8"
+   ]
   },
   {
    "id": "textvqa/37982",
@@ -5520,7 +6684,21 @@
    "category": "all",
    "pred": "The word \"ROLEX\" is written in gold.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "black",
+    "black",
+    "black",
+    "black",
+    "black ",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black"
+   ]
   },
   {
    "id": "textvqa/36512",
@@ -5528,7 +6706,21 @@
    "category": "all",
    "pred": "The man in the jersey is wearing a baseball uniform with the number 15",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "15",
+    "15",
+    "15",
+    "15",
+    "15",
+    "15",
+    "15",
+    "15",
+    "15",
+    "15"
+   ]
   },
   {
    "id": "textvqa/34691",
@@ -5536,7 +6728,21 @@
    "category": "all",
    "pred": "Koala bear",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "koala bear",
+    "bear",
+    "koala",
+    "koala",
+    "koala",
+    "koala",
+    "koala",
+    "koala bear",
+    "bear",
+    "koala"
+   ]
   },
   {
    "id": "textvqa/38294",
@@ -5544,7 +6750,21 @@
    "category": "all",
    "pred": "The brand is embedded systems, which is a company that specializes in embedded systems",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.3333333333333333,
+   "short": false,
+   "answers": [
+    "via amos",
+    "vik embedded",
+    "embedded",
+    "vik",
+    "unanswerable",
+    "nik",
+    "vik embedded",
+    "via",
+    "via",
+    "via"
+   ]
   },
   {
    "id": "textvqa/38314",
@@ -5552,7 +6772,21 @@
    "category": "all",
    "pred": "No, he is not from the company.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "yes",
+    "yes",
+    "toms",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/37948",
@@ -5560,7 +6794,21 @@
    "category": "all",
    "pred": "James Grayson",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "charles grayson",
+    "james wong howe",
+    "james wong howe",
+    "james wong howe",
+    "james wong howe",
+    "james wong howe",
+    "charles grayson",
+    "james wong howe",
+    "james wong howe",
+    "james wong howe"
+   ]
   },
   {
    "id": "textvqa/34722",
@@ -5568,7 +6816,21 @@
    "category": "all",
    "pred": "Mugs",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "mug",
+    "mug",
+    "2011",
+    "mug",
+    "mug",
+    "muc",
+    "mug",
+    "mug",
+    "mug",
+    "u"
+   ]
   },
   {
    "id": "textvqa/37989",
@@ -5576,7 +6838,21 @@
    "category": "all",
    "pred": "The number on the train is 16435. It is a",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "16435r",
+    "accessible",
+    "16435r",
+    "16435",
+    "16435r",
+    "16435",
+    "16435",
+    "16435r",
+    "16435",
+    "16435r"
+   ]
   },
   {
    "id": "textvqa/36463",
@@ -5584,7 +6860,21 @@
    "category": "all",
    "pred": "The image is a flyer for a celebration of Newtown precinct.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "sesquicentenary",
+    "newton sesquicentenary",
+    "newton sesquicentennial celebrations",
+    "newton swsquicentenary",
+    "newtown sesquincentenary",
+    "sesquicentennial",
+    "newtown sesquicentenary celebrations",
+    "newtown sesquicententary",
+    "newtown sesquicentenary celebrations",
+    "sesquicentenary"
+   ]
   },
   {
    "id": "textvqa/34800",
@@ -5592,7 +6882,21 @@
    "category": "all",
    "pred": "The drink is La Grande Blanche, a Belgian beer. It is a Belgian beer",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "la grande blanche",
+    "la grande blanche",
+    "la grande blanche",
+    "la grande blanche",
+    "la grande blanche ",
+    "la grande blanche",
+    "la grande blanche",
+    "la grande blanche",
+    "la grande blanche",
+    "books"
+   ]
   },
   {
    "id": "textvqa/36289",
@@ -5600,7 +6904,21 @@
    "category": "all",
    "pred": "The image shows a MacBook Pro. It is a MacBook Pro with a",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "iphone",
+    "iphone",
+    "apple",
+    "iphone",
+    "iphone",
+    "iphone",
+    "iphone",
+    "iphone",
+    "iphone",
+    "iphone"
+   ]
   },
   {
    "id": "textvqa/36436",
@@ -5608,7 +6926,21 @@
    "category": "all",
    "pred": "The toys in the image are from the toy box brand Farm Animals.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "soft farm",
+    "soft farm",
+    "soft farm",
+    "farm animal",
+    "soft farm",
+    "soft farm",
+    "soft farm",
+    "soft farm",
+    "soft farm",
+    "soft farm"
+   ]
   },
   {
    "id": "textvqa/36277",
@@ -5616,7 +6948,21 @@
    "category": "all",
    "pred": "Corona beer",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "corona",
+    "corona extra",
+    "corona",
+    "corona",
+    "corona",
+    "corona",
+    "corona",
+    "corona",
+    "corona",
+    "corona extra"
+   ]
   },
   {
    "id": "textvqa/36424",
@@ -5624,7 +6970,21 @@
    "category": "all",
    "pred": "Dell",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "lenovo",
+    "levono",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenova",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo"
+   ]
   },
   {
    "id": "textvqa/36388",
@@ -5632,7 +6992,21 @@
    "category": "all",
    "pred": "Oracle Fusion State",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "oracle",
+    "oracle ",
+    "oracle",
+    "oracle",
+    "oracle",
+    "oracle",
+    "oracle",
+    "oracle",
+    "oracle",
+    "oracle"
+   ]
   },
   {
    "id": "textvqa/36338",
@@ -5640,7 +7014,21 @@
    "category": "all",
    "pred": "Yes, it is a 4-way stop.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "4-way",
+    "stop",
+    "4-way",
+    "4-way",
+    "4-way",
+    "4 way ",
+    "4-way",
+    "4-way",
+    "4-way",
+    "4-way"
+   ]
   },
   {
    "id": "textvqa/36366",
@@ -5648,7 +7036,21 @@
    "category": "all",
    "pred": "The license plate on the poster is from the state of North Carolina.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "north carolina",
+    "north carolina",
+    "north carolina",
+    "north carolina",
+    "north carolina",
+    "north carolina",
+    "abc-0000",
+    "north carolina",
+    "north carolina",
+    "north carolina"
+   ]
   },
   {
    "id": "textvqa/38215",
@@ -5656,7 +7058,21 @@
    "category": "all",
    "pred": "SAAB",
    "score": 0.3333333333333333,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.3333333333333333,
+   "short": true,
+   "answers": [
+    "xerox",
+    "xerox",
+    "xerox",
+    "xerox",
+    "xerox",
+    "xerox",
+    "xerox",
+    "xerox",
+    "xerox",
+    "saab"
+   ]
   },
   {
    "id": "textvqa/36361",
@@ -5664,7 +7080,21 @@
    "category": "all",
    "pred": "The train is a E.P.A train. The E.P.A. stands for",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa"
+   ]
   },
   {
    "id": "textvqa/38093",
@@ -5672,7 +7102,21 @@
    "category": "all",
    "pred": "The image shows a hand holding a calculator with the number 30x magn",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "123",
+    "123",
+    "123",
+    "123",
+    "123",
+    "123",
+    "123",
+    "1 2 3",
+    "123",
+    "1 2 3"
+   ]
   },
   {
    "id": "textvqa/38110",
@@ -5680,7 +7124,21 @@
    "category": "all",
    "pred": "The question is a bit ambiguous. It is not clear what time it is based",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "1:49",
+    "2:49",
+    "1:49",
+    "1:49",
+    "7:18",
+    "1:47",
+    "1:49",
+    "2:48",
+    "1:48",
+    "10:10"
+   ]
   },
   {
    "id": "textvqa/34718",
@@ -5688,7 +7146,21 @@
    "category": "all",
    "pred": "The player plays for which country?",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "holland ",
+    "holland",
+    "holland",
+    "holland",
+    "in memoriam",
+    "holland",
+    "holland",
+    "holland",
+    "holland",
+    "unanswerable"
+   ]
   },
   {
    "id": "textvqa/36534",
@@ -5696,7 +7168,21 @@
    "category": "all",
    "pred": "Banca Transilvania",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "banca transilvania",
+    "banca translivania",
+    "banca transilvania",
+    "banca transilvania",
+    "banca transvilvania",
+    "transilvania",
+    "banca transilvania",
+    "banca transilvania",
+    "banca transilvania",
+    "banca transilvania"
+   ]
   },
   {
    "id": "textvqa/38073",
@@ -5704,7 +7190,21 @@
    "category": "all",
    "pred": "Canada",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada"
+   ]
   },
   {
    "id": "textvqa/36539",
@@ -5712,7 +7212,21 @@
    "category": "all",
    "pred": "Katz Drugs",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "katz",
+    "katz drugs",
+    "katz drugs",
+    "katz drugs ",
+    "katz drugs",
+    "katz drugs",
+    "memorial day",
+    "katz drugs",
+    "katy drugs",
+    "katz drugs"
+   ]
   },
   {
    "id": "textvqa/36545",
@@ -5720,7 +7234,21 @@
    "category": "all",
    "pred": "The question is about a specific location in New York City, but it's unclear",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "no left turns",
+    "no left turns",
+    "left turns",
+    "no left turns",
+    "left turns",
+    "no left turns",
+    "left turns",
+    "no left turns",
+    "no left turns",
+    "no left turns"
+   ]
   },
   {
    "id": "textvqa/36490",
@@ -5728,7 +7256,21 @@
    "category": "all",
    "pred": "Yes, it is.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "track rabbit",
+    "yes",
+    "yes",
+    "yes",
+    "yes, the right one",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/34807",
@@ -5736,7 +7278,21 @@
    "category": "all",
    "pred": "VFW",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "veterans of foreign wars",
+    "vfw",
+    "veterans of foreign wars",
+    "vfw",
+    "vfw",
+    "vfw",
+    "vfw",
+    "vfw veterans of foreign wars",
+    "vfw",
+    "vfw"
+   ]
   },
   {
    "id": "textvqa/36399",
@@ -5744,7 +7300,21 @@
    "category": "all",
    "pred": "The question is about the apparel company, not the image. The question is",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "puma",
+    "puma",
+    "puma",
+    "puma",
+    "puma",
+    "puma",
+    "puma",
+    "puma",
+    "puma",
+    "puma"
+   ]
   },
   {
    "id": "textvqa/36528",
@@ -5752,7 +7322,21 @@
    "category": "all",
    "pred": "The player on the right is wearing a baseball glove and has the number 2",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "22",
+    "22",
+    "h",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22 "
+   ]
   },
   {
    "id": "textvqa/38264",
@@ -5760,7 +7344,21 @@
    "category": "all",
    "pred": "Perscriptives is a brand of Perspectium, a skincare product",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.3333333333333333,
+   "short": false,
+   "answers": [
+    "prescriptives",
+    "px prescriptives",
+    "px prescriptives",
+    "px prescriptives",
+    "px prescriptives",
+    "px prescriptives",
+    "px perscriptives",
+    "perscriptives",
+    "px presciptives",
+    "px prescriptives"
+   ]
   },
   {
    "id": "textvqa/34869",
@@ -5768,7 +7366,21 @@
    "category": "all",
    "pred": "The helicopter is not from a specific channel. It is a helicopter.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "fox",
+    "fox hd",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "joma",
+    "fox hd"
+   ]
   },
   {
    "id": "textvqa/34749",
@@ -5776,7 +7388,21 @@
    "category": "all",
    "pred": "Do you need help with something specific? I can also help you with more detailed",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "do you want to study in the u.s.a.?",
+    "do you want to study in the u.s.a.?",
+    "do you want to study in the usa",
+    "do you want to study in the u.s.a?",
+    "do you want to study in the usa?",
+    "do you want to study in the u.s.a",
+    "do you want to study in the u.s.a.?",
+    "do you want to study in the usa?",
+    "do you want to study in usa?",
+    "do you want to study in the usa?"
+   ]
   },
   {
    "id": "textvqa/38317",
@@ -5784,7 +7410,21 @@
    "category": "all",
    "pred": "Yes, but I can't answer your question about the drink.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "unanswerable",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "no"
+   ]
   },
   {
    "id": "textvqa/38248",
@@ -5792,7 +7432,21 @@
    "category": "all",
    "pred": "The image shows cans of Baja Blast. There are 4 cans in the image",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "answering does not require reading text in the image",
+    "5",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "5",
+    "5",
+    "5"
+   ]
   },
   {
    "id": "textvqa/36374",
@@ -5800,7 +7454,21 @@
    "category": "all",
    "pred": "No, it's soccer.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "soccer",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "soccer",
+    "soccer",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image"
+   ]
   },
   {
    "id": "textvqa/36448",
@@ -5808,7 +7476,21 @@
    "category": "all",
    "pred": "The image shows a runner on a race track. The runner is wearing a race",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2"
+   ]
   },
   {
    "id": "textvqa/34888",
@@ -5816,7 +7498,21 @@
    "category": "all",
    "pred": "The question is about a yellow car on a brick wall. It's not clear",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "portario",
+    "unanswerable",
+    "portland",
+    "portarie",
+    "portaris",
+    "portaria",
+    "portario",
+    "portaric ",
+    "portica",
+    "porter"
+   ]
   },
   {
    "id": "textvqa/38162",
@@ -5824,7 +7520,21 @@
    "category": "all",
    "pred": "Shell",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "shell",
+    "shell",
+    "shell",
+    "shell",
+    "shell",
+    "shell",
+    "shell",
+    "shell",
+    "shell",
+    "shell"
+   ]
   },
   {
    "id": "textvqa/38327",
@@ -5832,7 +7542,21 @@
    "category": "all",
    "pred": "2026",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013"
+   ]
   },
   {
    "id": "textvqa/36547",
@@ -5840,7 +7564,21 @@
    "category": "all",
    "pred": "No, it is not from Colombia.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.6666666666666666,
+   "short": false,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "peachtree",
+    "yes",
+    "no",
+    "no",
+    "yes",
+    "yes",
+    "yes "
+   ]
   },
   {
    "id": "textvqa/34701",
@@ -5848,7 +7586,21 @@
    "category": "all",
    "pred": "Budweirser",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "a clock",
+    "demonized",
+    "unanswerable",
+    "answering does not require reading text in the image",
+    "budweiser",
+    "a",
+    "budweiser",
+    "budweiser logo and clock hands",
+    "bird",
+    "clock"
+   ]
   },
   {
    "id": "textvqa/38062",
@@ -5856,7 +7608,21 @@
    "category": "all",
    "pred": "8 days",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "8",
+    "8 days",
+    "9 days",
+    " 8",
+    "8",
+    "8",
+    "8 days ",
+    "8",
+    "8",
+    "8"
+   ]
   },
   {
    "id": "textvqa/34786",
@@ -5864,7 +7630,21 @@
    "category": "all",
    "pred": "The wine is a bottle of Malbec. Malbec is a type of wine",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "tapiz",
+    "tapiz",
+    "school",
+    "tapiz",
+    "tapiz",
+    "tapiz malbec",
+    "tapiz",
+    "tapiz",
+    "tapiz malbec",
+    "tapiz"
+   ]
   },
   {
    "id": "textvqa/34887",
@@ -5872,7 +7652,21 @@
    "category": "all",
    "pred": "The question is about the image of a crowd in a stadium. The image is",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "game time budweiser",
+    "game time budweiser",
+    "game time budweiser",
+    "game time budweiser",
+    "game time  budweiser ",
+    "game time budweiser",
+    "game time budweiser",
+    "gametime",
+    "game time",
+    "game time"
+   ]
   },
   {
    "id": "textvqa/34696",
@@ -5880,7 +7674,21 @@
    "category": "all",
    "pred": "Southern Homes",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "648-home",
+    "648 home",
+    "684-home",
+    "648-home",
+    "648 home",
+    "648-home",
+    "648-home",
+    "648-home",
+    "648-home",
+    "648 home"
+   ]
   },
   {
    "id": "textvqa/34774",
@@ -5888,7 +7696,21 @@
    "category": "all",
    "pred": "Red Headed is not available in the US. Red Head is available in the",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "red hook",
+    "redhook",
+    "redhook esb",
+    "red hook",
+    "redhook esb",
+    "red hook",
+    "red hook",
+    "red hook",
+    "redhook",
+    "red hook"
+   ]
   },
   {
    "id": "textvqa/36427",
@@ -5896,7 +7718,21 @@
    "category": "all",
    "pred": "The image shows a storefront for a clothing store. The store has been open",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "1919",
+    "1919",
+    "since 1919",
+    "1919",
+    "1919",
+    "1919",
+    "1919",
+    "since 1919",
+    "1919",
+    "1919"
+   ]
   },
   {
    "id": "textvqa/34752",
@@ -5904,7 +7740,21 @@
    "category": "all",
    "pred": "The image is of a baseball player in a baseball uniform with the logo of the",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "unanswerable",
+    "terrace hotel",
+    "unanswerable",
+    "unanswerable",
+    "stahls",
+    "unanswerable",
+    "unanswerable",
+    "stahls",
+    "stahls",
+    "stahls"
+   ]
   },
   {
    "id": "textvqa/38101",
@@ -5912,7 +7762,21 @@
    "category": "all",
    "pred": "The image is from a construction site, and the equipment is a yellow excavator",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "yeild",
+    "yield",
+    "yield",
+    "yield",
+    "yield",
+    "yield",
+    "yield",
+    "yield for it",
+    "yield",
+    "yield"
+   ]
   },
   {
    "id": "textvqa/34779",
@@ -5920,7 +7784,21 @@
    "category": "all",
    "pred": "Pepsi",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi"
+   ]
   },
   {
    "id": "textvqa/36498",
@@ -5928,7 +7806,21 @@
    "category": "all",
    "pred": "The image shows books with the title \"Schizophrenia\" and \"A",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "schizophrenia and civilization ",
+    "cognitive transformation",
+    "civilization",
+    "neuroscience",
+    "schizophrenia and civilization",
+    "schizophrenia & civilization",
+    "schizophrenia and civilization",
+    "schizophrenia & civilization ",
+    "unanswerable",
+    "schizophrenia & civilization "
+   ]
   },
   {
    "id": "textvqa/34773",
@@ -5936,7 +7828,21 @@
    "category": "all",
    "pred": "The car is not from Virginia. It is from the state of Georgia.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "virginia",
+    "virginia",
+    "virginia",
+    "virgina",
+    "virginia",
+    "virgina",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia"
+   ]
   },
   {
    "id": "textvqa/34607",
@@ -5944,7 +7850,21 @@
    "category": "all",
    "pred": "The player's jersey number is 2. It is on a baseball player's",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22"
+   ]
   },
   {
    "id": "textvqa/37964",
@@ -5952,7 +7872,21 @@
    "category": "all",
    "pred": "The name of the ferry is Cebu Ferry 3",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.3333333333333333,
+   "short": false,
+   "answers": [
+    "cebu ferries",
+    "cebu ferries",
+    "cebu ferry 3",
+    "cebu ferries",
+    "cebu ferries",
+    "ceru ferries",
+    "cebu ferries",
+    "ceba ferry 3",
+    "cebu ferries",
+    "cebu ferries"
+   ]
   },
   {
    "id": "textvqa/34895",
@@ -5960,7 +7894,21 @@
    "category": "all",
    "pred": "The image is not in English, but it appears to be Japanese. The text",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "english",
+    "english",
+    "english",
+    "english",
+    "english",
+    "english",
+    "english",
+    "english",
+    "english",
+    "english"
+   ]
   },
   {
    "id": "textvqa/38304",
@@ -5968,7 +7916,21 @@
    "category": "all",
    "pred": "Greenbaud",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "blackbaud",
+    "blackbaud",
+    "team blackbaud",
+    "team blackbaud ",
+    "blackbaud",
+    "blackbaud",
+    "team blackbaud",
+    "blackbaud",
+    "blackbaud",
+    "blackbaud"
+   ]
   },
   {
    "id": "textvqa/38171",
@@ -5976,7 +7938,21 @@
    "category": "all",
    "pred": "11870",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "11870",
+    "11870",
+    "11870",
+    "11870",
+    "11870",
+    "11870",
+    "11870",
+    "nationals.com",
+    "11870",
+    "11870"
+   ]
   },
   {
    "id": "textvqa/34649",
@@ -5984,7 +7960,21 @@
    "category": "all",
    "pred": "The question is too vague and does not provide enough context to answer. However,",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "one penny",
+    "one cent",
+    "one penny",
+    "one penny",
+    "one penny",
+    "one penny",
+    "one penny",
+    "one penny",
+    "one penny",
+    "one penny"
+   ]
   },
   {
    "id": "textvqa/34643",
@@ -5992,7 +7982,21 @@
    "category": "all",
    "pred": "No, it was made in 2002",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.3333333333333333,
+   "short": false,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "2002",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/36365",
@@ -6000,7 +8004,21 @@
    "category": "all",
    "pred": "No, they are not gators.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "answering does not require reading text in the image",
+    "gatdns",
+    "yes",
+    "yes",
+    "unanswerable",
+    "yes",
+    "unanswerable"
+   ]
   },
   {
    "id": "textvqa/38261",
@@ -6008,7 +8026,21 @@
    "category": "all",
    "pred": "El Regal de los Reyes Magos",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "el regalo de los reyes magos",
+    "unanswerable",
+    "unanswerable",
+    "el regalo de los reyes magos",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "el regalo de los reyes magos"
+   ]
   },
   {
    "id": "textvqa/38330",
@@ -6016,7 +8048,21 @@
    "category": "all",
    "pred": "Kanjiya's number is 2732.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "9",
+    "oh, lola!",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9"
+   ]
   },
   {
    "id": "textvqa/36408",
@@ -6024,7 +8070,21 @@
    "category": "all",
    "pred": "Brooklyn Bridge",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "brooklyn bridge",
+    "brooklyn bridge",
+    "brooklyn bridge",
+    "brooklyn",
+    "brooklyn",
+    "brooklyn ",
+    "brooklyn bridge",
+    "brooklyn",
+    "brooklyn",
+    "brooklyn"
+   ]
   },
   {
    "id": "textvqa/38266",
@@ -6032,7 +8092,21 @@
    "category": "all",
    "pred": "The billboard is for American Apparel. The brand advertised on the billboard",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel"
+   ]
   },
   {
    "id": "textvqa/38004",
@@ -6040,7 +8114,21 @@
    "category": "all",
    "pred": "West",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.6666666666666666,
+   "short": true,
+   "answers": [
+    "now... here's the tip-off!",
+    "west",
+    "west side",
+    "west side",
+    "west",
+    "left",
+    "west side",
+    "west side, left",
+    "west side",
+    "west side"
+   ]
   },
   {
    "id": "textvqa/34825",
@@ -6048,7 +8136,21 @@
    "category": "all",
    "pred": "The question is about the New Orleans Saints, not the stadium. If you can",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "packers",
+    "packers",
+    "packers",
+    "packers",
+    "packers",
+    "packers",
+    "packers",
+    "packers",
+    "packers",
+    "packers"
+   ]
   },
   {
    "id": "textvqa/36459",
@@ -6056,7 +8158,21 @@
    "category": "all",
    "pred": "Virginia",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia"
+   ]
   },
   {
    "id": "textvqa/36531",
@@ -6064,7 +8180,21 @@
    "category": "all",
    "pred": "The image is from 16th July 2015. The",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.6666666666666666,
+   "short": false,
+   "answers": [
+    "16th-18th july 2015",
+    "16-18 july 2015",
+    "july 2015",
+    "16th-18th july 2015",
+    "the fifth elephant",
+    "16th - 18th july 2015",
+    "16th - 18th july 2015",
+    "16th-18th july 2015",
+    "july 2015",
+    "16th-18th july 2015"
+   ]
   },
   {
    "id": "textvqa/37985",
@@ -6072,7 +8202,21 @@
    "category": "all",
    "pred": "The image is of two women in sportswear. They are wearing sportswear with",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "adidas",
+    "adidas",
+    "adidas",
+    "adidas",
+    "adidas",
+    "midnight moon",
+    "adidas",
+    "adidas",
+    "adidas",
+    "adidas"
+   ]
   },
   {
    "id": "textvqa/34731",
@@ -6080,7 +8224,21 @@
    "category": "all",
    "pred": "ATS",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "ats",
+    "ats",
+    "ats",
+    "ats",
+    "ats",
+    "ats",
+    "ats",
+    "ats",
+    "ats",
+    "ats euromaster"
+   ]
   },
   {
    "id": "textvqa/34782",
@@ -6088,7 +8246,21 @@
    "category": "all",
    "pred": "The image shows a baseball player wearing a jersey with \"GEICO\" on",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "390",
+    "390",
+    "390",
+    "390",
+    "390",
+    "390",
+    "390",
+    "390",
+    "390",
+    "390"
+   ]
   },
   {
    "id": "textvqa/34688",
@@ -6096,7 +8268,21 @@
    "category": "all",
    "pred": "I don't know what it says, but it is in English. The jacket",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox"
+   ]
   },
   {
    "id": "textvqa/38308",
@@ -6104,7 +8290,21 @@
    "category": "all",
    "pred": "This is not a question about a specific product or service. It is about a",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "google",
+    "google",
+    "google",
+    "google",
+    "google",
+    "google",
+    "google",
+    "google",
+    "google ",
+    "google"
+   ]
   },
   {
    "id": "textvqa/38066",
@@ -6112,7 +8312,21 @@
    "category": "all",
    "pred": "The word displayed is \"tachycardia\"",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter"
+   ]
   },
   {
    "id": "textvqa/38094",
@@ -6120,7 +8334,21 @@
    "category": "all",
    "pred": "The image shows a hand holding a calculator with the numbers 2 and 3",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "456",
+    "456",
+    "456",
+    "456",
+    "456",
+    "456",
+    "456",
+    "456",
+    "456",
+    "456"
+   ]
   },
   {
    "id": "textvqa/38034",
@@ -6128,7 +8356,21 @@
    "category": "all",
    "pred": "The player is wearing a baseball glove and a blue cap with the number 9",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "nike",
+    "nike",
+    "nike",
+    "nike",
+    "nike",
+    "nike",
+    "nike",
+    "nike",
+    "nike",
+    "nike"
+   ]
   },
   {
    "id": "textvqa/38125",
@@ -6136,7 +8378,21 @@
    "category": "all",
    "pred": "Yes, it is a book cover.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "foreign agents",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes ",
+    "yes",
+    "yes ",
+    "retouch methods co. inc."
+   ]
   },
   {
    "id": "textvqa/38117",
@@ -6144,7 +8400,21 @@
    "category": "all",
    "pred": "The question is about the year this coin was minted, not the year it",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "2008",
+    "2002",
+    "2008",
+    "2000",
+    "2008",
+    "2008",
+    "2008",
+    "2000",
+    "2008",
+    "2008"
+   ]
   },
   {
    "id": "textvqa/36449",
@@ -6152,7 +8422,21 @@
    "category": "all",
    "pred": "KCI is not a beer. It is a brand of beer.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "skol",
+    "skoj",
+    "koi",
+    "skoj",
+    "skoj",
+    "skoi",
+    "skoj",
+    "skol",
+    "skol",
+    "no"
+   ]
   },
   {
    "id": "textvqa/36551",
@@ -6160,7 +8444,21 @@
    "category": "all",
    "pred": "The question seems to be about a specific brand or product, but it's unclear",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "philips ",
+    "philips",
+    "philips",
+    "philips",
+    "philips ",
+    "philips",
+    "phillips",
+    "philips",
+    "phillips",
+    "philips"
+   ]
   },
   {
    "id": "textvqa/34816",
@@ -6168,7 +8466,21 @@
    "category": "all",
    "pred": "The beer is a Nova Schno-Pozoña beer. It is a",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "schin",
+    "schin",
+    "schin",
+    "nova schin um cervejao",
+    "schin um cervejao",
+    "schinum",
+    "schin",
+    "nova schin",
+    "schin",
+    "schin"
+   ]
   },
   {
    "id": "textvqa/38282",
@@ -6176,7 +8488,21 @@
    "category": "all",
    "pred": "Hueber is a brand of wine. It is not a wine. It",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "cremant d'alsace rose cuvee valentin",
+    "cremant d'alsace rose",
+    "rose",
+    "rose",
+    "cremant d'alsace",
+    "cremant d'alsace rose",
+    "cremant d'alsace",
+    "rose cuvee valentin",
+    "rose",
+    "rose"
+   ]
   },
   {
    "id": "textvqa/34766",
@@ -6184,7 +8510,21 @@
    "category": "all",
    "pred": "Rose by George is a brand of watches. The image shows a variety of watches",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "rosebud",
+    "rosebud",
+    "rosebud",
+    "rosebud matches",
+    "rosebud",
+    "rosebud",
+    "rosebud",
+    "rosebud",
+    "rosebud",
+    "rosebud"
+   ]
   },
   {
    "id": "textvqa/34705",
@@ -6192,7 +8532,21 @@
    "category": "all",
    "pred": "2011",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "2011",
+    "2011",
+    "2011",
+    "2011",
+    "2011",
+    "2011",
+    "2011",
+    "2011",
+    "2011",
+    "2011"
+   ]
   },
   {
    "id": "textvqa/38147",
@@ -6200,7 +8554,21 @@
    "category": "all",
    "pred": "The image shows a soldier in military uniform with a yellow container labeled \"Altap",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "23",
+    "23",
+    "23",
+    "23",
+    "23",
+    "23",
+    "23",
+    "23",
+    "23",
+    "23"
+   ]
   },
   {
    "id": "textvqa/34783",
@@ -6208,7 +8576,21 @@
    "category": "all",
    "pred": "The image shows a list of various chemicals and their uses, but it does not",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "clor",
+    "clor",
+    "clor",
+    "clor",
+    "heli",
+    "clor",
+    "clor",
+    "clor",
+    "clor",
+    "clor"
+   ]
   },
   {
    "id": "textvqa/38209",
@@ -6216,7 +8598,21 @@
    "category": "all",
    "pred": "The question is about Major League Baseball, which is a sport in the Major Le",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "pirates",
+    "2",
+    "pirates",
+    "pirates",
+    "fort pirates",
+    "pirate",
+    "pirates",
+    "the pirates",
+    "none",
+    "fox pirates"
+   ]
   },
   {
    "id": "textvqa/36435",
@@ -6224,7 +8620,21 @@
    "category": "all",
    "pred": "The image shows a child playing with toys. The toys in the box are a",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "farm animals",
+    "farm animals",
+    "farm animals",
+    "farm animals",
+    "farm",
+    "farm animals",
+    "farm",
+    "farm",
+    "farm",
+    "farm"
+   ]
   },
   {
    "id": "textvqa/34822",
@@ -6232,7 +8642,21 @@
    "category": "all",
    "pred": "The image shows a smartphone with a sleek black design. The phone is LG",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "9:09",
+    "9:09",
+    "9:09",
+    "no",
+    "9:09",
+    "9:09",
+    "9:09",
+    "9:09",
+    "9:09",
+    "9:09"
+   ]
   },
   {
    "id": "textvqa/36402",
@@ -6240,7 +8664,21 @@
    "category": "all",
    "pred": "The image shows a coin with a design on it, but no date on it",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.3333333333333333,
+   "short": false,
+   "answers": [
+    "2010",
+    "2010",
+    "2010",
+    "2010",
+    "2010",
+    "2010",
+    "2010",
+    "2010",
+    "2010",
+    "no"
+   ]
   },
   {
    "id": "textvqa/36371",
@@ -6248,7 +8686,21 @@
    "category": "all",
    "pred": "The question is about a specific detail in the image, but it doesn't provide",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "bush",
+    "bush",
+    "bush",
+    "bush",
+    "bush.",
+    "busil",
+    "bush.",
+    "bush",
+    "bush.",
+    "all way"
+   ]
   },
   {
    "id": "textvqa/38099",
@@ -6256,7 +8708,21 @@
    "category": "all",
    "pred": "The jersey number is 49.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49"
+   ]
   },
   {
    "id": "textvqa/38239",
@@ -6264,7 +8730,21 @@
    "category": "all",
    "pred": "The question is about the word on the watch. It is not possible to identify",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover"
+   ]
   },
   {
    "id": "textvqa/38050",
@@ -6272,7 +8752,21 @@
    "category": "all",
    "pred": "The image is from Astoria Media, not a question about music or a specific",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio"
+   ]
   },
   {
    "id": "textvqa/38025",
@@ -6280,7 +8774,21 @@
    "category": "all",
    "pred": "The question refers to a band from the 1970s, specifically",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "laughter",
+    "laughter",
+    "laughter",
+    "laughter",
+    "laughter",
+    "laughter",
+    "of luaghter",
+    "laughter",
+    "laughter",
+    "laughter"
+   ]
   },
   {
    "id": "textvqa/38006",
@@ -6288,7 +8796,21 @@
    "category": "all",
    "pred": "Albany, NY",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "albany, new york",
+    "albany ny",
+    "albany",
+    "albany",
+    "albany",
+    "albany, ny",
+    "albany",
+    "albany, n.y.",
+    "albany ny",
+    "albany"
+   ]
   },
   {
    "id": "textvqa/38030",
@@ -6296,7 +8818,21 @@
    "category": "all",
    "pred": "The question is about a car, but it doesn't provide enough information to answer",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "118",
+    "118",
+    "118",
+    "b118",
+    "118",
+    "b118",
+    "b118",
+    "b118",
+    "b118",
+    "118"
+   ]
   },
   {
    "id": "textvqa/36548",
@@ -6304,7 +8840,21 @@
    "category": "all",
    "pred": "The image shows a tractor with a green tractor, but it doesn't say anything",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "700",
+    "700",
+    "700",
+    "700",
+    "700",
+    "700",
+    "700",
+    "700",
+    "700",
+    "700"
+   ]
   },
   {
    "id": "textvqa/34714",
@@ -6312,7 +8862,21 @@
    "category": "all",
    "pred": "The question is about a book, but it's not clear what page is being",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "78",
+    "yes",
+    "78",
+    "78",
+    "78",
+    "civic",
+    "78",
+    "78",
+    "78",
+    "78"
+   ]
   },
   {
    "id": "textvqa/37949",
@@ -6320,7 +8884,21 @@
    "category": "all",
    "pred": "James Grayson",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "charles grayson",
+    "charles grayson",
+    "charles grayson",
+    "charles grayson",
+    "james wong howe",
+    "charles grayson",
+    "james wong howe",
+    "james wong howe",
+    "charles grayson",
+    "charles grayson"
+   ]
   },
   {
    "id": "textvqa/38237",
@@ -6328,7 +8906,21 @@
    "category": "all",
    "pred": "The image shows a person holding a burger patty. The text on the burger",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac"
+   ]
   },
   {
    "id": "textvqa/37962",
@@ -6336,7 +8928,21 @@
    "category": "all",
    "pred": "Becky Cortino",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "red cup",
+    "red cup living",
+    "red cup living",
+    "bred cup",
+    "red cup",
+    "red cup living",
+    "red cup",
+    "red cup",
+    "red cup",
+    "red cup"
+   ]
   },
   {
    "id": "textvqa/37967",
@@ -6344,7 +8950,21 @@
    "category": "all",
    "pred": "The question is about the image of a kitchen setup, but it doesn't provide",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "2009",
+    "saton",
+    "russell",
+    "russel",
+    "russell",
+    "russell st",
+    "russell",
+    "russell",
+    "russell st",
+    "weenjoy"
+   ]
   },
   {
    "id": "textvqa/37955",
@@ -6352,7 +8972,21 @@
    "category": "all",
    "pred": "The question is about martial arts attire. The letters on the gi are likely to",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "atam",
+    "atama",
+    "atama",
+    "atam",
+    "atama",
+    "atam",
+    "atama",
+    "atam",
+    "atama",
+    "atam"
+   ]
   },
   {
    "id": "textvqa/38258",
@@ -6360,7 +8994,21 @@
    "category": "all",
    "pred": "The image is not from a specific date, but it is not clear what date",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "20.06.2013",
+    "20.06.2013",
+    "20.06.2013",
+    "20.06.2013",
+    "mcdonnell douglas dc-9",
+    "20.06.2013",
+    "20.06.2013",
+    "20.06.2013",
+    "20.06.2013",
+    "20.06.2013"
+   ]
   },
   {
    "id": "textvqa/34655",
@@ -6368,7 +9016,21 @@
    "category": "all",
    "pred": "The player is not looking at the children, but the image shows a baseball player",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9"
+   ]
   },
   {
    "id": "textvqa/38170",
@@ -6376,7 +9038,21 @@
    "category": "all",
    "pred": "I can't answer that question without knowing the context.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "b",
+    "b",
+    "b",
+    "b",
+    "b",
+    "b",
+    "b",
+    "b",
+    "b",
+    "b"
+   ]
   },
   {
    "id": "textvqa/34614",
@@ -6384,7 +9060,21 @@
    "category": "all",
    "pred": "The image shows a bicycle parked in front of a store with a sign that says",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "bud light",
+    "bud light",
+    "bud light",
+    "bud light",
+    "all 2 liters",
+    "bud light",
+    "bud light",
+    "bud light",
+    "bud light",
+    "bud light"
+   ]
   },
   {
    "id": "textvqa/38212",
@@ -6392,7 +9082,21 @@
    "category": "all",
    "pred": "No, they don't.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "4",
+    "3",
+    "yes",
+    "4",
+    "4",
+    "4",
+    "4",
+    "3",
+    "3",
+    "3"
+   ]
   },
   {
    "id": "textvqa/34837",
@@ -6400,7 +9104,21 @@
    "category": "all",
    "pred": "Viroja veni",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "immigres",
+    "fin",
+    "la",
+    "la fin des immigres",
+    "la",
+    "la fin",
+    "des",
+    "lafin",
+    "la",
+    "des"
+   ]
   },
   {
    "id": "textvqa/38076",
@@ -6408,7 +9126,21 @@
    "category": "all",
    "pred": "The game is called \"Blobo\"",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "blobo",
+    "blobo",
+    "blobo",
+    "blobo",
+    "carabina slim",
+    "blobo",
+    "blobo",
+    "blobo",
+    "blobo",
+    "blobo"
+   ]
   },
   {
    "id": "textvqa/34662",
@@ -6416,7 +9148,21 @@
    "category": "all",
    "pred": "The image shows a bar setting with drinks in front of it. The bottles are",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "corona",
+    "corona",
+    "corona ",
+    "coronito ",
+    "coronita extra",
+    "coronita",
+    "corona",
+    "beer",
+    "corona extra",
+    "corona"
+   ]
   },
   {
    "id": "textvqa/36481",
@@ -6424,7 +9170,21 @@
    "category": "all",
    "pred": "The image shows a pharmacy aisle with various products. The products on the right are",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "digestive",
+    "digestive",
+    "digestive aids ",
+    "digestive",
+    "digestive",
+    "digestive",
+    "1:35",
+    "digestive ",
+    "digestive",
+    "digestive"
+   ]
   },
   {
    "id": "textvqa/38122",
@@ -6432,7 +9192,21 @@
    "category": "all",
    "pred": "The image shows a rocket launchpad with a command module. The command module is",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "command",
+    "command",
+    "command",
+    "command",
+    "command",
+    "command",
+    "command",
+    "command",
+    "command",
+    "a virgin who can't drive"
+   ]
   },
   {
    "id": "textvqa/34871",
@@ -6440,7 +9214,21 @@
    "category": "all",
    "pred": "Tanamera Spa",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "tanamera",
+    "tanamera",
+    "tanamela",
+    "tanamera",
+    "tanamera",
+    "tanamira",
+    "tanamera",
+    "tanamera",
+    "tanamera",
+    "tanamera"
+   ]
   },
   {
    "id": "textvqa/36313",
@@ -6448,7 +9236,21 @@
    "category": "all",
    "pred": "The first four letters are \"autotel\"",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "auto",
+    "auto ",
+    "washington nationals",
+    "auto",
+    "auto",
+    "auto",
+    "auto",
+    "auto",
+    "a",
+    "auto"
+   ]
   },
   {
    "id": "textvqa/37990",
@@ -6456,7 +9258,21 @@
    "category": "all",
    "pred": "Intel NUC 11th Gen Core i7-108",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.6666666666666666,
+   "short": false,
+   "answers": [
+    "nuc5i7ryh ",
+    "intel",
+    "nuc5i7ryh",
+    "nic5i7ryh",
+    "nuc5i7ryh",
+    "nuc",
+    "nuc5i7ryh",
+    "nuc5i7ryh",
+    "nuc5i7ryh",
+    "nuc5i7ryh"
+   ]
   },
   {
    "id": "textvqa/36413",
@@ -6464,7 +9280,21 @@
    "category": "all",
    "pred": "The image shows a bottle of Absentie, a brand of alcohol, specifically",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "absinthe",
+    "absinthe",
+    "absinthe",
+    "thujone",
+    "absinth",
+    "absinthe",
+    "absinthe",
+    "absinthe",
+    "absinthe",
+    "absinthe"
+   ]
   },
   {
    "id": "textvqa/34623",
@@ -6472,7 +9302,21 @@
    "category": "all",
    "pred": "2012",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "2012",
+    "2012",
+    "2012",
+    "2012",
+    "2012",
+    "2012",
+    "2012",
+    "2012",
+    "2012",
+    "2012"
+   ]
   },
   {
    "id": "textvqa/38082",
@@ -6480,7 +9324,21 @@
    "category": "all",
    "pred": "Amazon",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "amazon",
+    "amazon",
+    "amazon",
+    "amazon",
+    "amazon",
+    "amazon.com",
+    "amazon",
+    "amazon.com",
+    "amazon",
+    "amazon"
+   ]
   },
   {
    "id": "textvqa/38080",
@@ -6488,7 +9346,21 @@
    "category": "all",
    "pred": "The back of a school bus is not a phone number.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "845-895-2525",
+    "845-895-2525 ",
+    "845-895-2525",
+    "845-895-2525",
+    "845-895-2525",
+    "845-895-2525",
+    "845-895-2525",
+    "845-895-2525",
+    "51",
+    "845-895-2525"
+   ]
   },
   {
    "id": "textvqa/38035",
@@ -6496,7 +9368,21 @@
    "category": "all",
    "pred": "This is a question is not possible to answer with the image alone. However,",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell"
+   ]
   },
   {
    "id": "textvqa/37992",
@@ -6504,7 +9390,21 @@
    "category": "all",
    "pred": "Jack Barnes",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.6666666666666666,
+   "short": true,
+   "answers": [
+    "40",
+    "40",
+    "40",
+    "jack",
+    "barnes",
+    "40",
+    "jack is 2, barnes is 40",
+    "40",
+    "40",
+    "not a question"
+   ]
   },
   {
    "id": "textvqa/36307",
@@ -6512,7 +9412,21 @@
    "category": "all",
    "pred": "The image is of a person coloring in the image of a book cover. The",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "staining",
+    "staining",
+    "staining",
+    "staining",
+    "unanswerable",
+    "staining",
+    "staining",
+    "staining",
+    "staining",
+    "staining"
+   ]
   },
   {
    "id": "textvqa/34703",
@@ -6520,7 +9434,21 @@
    "category": "all",
    "pred": "No, it is not.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/38049",
@@ -6528,7 +9456,21 @@
    "category": "all",
    "pred": "I don't know.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "88",
+    "88",
+    "88",
+    "88",
+    "88",
+    "88",
+    "88",
+    "88",
+    "problems of knowledge and freedom",
+    "88"
+   ]
   },
   {
    "id": "textvqa/37959",
@@ -6536,7 +9478,21 @@
    "category": "all",
    "pred": "The image is of a beach cleanup campaign against cigarette butts. The text is",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "cigarette ends",
+    "no butts on the beach",
+    "cigarette butts",
+    "butts",
+    "butts",
+    "butts",
+    "4863 cigarette ends",
+    "cigarette butts",
+    "4863 cigarette ends",
+    "cigarette ends"
+   ]
   },
   {
    "id": "textvqa/36532",
@@ -6544,7 +9500,21 @@
    "category": "all",
    "pred": "The image shows a collection of clocks with a similar style to the one in the",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "12",
+    "12:00",
+    "noon",
+    "12:00",
+    "12:00",
+    "12",
+    "12:00",
+    "12 pm",
+    "12:00",
+    "12:00"
+   ]
   },
   {
    "id": "textvqa/38326",
@@ -6552,7 +9522,21 @@
    "category": "all",
    "pred": "The wine is Château Billeger in the image is from the region of Bordeaux",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "rose",
+    "bergerac rose",
+    "rose",
+    "bergerac rose",
+    "bergerac rose",
+    "bergerac rose",
+    "kohacon14",
+    "bergerac rose",
+    "bergerac rose",
+    "bergerac rose"
+   ]
   },
   {
    "id": "textvqa/34638",
@@ -6560,7 +9544,21 @@
    "category": "all",
    "pred": "I can't see it in the image.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "30"
+   ]
   },
   {
    "id": "textvqa/36398",
@@ -6568,7 +9566,21 @@
    "category": "all",
    "pred": "Steel-reinforced garage door",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "belt",
+    "belt",
+    "belt",
+    "belt",
+    "belt",
+    "belt",
+    "belt",
+    "belt",
+    "belt",
+    "belt"
+   ]
   },
   {
    "id": "textvqa/38092",
@@ -6576,7 +9588,21 @@
    "category": "all",
    "pred": "Dr. LaFfer's",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "dr. laffer",
+    "laffer",
+    "dr. laffer",
+    "dr. laffer's",
+    "laffer's",
+    "dr. laffer's",
+    "dr. laffers",
+    "laffers",
+    "dr. laffer's",
+    "dr. laffer´s"
+   ]
   },
   {
    "id": "textvqa/34683",
@@ -6584,7 +9610,21 @@
    "category": "all",
    "pred": "Coors Light",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "safeway ",
+    "safeway",
+    "safeway",
+    "safeway",
+    "safeway",
+    "safeway",
+    "safeway",
+    "safeway",
+    "safeway",
+    "calculator"
+   ]
   },
   {
    "id": "textvqa/38183",
@@ -6592,7 +9632,21 @@
    "category": "all",
    "pred": "Apple",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc"
+   ]
   },
   {
    "id": "textvqa/38134",
@@ -6600,7 +9654,21 @@
    "category": "all",
    "pred": "No, it is not possible to do so.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "ues",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/34850",
@@ -6608,7 +9676,21 @@
    "category": "all",
    "pred": "New York City",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "new york",
+    "new york",
+    "81",
+    "new youk",
+    "new york city",
+    "new york",
+    "new york city",
+    "new york",
+    "new york",
+    "new york"
+   ]
   },
   {
    "id": "textvqa/36472",
@@ -6616,7 +9698,21 @@
    "category": "all",
    "pred": "The game is taking place at McNichols Stadium in Checotts, Michigan",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium"
+   ]
   },
   {
    "id": "textvqa/34675",
@@ -6624,7 +9720,21 @@
    "category": "all",
    "pred": "I don't know the answer to that.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "dewasa",
+    "dewasa",
+    "dewasa",
+    "dewasa",
+    "alles was du willist",
+    "dewasa",
+    "dewasa",
+    "dewasa",
+    "dewasa",
+    "dewasa"
+   ]
   },
   {
    "id": "textvqa/38267",
@@ -6632,7 +9742,21 @@
    "category": "all",
    "pred": "CBS",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "cbs",
+    "cbs",
+    "cbs",
+    "reebok",
+    "cbs",
+    "cbs",
+    "cbs",
+    "cbs",
+    "cbs",
+    "cbs"
+   ]
   },
   {
    "id": "textvqa/38320",
@@ -6640,7 +9764,21 @@
    "category": "all",
    "pred": "The word is \"DETOUR\"",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "detour",
+    "detour",
+    "detour",
+    "detour",
+    "detour",
+    "detour",
+    "detour",
+    "detour",
+    "detour ",
+    "detour"
+   ]
   },
   {
    "id": "textvqa/38208",
@@ -6648,7 +9786,21 @@
    "category": "all",
    "pred": "The question is about the car, not the image. What is the full plate",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "xp-52-hh",
+    "geox",
+    "xp-52-hh",
+    "xp",
+    "xp-52-hh",
+    "xp-52-hh",
+    "kp-52-hh",
+    "xp-52-hh",
+    "xp-52-hh",
+    "xp-52-hh"
+   ]
   },
   {
    "id": "textvqa/34626",
@@ -6656,7 +9808,21 @@
    "category": "all",
    "pred": "The yellow sticker on the fridge says \"Do not touch\" or \"Do",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "warning",
+    "warning",
+    "warning! do not unplug!",
+    "warning",
+    "warning",
+    "smoking",
+    "warning",
+    "warning",
+    "warning",
+    "warning"
+   ]
   },
   {
    "id": "textvqa/34741",
@@ -6664,7 +9830,21 @@
    "category": "all",
    "pred": "The question is about a specific brand, not a product. I can't provide",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "unanswerable",
+    "206",
+    "olivetti",
+    "olivetti underwood",
+    "olivetti underwood",
+    "olivetti",
+    "olivetti",
+    "unanswerable",
+    "marke",
+    "underwood"
+   ]
   },
   {
    "id": "textvqa/36521",
@@ -6672,7 +9852,21 @@
    "category": "all",
    "pred": "Rory Boyle is not a box of chatter. It is a box of",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "chatter",
+    "chatter",
+    "chatter",
+    "chat",
+    "chatter",
+    "chatter",
+    "a box of chatter",
+    "a box of chatter",
+    "chatter",
+    "chatter"
+   ]
   },
   {
    "id": "textvqa/38165",
@@ -6680,7 +9874,21 @@
    "category": "all",
    "pred": "The image shows a bottle of beer with a blue label. The letters on the",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "hb",
+    "hb",
+    "hb",
+    "hb",
+    "hb",
+    "hb",
+    "hb",
+    "hb",
+    "hb",
+    "hb"
+   ]
   },
   {
    "id": "textvqa/38263",
@@ -6688,7 +9896,21 @@
    "category": "all",
    "pred": "Perscriptives",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "flawless",
+    "flawless",
+    "flawless",
+    "flawless",
+    "flawless",
+    "flawless",
+    "flawless skin",
+    "flawless",
+    "flawless",
+    "flawless skin"
+   ]
   },
   {
    "id": "textvqa/36303",
@@ -6696,7 +9918,21 @@
    "category": "all",
    "pred": "22",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22"
+   ]
   },
   {
    "id": "textvqa/36322",
@@ -6704,7 +9940,21 @@
    "category": "all",
    "pred": "Gene Edwards is not the author of this book. He is the author of \"",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "edwards",
+    "edwards",
+    "edwards",
+    "edwards",
+    "edwards",
+    "the dead rabbit",
+    "edwards",
+    "edwards",
+    "gene edwards",
+    "edwards"
+   ]
   },
   {
    "id": "textvqa/38289",
@@ -6712,7 +9962,21 @@
    "category": "all",
    "pred": "The question is about Ireland, but it seems to be about a specific location.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "ireland",
+    "ireland",
+    "ireland",
+    "ireland",
+    "ireland",
+    "ireland",
+    "ireland",
+    "irish",
+    "ireland",
+    "the irish"
+   ]
   },
   {
    "id": "textvqa/38089",
@@ -6720,7 +9984,21 @@
    "category": "all",
    "pred": "Yes, it is a billboard.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "the thruth about the bp settlement",
+    "yes it is",
+    "matta",
+    "yes",
+    "no",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/34776",
@@ -6728,7 +10006,21 @@
    "category": "all",
    "pred": "The question is about a specific product, but it's not clear what it is",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "dolce vita",
+    "poeme",
+    "poeme",
+    "lancome",
+    "poeme",
+    "poeme",
+    "poeme",
+    "lancome",
+    "poeme",
+    "lancome"
+   ]
   },
   {
    "id": "textvqa/38328",
@@ -6736,7 +10028,21 @@
    "category": "all",
    "pred": "San Luis Water Incident",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "san luis water incident",
+    "san luis water incident",
+    "san luis icp",
+    "unanswerable",
+    "type 3 incident ",
+    "san luis chart",
+    "ic dave",
+    "icp pop",
+    "unanswerable",
+    "san luis water incident"
+   ]
   },
   {
    "id": "textvqa/36377",
@@ -6744,7 +10050,21 @@
    "category": "all",
    "pred": "The poster is for the event \"Manchester Pride\" in Manchester, UK. The",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.3333333333333333,
+   "short": false,
+   "answers": [
+    "our nation's finest...quidditch players",
+    "manchester pride rules",
+    "manchester pride rules",
+    "manchester pride rules",
+    "manchester pride rules",
+    "manchester pride rules",
+    "manchester pride rules",
+    "manchester pride rules",
+    "manchester pride",
+    "manchester pride rules"
+   ]
   },
   {
    "id": "textvqa/34725",
@@ -6752,7 +10072,21 @@
    "category": "all",
    "pred": "The question is about the image of a calculator and a pen. The question is",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c"
+   ]
   },
   {
    "id": "textvqa/34697",
@@ -6760,7 +10094,21 @@
    "category": "all",
    "pred": "Yamaha",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "yamaha",
+    "yamaha",
+    "yamaha",
+    "yamaha",
+    "yahama",
+    "yamaha",
+    "yamaha",
+    "yomoa",
+    "yamaha",
+    "vans"
+   ]
   },
   {
    "id": "textvqa/34644",
@@ -6768,7 +10116,21 @@
    "category": "all",
    "pred": "2024",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "50",
+    " 50",
+    "50",
+    "50",
+    "50",
+    "50",
+    "50",
+    "50",
+    "50",
+    "50"
+   ]
   },
   {
    "id": "textvqa/38241",
@@ -6776,7 +10138,21 @@
    "category": "all",
    "pred": "The question is about Winchester, not Winchester, Germany.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "end of bus lane",
+    "winchester",
+    "winchester",
+    "winchester",
+    "city of winchester",
+    "city of winchester",
+    "winchester",
+    "winchester",
+    "not a question",
+    "winchester"
+   ]
   },
   {
    "id": "textvqa/34613",
@@ -6784,7 +10160,21 @@
    "category": "all",
    "pred": "The image shows a variety of drinks and snacks, but it doesn't specify which",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "hersheys",
+    "hershey's",
+    "hersheys",
+    "hershey's",
+    "hershey's",
+    "hershey's",
+    "hershey's",
+    "hershey's",
+    "hershey's",
+    "hershey's"
+   ]
   },
   {
    "id": "textvqa/34652",
@@ -6792,7 +10182,21 @@
    "category": "all",
    "pred": "The image shows a signboard in a church building. The text on the sign",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "19:00 hs",
+    "19:00 hrs",
+    "19:00 hours",
+    "1900",
+    "19:00",
+    "19:00 hs",
+    "19:00",
+    "19:00",
+    "19:00 hr ",
+    "1900"
+   ]
   },
   {
    "id": "textvqa/34605",
@@ -6800,7 +10204,21 @@
    "category": "all",
    "pred": "Is it a Scotch whisky",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "bowmore ",
+    "bowmore",
+    "bowmore",
+    "bowmore",
+    "bowmore",
+    "bowmore",
+    "bowmore",
+    "bowmore islay",
+    "dowmore islay",
+    "bowmore islay"
+   ]
   },
   {
    "id": "textvqa/38164",
@@ -6808,7 +10226,21 @@
    "category": "all",
    "pred": "The question is about beer, but it's not clear what beer is being referred",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "dark",
+    "hofbrau dunkel",
+    "hofbrau",
+    "hofbrau",
+    "hofbrau dunkel",
+    "hofbrau",
+    "hofbrau",
+    "hofbrau dunkel",
+    "hofbrau dunkel",
+    "hofbrau dunkel"
+   ]
   },
   {
    "id": "textvqa/34738",
@@ -6816,7 +10248,21 @@
    "category": "all",
    "pred": "\"Paradise\"",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "mojdom",
+    "inspirations",
+    "inspirations",
+    "inspirations",
+    "inspirations",
+    "inspirations",
+    "inspirations",
+    "inspirations",
+    "inspirations ",
+    "volume 2"
+   ]
   },
   {
    "id": "textvqa/37941",
@@ -6824,7 +10270,21 @@
    "category": "all",
    "pred": "Wildwood, New Jersey",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "the auditorium",
+    "auditorium, at night ",
+    "auditorium, wildwood, n.j..",
+    "auditorium ",
+    "auditorium ",
+    "auditorium",
+    "scenario 1: relaying",
+    "auditorium",
+    "auditorium",
+    "audiotorium"
+   ]
   },
   {
    "id": "textvqa/38029",
@@ -6832,7 +10292,21 @@
    "category": "all",
    "pred": "The question is about a specific car or location, but it's unclear what it",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "118",
+    "b118",
+    "b118",
+    "118",
+    "118",
+    "b118",
+    "b118",
+    "b118",
+    "118",
+    "b118"
+   ]
   },
   {
    "id": "textvqa/36407",
@@ -6840,7 +10314,21 @@
    "category": "all",
    "pred": "The image is of a person in a military uniform, possibly a pilot, and",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners"
+   ]
   },
   {
    "id": "textvqa/36425",
@@ -6848,7 +10336,21 @@
    "category": "all",
    "pred": "The keyboard is a laptop. The word \"laptop\" is not on the",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "alt",
+    "ctrl",
+    "ctrl",
+    "alt",
+    "ctrl",
+    "fn",
+    "fn",
+    "alt",
+    "ctrl",
+    "ctrl"
+   ]
   },
   {
    "id": "textvqa/34640",
@@ -6856,7 +10358,21 @@
    "category": "all",
    "pred": "JESUS",
    "score": 0.3333333333333333,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.3333333333333333,
+   "short": true,
+   "answers": [
+    "the clositers wetland",
+    "the cloisters wetland",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "where does the water come from jesus",
+    "where does water come from?",
+    "the cloisters wetland",
+    "jesus",
+    "the cloisters wetland"
+   ]
   },
   {
    "id": "textvqa/38013",
@@ -6864,7 +10380,21 @@
    "category": "all",
    "pred": "The image shows a boy in a school uniform with a shirt that says \"ENT",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "gator",
+    "gators",
+    "gators",
+    "gators",
+    "gators",
+    "gators",
+    "gators",
+    "gators",
+    "gator",
+    "gators"
+   ]
   },
   {
    "id": "textvqa/38059",
@@ -6872,7 +10402,21 @@
    "category": "all",
    "pred": "The image is of a mascot character from a children's show. The mas",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "brute",
+    "brute",
+    "brute",
+    "brute",
+    "brute",
+    "losmocanos.com",
+    "brute",
+    "brute",
+    "brute",
+    "brute"
+   ]
   },
   {
    "id": "textvqa/36350",
@@ -6880,7 +10424,21 @@
    "category": "all",
    "pred": "The UO300 is a brand name for the UO30",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "benringer",
+    "ultra octaver",
+    "behringer",
+    "behringer",
+    "ultra octaver",
+    "benringer",
+    "nehringer",
+    "unanswerable",
+    "behringer",
+    "benringer"
+   ]
   },
   {
    "id": "textvqa/38145",
@@ -6888,7 +10446,21 @@
    "category": "all",
    "pred": "The image shows a smartphone with a sleek, modern design. The phone is",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "htc",
+    "12",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc"
+   ]
   },
   {
    "id": "textvqa/37981",
@@ -6896,7 +10468,21 @@
    "category": "all",
    "pred": "Rolex watches",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex"
+   ]
   },
   {
    "id": "textvqa/38325",
@@ -6904,7 +10490,21 @@
    "category": "all",
    "pred": "The vehicle is not allowed to park in the street on Wednesday.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "street cleaning",
+    "street cleaning",
+    "street cleaning",
+    "because of street cleaners",
+    "street cleaning",
+    "street cleaning",
+    "street cleaning, you will be towed",
+    "strret cleaning",
+    "street cleaning",
+    "street cleaning"
+   ]
   },
   {
    "id": "textvqa/38276",
@@ -6912,7 +10512,21 @@
    "category": "all",
    "pred": "John Updike",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "the afterlife",
+    "the afterlife",
+    "the afterlife and other stories",
+    "1:16",
+    "the afterlife and other stories",
+    "the afterlife and other stories",
+    "the afterlife",
+    "the afterlife and other stories",
+    "the afterlife",
+    "theafterlife"
+   ]
   },
   {
    "id": "textvqa/34849",
@@ -6920,7 +10534,21 @@
    "category": "all",
    "pred": "This image is not directly related to identifying the runner's age, but if it",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "59",
+    "59",
+    "59",
+    "59",
+    "59",
+    "59",
+    "59",
+    "59",
+    "59",
+    "59"
+   ]
   },
   {
    "id": "textvqa/36292",
@@ -6928,7 +10556,21 @@
    "category": "all",
    "pred": "The player is wearing a jersey with the number 45. The number",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "mirada",
+    "3",
+    "3",
+    "3"
+   ]
   },
   {
    "id": "textvqa/38300",
@@ -6936,7 +10578,21 @@
    "category": "all",
    "pred": "The question refers to a specific item, which is a type of printer. The",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "little",
+    "little",
+    "little",
+    "little printer",
+    "little",
+    "little",
+    "little",
+    "little printer",
+    "little printer",
+    "little"
+   ]
   },
   {
    "id": "textvqa/38120",
@@ -6944,7 +10600,21 @@
    "category": "all",
    "pred": "The image is a reference for what?",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "clara:complete",
+    "ciara",
+    "clara",
+    "clara",
+    "clara",
+    "complete",
+    "complete reference for models",
+    "clara",
+    "person",
+    "height"
+   ]
   },
   {
    "id": "textvqa/36502",
@@ -6952,7 +10622,21 @@
    "category": "all",
    "pred": "The number 7 is on the jersey. It is on the baseball jersey of",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "7",
+    "wildcats",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7"
+   ]
   },
   {
    "id": "textvqa/38176",
@@ -6960,7 +10644,21 @@
    "category": "all",
    "pred": "The number 666 is not a number. It's a symbol or",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "666",
+    "666 ash",
+    "666",
+    "666ash",
+    "666",
+    "666 ash",
+    "666 ash",
+    "666 ash",
+    "666 ash",
+    "go west"
+   ]
   },
   {
    "id": "textvqa/38112",
@@ -6968,7 +10666,21 @@
    "category": "all",
    "pred": "The question is about a specific item in the image. Here's how I can",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "g",
+    "g",
+    "h",
+    "h",
+    "g",
+    "g",
+    "g",
+    "g",
+    "g",
+    "g"
+   ]
   },
   {
    "id": "textvqa/36496",
@@ -6976,7 +10688,21 @@
    "category": "all",
    "pred": "No, it is not.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "6 hrs",
+    "6 hr",
+    "6hr",
+    "6hr",
+    "6 hr",
+    "6 hours",
+    "6 hours",
+    "6 hr",
+    "6 hours",
+    "6 hr"
+   ]
   },
   {
    "id": "textvqa/34873",
@@ -6984,7 +10710,21 @@
    "category": "all",
    "pred": "Dealing in Desire: Asian Ascendancy, Western Descent, and the",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire"
+   ]
   },
   {
    "id": "textvqa/34863",
@@ -6992,7 +10732,21 @@
    "category": "all",
    "pred": "No, it does not. It says \"Happy Birthday\" on a green sign",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/38233",
@@ -7000,7 +10754,21 @@
    "category": "all",
    "pred": "No, they are not.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "999",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/36540",
@@ -7008,7 +10776,21 @@
    "category": "all",
    "pred": "Western Union",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes!",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/36537",
@@ -7016,7 +10798,21 @@
    "category": "all",
    "pred": "The bold text is \"Eras of the Bible\" (the Bible) and",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "rolandinus exemplum",
+    "rolandinus exemplum",
+    "rolandinus exemplum ",
+    "rolandinus eremplum.",
+    "rolandinus exemplum",
+    "rolandinus exemplum",
+    "kolandinue eremplum",
+    "rolandinus",
+    "rolandinus exemplum",
+    "rolandinus exemplum"
+   ]
   },
   {
    "id": "textvqa/38090",
@@ -7024,7 +10820,21 @@
    "category": "all",
    "pred": "Alki Ski",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.3333333333333333,
+   "short": true,
+   "answers": [
+    "alki recreation center",
+    "alki recreation center",
+    "alki rec center",
+    "alki recreation center",
+    "alki recreation center",
+    "alki recreation center",
+    "alki",
+    "alki rec center",
+    "alki recreation center",
+    "alki recreation center"
+   ]
   },
   {
    "id": "textvqa/34846",
@@ -7032,7 +10842,21 @@
    "category": "all",
    "pred": "No, it is not possible to answer that question.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ]
   },
   {
    "id": "textvqa/34900",
@@ -7040,7 +10864,21 @@
    "category": "all",
    "pred": "The image is of a minimalist watch with a sleek design. It is",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "10:10",
+    "10:10",
+    "10:10",
+    "10:10",
+    "9:10",
+    "10:10",
+    "10:10",
+    "10:10",
+    "10:10",
+    "10:10"
+   ]
   },
   {
    "id": "textvqa/38054",
@@ -7048,7 +10886,21 @@
    "category": "all",
    "pred": "No, it is not a search for danny sullivan.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.3333333333333333,
+   "short": false,
+   "answers": [
+    "yes",
+    "ywa",
+    "yes",
+    "no",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/34700",
@@ -7056,7 +10908,21 @@
    "category": "all",
    "pred": "The question is about the time shown on the clock. The image shows a decorative",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "7:27",
+    "8:28",
+    "8:28",
+    "8:29",
+    "8:28 pm ",
+    "8:28",
+    "8:30",
+    "8:28",
+    "7:28",
+    "8:28"
+   ]
   },
   {
    "id": "textvqa/36381",
@@ -7064,7 +10930,21 @@
    "category": "all",
    "pred": "The image shows a bottle of beer. The label on the bottle says \"Dev",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "4.8%",
+    "4.8%",
+    "11:37",
+    "4.8%",
+    "devassa",
+    "4.8%",
+    "4.0",
+    "4.5",
+    "4.8%",
+    "4%"
+   ]
   },
   {
    "id": "textvqa/34872",
@@ -7072,7 +10952,21 @@
    "category": "all",
    "pred": "Kimberly Hoang is the author of the book \"Dealing in Desire",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "kimberly kay hoang",
+    "kimberly kay hoang",
+    "kimberly kay hoang",
+    "kimberly kay hoant",
+    "kimberly kay hoang",
+    "kimberly kay hoang",
+    "kimberely kay hoang",
+    "kimberly kay hoang",
+    "kimberly kay hoang",
+    "kimberly kay hoang"
+   ]
   },
   {
    "id": "textvqa/38246",
@@ -7080,7 +10974,21 @@
    "category": "all",
    "pred": "The last word on the card is \"Seriously Awesome\" in blue and white",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome"
+   ]
   },
   {
    "id": "textvqa/34824",
@@ -7088,7 +10996,21 @@
    "category": "all",
    "pred": "The brand is \"Adidas\" on the bag. The brand is on the",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "uno",
+    "aldo",
+    "uniqlo",
+    "aldo",
+    "aldo",
+    "aldo",
+    "aldo",
+    "aldo",
+    "aldo",
+    "aldo"
+   ]
   },
   {
    "id": "textvqa/36486",
@@ -7096,7 +11018,21 @@
    "category": "all",
    "pred": "The clock is a brand of Citizen",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen"
+   ]
   },
   {
    "id": "textvqa/38095",
@@ -7104,7 +11040,21 @@
    "category": "all",
    "pred": "Weyer beer",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "weyerbacher",
+    "weyerbacher",
+    "weyerbacher",
+    "wayerbacher",
+    "weyerbacher",
+    "weyerbacher",
+    "corn ale",
+    "vitamin water",
+    "hippie chic ",
+    "weyerbacher"
+   ]
   },
   {
    "id": "textvqa/34781",
@@ -7112,7 +11062,21 @@
    "category": "all",
    "pred": "GEICO",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "geico",
+    "geico",
+    "geico",
+    "geico",
+    "390",
+    "geico",
+    "geico",
+    "geico ",
+    "geico",
+    "geico"
+   ]
   },
   {
    "id": "textvqa/34748",
@@ -7120,7 +11084,21 @@
    "category": "all",
    "pred": "The question is about values, but it doesn't provide enough information to answer it",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "core",
+    "core",
+    "core",
+    "core values",
+    "core",
+    "core values",
+    "core",
+    "core",
+    "core",
+    "core"
+   ]
   },
   {
    "id": "textvqa/34724",
@@ -7128,7 +11106,21 @@
    "category": "all",
    "pred": "Calculator",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "m",
+    "off",
+    "off"
+   ]
   },
   {
    "id": "textvqa/37999",
@@ -7136,7 +11128,21 @@
    "category": "all",
    "pred": "The image shows a group of baseball players. The number 31 is on",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "29",
+    "rays",
+    "29",
+    "29",
+    "29",
+    "29",
+    "29",
+    "29",
+    "29",
+    "29"
+   ]
   },
   {
    "id": "textvqa/36290",
@@ -7144,7 +11150,21 @@
    "category": "all",
    "pred": "Wiimarkets are not available in your area. However, the Wii Remote",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "wii",
+    "wii",
+    "wii",
+    "wii",
+    "wii remote jacket",
+    "wii",
+    "wii",
+    "wii",
+    "wii remote",
+    "wii"
+   ]
   },
   {
    "id": "textvqa/36285",
@@ -7152,7 +11172,21 @@
    "category": "all",
    "pred": "Topsy's",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": true,
+   "answers": [
+    "roost",
+    "roost",
+    "roost",
+    "roost",
+    "roost",
+    "roost",
+    "topsy's roost ",
+    "roost",
+    "roost",
+    "roost"
+   ]
   },
   {
    "id": "textvqa/36557",
@@ -7160,7 +11194,21 @@
    "category": "all",
    "pred": "The question is about a specific image of a laptop with a screen showing the installation",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "x",
+    "x",
+    "x",
+    "x",
+    "coleman's",
+    "x",
+    "x",
+    "x",
+    "x",
+    "x"
+   ]
   },
   {
    "id": "textvqa/38296",
@@ -7168,7 +11216,21 @@
    "category": "all",
    "pred": "Karen Terri",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "karen",
+    "karen",
+    "karen",
+    "karen",
+    "kar",
+    "karen",
+    "karen",
+    "karen ",
+    "karen",
+    "karen"
+   ]
   },
   {
    "id": "textvqa/34770",
@@ -7176,7 +11238,21 @@
    "category": "all",
    "pred": "Samsung",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": true,
+   "answers": [
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung"
+   ]
   },
   {
    "id": "textvqa/38131",
@@ -7184,7 +11260,21 @@
    "category": "all",
    "pred": "These are bottles of beer. They are likely beer bottles, specifically beer types of",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 1.0,
+   "short": false,
+   "answers": [
+    "beer",
+    "beer bottles",
+    "beer",
+    "beer",
+    "beer",
+    "beer",
+    "beer",
+    "beer",
+    "beer",
+    "beer"
+   ]
   },
   {
    "id": "textvqa/38292",
@@ -7192,7 +11282,21 @@
    "category": "all",
    "pred": "The image shows a close-up of a wooden boat. It is not a product",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "tv",
+    "television",
+    "tv",
+    "tv",
+    "tv",
+    "tv",
+    "tv",
+    "tv",
+    "tv",
+    "tv"
+   ]
   },
   {
    "id": "textvqa/38323",
@@ -7200,7 +11304,21 @@
    "category": "all",
    "pred": "The image shows a black background with a black and red text. The text is",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "hello",
+    "hello",
+    "hello",
+    "hello",
+    "hello",
+    "hello",
+    "hello",
+    "hello",
+    "hello",
+    "hello"
+   ]
   },
   {
    "id": "textvqa/34642",
@@ -7208,7 +11326,21 @@
    "category": "all",
    "pred": "The image shows a runner participating in a race. The number on the runner's",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "57859",
+    "57859",
+    "57859 ",
+    "57859",
+    "57859",
+    "57859",
+    "unanswerable",
+    "3",
+    "57859",
+    "46531"
+   ]
   },
   {
    "id": "textvqa/34667",
@@ -7216,7 +11348,21 @@
    "category": "all",
    "pred": "The question is about the company that made the books, not the books themselves.",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel"
+   ]
   },
   {
    "id": "textvqa/36360",
@@ -7224,7 +11370,21 @@
    "category": "all",
    "pred": "The bottle on the right is a bottle of chocolate from the brand \"Le Mon",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie"
+   ]
   },
   {
    "id": "textvqa/34702",
@@ -7232,7 +11392,21 @@
    "category": "all",
    "pred": "The first phone number listed on the banner is not a phone number. It is",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "018 399 5551",
+    "018 399 5551",
+    "0183995551",
+    "018-319-5551",
+    "0183995551",
+    "018 399 5551",
+    "018 399 5551",
+    "0183000200",
+    "018 399 5551",
+    "018 399 5551"
+   ]
   },
   {
    "id": "textvqa/36330",
@@ -7240,7 +11414,21 @@
    "category": "all",
    "pred": "I can't see the page number, but I can help you find it if",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9 ",
+    "9",
+    "9",
+    "9"
+   ]
   },
   {
    "id": "textvqa/34734",
@@ -7248,7 +11436,22 @@
    "category": "all",
    "pred": "I can't answer that question because I don't have enough information to answer it",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": true,
+   "contains": 0.0,
+   "short": false,
+   "answers": [
+    "blogs",
+    "blogs",
+    "london underground",
+    "blogs",
+    "london-underground.blogspot.com",
+    "blogs",
+    "london underground",
+    "blogs",
+    "blogs",
+    "blogs"
+   ]
   }
- ]
+ ],
+ "rescored": "2026-12-02"
 }

@@ -229,13 +229,19 @@ def fig_text_vs_vision(maps):
             vals = [by[c][key] if c in by and by[c].get(key) is not None else np.nan for c in SETTINGS]
             pos = x + (k - 0.5) * 0.38
             ax.bar(pos, vals, 0.36, color=col, label=lab, edgecolor="white", linewidth=2)
+            tops = list(vals)
             if key == "vision":
                 lo = [by[c]["vision"] - by[c]["vision_ci"][0] if c in by else 0 for c in SETTINGS]
                 hi = [by[c]["vision_ci"][1] - by[c]["vision"] if c in by else 0 for c in SETTINGS]
                 ax.errorbar(pos, vals, yerr=[lo, hi], fmt="none", ecolor="#333333", elinewidth=1, capsize=2)
-            for p, v in zip(pos, vals):
-                ax.text(p, (0 if v != v else v) + 0.02, "n/a" if v != v else f"{100 * v:.0f}", ha="center",
-                        fontsize=8.5, color="#555555")
+                tops = [v + h for v, h in zip(vals, hi)]
+            for p, v, top in zip(pos, vals, tops):
+                if v == v:
+                    ax.text(p, top + 0.015, f"{100 * v:.0f}", ha="center", fontsize=8.5, color="#555555")
+            if key == "text":
+                for p, v, c in zip(pos, vals, SETTINGS):
+                    if v != v and c in by:
+                        ax.text(p, 0.015, "skipped", ha="center", va="bottom", fontsize=8, color="#888888", rotation=90)
         ax.set_xticks(x, [LABEL[c] for c in SETTINGS], rotation=30, ha="right")
         ax.set_ylim(0, 1.08)
         ax.axhline(1, color="#bbbbbb", ls=":", lw=1)
@@ -243,7 +249,8 @@ def fig_text_vs_vision(maps):
         ax.grid(axis="y", color="#eeeeee")
         ax.set_axisbelow(True)
     np.atleast_1d(axs)[0].set_ylabel("kept (share of dense-correct answers)")
-    np.atleast_1d(axs)[0].legend(loc="upper right", fontsize=10, frameon=False)
+    h, lab = np.atleast_1d(axs)[0].get_legend_handles_labels()
+    fig.legend(h, lab, loc="upper center", ncol=2, frameon=False, fontsize=11, bbox_to_anchor=(0.5, 1.06))
     fig.savefig(FIG / "vision_1_text_vs_vision.png")
     plt.close(fig)
 
@@ -251,7 +258,8 @@ def fig_text_vs_vision(maps):
 def fig_skills(maps):
     """Heat table: rows = the 3 vision tasks and the 7 text capabilities, columns = settings."""
     caps = categories()
-    fig, axs = plt.subplots(1, len(maps), figsize=(6.4 * len(maps), 4.6))
+    fig, axs = plt.subplots(1, len(maps), figsize=(5.2 * len(maps) + 1.8, 4.8), sharey=True,
+                            gridspec_kw={"wspace": 0.06})
     for ax, (name, rows) in zip(np.atleast_1d(axs), maps.items()):
         model = MODELS[name]
         tdense = load(text_path(model, "dense"))
@@ -276,6 +284,7 @@ def fig_skills(maps):
         ax.axhline(len(TASKS) - 0.5, color="white", lw=4)
         ax.set_xticks(range(len(SETTINGS)), [LABEL[c] for c in SETTINGS], rotation=30, ha="right")
         ax.set_yticks(range(M.shape[0]), [TASK_LABEL[t] for t in TASKS] + caps)
+        ax.tick_params(axis="y", length=0)
         ax.set_title(f"Ministral 3 {name}: kept by skill")
         for s in ax.spines.values():
             s.set_visible(False)

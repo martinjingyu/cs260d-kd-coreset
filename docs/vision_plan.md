@@ -4,7 +4,11 @@ Owner: Yidian Chen. Code: `scripts/vision_eval.py`, `scripts/vision_compare.py`,
 `scripts/vision_damage_map_kaggle.ipynb`. Results: `results/vision/<model>/`.
 Compute: Kaggle 2x T4 (16 GB each, fp16, about 30 GPU-hours a week). Runs are eval only; no training on Kaggle.
 
-## Done
+**Status (Dec 2).** P1, P2 and P3 are done; the write-up with all results is `docs/vision.md`. P4: the image-text
+calibration ablation (3B, width 20 / 30%) and the 8B 2:4 rerun are running (round 3); Gemma 4 is not planned.
+The sections below are the plan as written on Dec 1.
+
+## Done (Dec 1)
 
 - Ministral 3 3B, language model pruned with the team recipes (chat calibration, all 7 settings), vision encoder
   dense. POPE, MMBench and TextVQA, 300 questions each. The Kaggle re-pruned models match `results/pruning/`

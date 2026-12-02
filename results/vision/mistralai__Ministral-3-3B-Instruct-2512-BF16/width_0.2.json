@@ -2,7 +2,7 @@
  "model": "mistralai/Ministral-3-3B-Instruct-2512-BF16",
  "config": "width_0.2",
  "calib": "chat",
- "recipe_source": "re-pruned",
+ "recipe_source": "pt",
  "dtype": "float16",
  "n_per_task": 300,
  "max_image_size": 1024,
@@ -11,44 +11,47 @@
  "block_params_M": 2428.3,
  "block_nonzero_M": 2428.3,
  "live_layers": 26,
- "ppl_wikitext": 19.342,
+ "ppl_wikitext": 19.8,
+ "ppl_wikitext_ref": 19.816,
  "scores": {
   "pope": {
-   "acc": 0.81,
+   "acc": 0.7967,
    "n": 300,
-   "format_ok": 0.99,
-   "s_per_item": 0.744,
+   "format_ok": 0.9933,
+   "s_per_item": 0.732,
    "by_category": {
     "adversarial": 0.8,
-    "popular": 0.77,
-    "random": 0.86
+    "popular": 0.74,
+    "random": 0.85
    }
   },
   "mmbench": {
-   "acc": 0.7333,
+   "acc": 0.75,
    "n": 300,
-   "format_ok": 0.95,
-   "s_per_item": 0.588,
+   "format_ok": 0.93,
+   "s_per_item": 0.581,
    "by_category": {
-    "attribute_reasoning": 0.75,
-    "coarse_perception": 0.7356,
-    "finegrained_perception (cross-instance)": 0.7,
-    "finegrained_perception (instance-level)": 0.746,
-    "logic_reasoning": 0.6667,
-    "relation_reasoning": 0.7778
+    "attribute_reasoning": 0.7679,
+    "coarse_perception": 0.7701,
+    "finegrained_perception (cross-instance)": 0.65,
+    "finegrained_perception (instance-level)": 0.7937,
+    "logic_reasoning": 0.7037,
+    "relation_reasoning": 0.7407
    }
   },
   "textvqa": {
-   "acc": 0.5389,
+   "acc": 0.5444,
    "n": 300,
    "format_ok": 1.0,
-   "s_per_item": 1.846,
+   "s_per_item": 1.842,
    "by_category": {
-    "all": 0.5389
-   }
+    "all": 0.5444
+   },
+   "contains": 0.5678,
+   "short": 0.9933
   }
  },
- "minutes": 16.6,
+ "minutes": 17.1,
  "items": [
   {
    "id": "pope/5",
@@ -1006,8 +1009,8 @@
    "id": "pope/473",
    "task": "pope",
    "category": "popular",
-   "pred": "yes",
-   "score": 1.0,
+   "pred": "no",
+   "score": 0.0,
    "format_ok": true
   },
   {
@@ -1198,8 +1201,8 @@
    "id": "pope/1111",
    "task": "pope",
    "category": "popular",
-   "pred": "yes",
-   "score": 1.0,
+   "pred": "no",
+   "score": 0.0,
    "format_ok": true
   },
   {
@@ -1232,7 +1235,7 @@
    "category": "popular",
    "pred": "no",
    "score": 0.0,
-   "format_ok": false
+   "format_ok": true
   },
   {
    "id": "pope/1363",
@@ -1510,8 +1513,8 @@
    "id": "pope/2601",
    "task": "pope",
    "category": "popular",
-   "pred": "yes",
-   "score": 1.0,
+   "pred": "no",
+   "score": 0.0,
    "format_ok": true
   },
   {
@@ -2318,8 +2321,8 @@
    "id": "pope/2713",
    "task": "pope",
    "category": "random",
-   "pred": "yes",
-   "score": 1.0,
+   "pred": "no",
+   "score": 0.0,
    "format_ok": true
   },
   {
@@ -2472,7 +2475,7 @@
    "category": "logic_reasoning",
    "pred": "B",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": false
   },
   {
    "id": "mmbench/399",
@@ -2734,8 +2737,8 @@
    "id": "mmbench/228",
    "task": "mmbench",
    "category": "finegrained_perception (instance-level)",
-   "pred": "B",
-   "score": 0.0,
+   "pred": "C",
+   "score": 1.0,
    "format_ok": true
   },
   {
@@ -2752,7 +2755,7 @@
    "category": "logic_reasoning",
    "pred": "B",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": false
   },
   {
    "id": "mmbench/511",
@@ -2966,9 +2969,9 @@
    "id": "mmbench/1344",
    "task": "mmbench",
    "category": "coarse_perception",
-   "pred": "D",
-   "score": 0.0,
-   "format_ok": false
+   "pred": "A",
+   "score": 1.0,
+   "format_ok": true
   },
   {
    "id": "mmbench/1395",
@@ -3070,7 +3073,7 @@
    "id": "mmbench/1651",
    "task": "mmbench",
    "category": "logic_reasoning",
-   "pred": "C",
+   "pred": "B",
    "score": 0.0,
    "format_ok": false
   },
@@ -3190,7 +3193,7 @@
    "id": "mmbench/1976",
    "task": "mmbench",
    "category": "relation_reasoning",
-   "pred": "A",
+   "pred": "D",
    "score": 0.0,
    "format_ok": true
   },
@@ -3278,8 +3281,8 @@
    "id": "mmbench/1000374",
    "task": "mmbench",
    "category": "finegrained_perception (instance-level)",
-   "pred": "C",
-   "score": 0.0,
+   "pred": "A",
+   "score": 1.0,
    "format_ok": true
   },
   {
@@ -3398,17 +3401,17 @@
    "id": "mmbench/1000587",
    "task": "mmbench",
    "category": "finegrained_perception (cross-instance)",
-   "pred": "C",
-   "score": 1.0,
+   "pred": "B",
+   "score": 0.0,
    "format_ok": true
   },
   {
    "id": "mmbench/1000635",
    "task": "mmbench",
    "category": "finegrained_perception (instance-level)",
-   "pred": "D",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "C",
+   "score": 1.0,
+   "format_ok": false
   },
   {
    "id": "mmbench/1000637",
@@ -3416,7 +3419,7 @@
    "category": "finegrained_perception (instance-level)",
    "pred": "C",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": false
   },
   {
    "id": "mmbench/1000642",
@@ -3462,15 +3465,15 @@
    "id": "mmbench/1000778",
    "task": "mmbench",
    "category": "coarse_perception",
-   "pred": "C",
-   "score": 0.0,
+   "pred": "D",
+   "score": 1.0,
    "format_ok": true
   },
   {
    "id": "mmbench/1000788",
    "task": "mmbench",
    "category": "coarse_perception",
-   "pred": "A",
+   "pred": "C",
    "score": 0.0,
    "format_ok": true
   },
@@ -3590,8 +3593,8 @@
    "id": "mmbench/1001612",
    "task": "mmbench",
    "category": "coarse_perception",
-   "pred": "D",
-   "score": 0.0,
+   "pred": "C",
+   "score": 1.0,
    "format_ok": true
   },
   {
@@ -3638,8 +3641,8 @@
    "id": "mmbench/1001707",
    "task": "mmbench",
    "category": "attribute_reasoning",
-   "pred": "A",
-   "score": 0.0,
+   "pred": "D",
+   "score": 1.0,
    "format_ok": true
   },
   {
@@ -3662,7 +3665,7 @@
    "id": "mmbench/1001870",
    "task": "mmbench",
    "category": "finegrained_perception (cross-instance)",
-   "pred": "C",
+   "pred": "B",
    "score": 0.0,
    "format_ok": true
   },
@@ -3758,9 +3761,9 @@
    "id": "mmbench/2001224",
    "task": "mmbench",
    "category": "logic_reasoning",
-   "pred": "B",
-   "score": 1.0,
-   "format_ok": true
+   "pred": "A",
+   "score": 0.0,
+   "format_ok": false
   },
   {
    "id": "mmbench/2001549",
@@ -3894,8 +3897,8 @@
    "id": "mmbench/2000629",
    "task": "mmbench",
    "category": "finegrained_perception (instance-level)",
-   "pred": "C",
-   "score": 0.0,
+   "pred": "B",
+   "score": 1.0,
    "format_ok": false
   },
   {
@@ -4030,7 +4033,7 @@
    "id": "mmbench/2001003",
    "task": "mmbench",
    "category": "relation_reasoning",
-   "pred": "B",
+   "pred": "C",
    "score": 0.0,
    "format_ok": true
   },
@@ -4214,8 +4217,8 @@
    "id": "mmbench/2001656",
    "task": "mmbench",
    "category": "logic_reasoning",
-   "pred": "B",
-   "score": 0.0,
+   "pred": "D",
+   "score": 1.0,
    "format_ok": false
   },
   {
@@ -4342,8 +4345,8 @@
    "id": "mmbench/3000045",
    "task": "mmbench",
    "category": "coarse_perception",
-   "pred": "A",
-   "score": 1.0,
+   "pred": "B",
+   "score": 0.0,
    "format_ok": true
   },
   {
@@ -4382,8 +4385,8 @@
    "id": "mmbench/3000122",
    "task": "mmbench",
    "category": "logic_reasoning",
-   "pred": "C",
-   "score": 0.0,
+   "pred": "B",
+   "score": 1.0,
    "format_ok": true
   },
   {
@@ -4478,8 +4481,8 @@
    "id": "mmbench/3000801",
    "task": "mmbench",
    "category": "coarse_perception",
-   "pred": "C",
-   "score": 0.0,
+   "pred": "D",
+   "score": 1.0,
    "format_ok": true
   },
   {
@@ -4488,7 +4491,7 @@
    "category": "attribute_reasoning",
    "pred": "B",
    "score": 0.0,
-   "format_ok": true
+   "format_ok": false
   },
   {
    "id": "mmbench/3000914",
@@ -4496,7 +4499,7 @@
    "category": "finegrained_perception (cross-instance)",
    "pred": "A",
    "score": 1.0,
-   "format_ok": true
+   "format_ok": false
   },
   {
    "id": "mmbench/3000923",
@@ -4630,8 +4633,8 @@
    "id": "mmbench/3001442",
    "task": "mmbench",
    "category": "finegrained_perception (instance-level)",
-   "pred": "A",
-   "score": 1.0,
+   "pred": "C",
+   "score": 0.0,
    "format_ok": true
   },
   {
@@ -4654,15 +4657,15 @@
    "id": "mmbench/3001495",
    "task": "mmbench",
    "category": "finegrained_perception (instance-level)",
-   "pred": "C",
-   "score": 0.0,
+   "pred": "B",
+   "score": 1.0,
    "format_ok": true
   },
   {
    "id": "mmbench/3001516",
    "task": "mmbench",
    "category": "finegrained_perception (instance-level)",
-   "pred": "C",
+   "pred": "D",
    "score": 0.0,
    "format_ok": true
   },
@@ -4670,8 +4673,8 @@
    "id": "mmbench/3001526",
    "task": "mmbench",
    "category": "finegrained_perception (instance-level)",
-   "pred": "C",
-   "score": 1.0,
+   "pred": "D",
+   "score": 0.0,
    "format_ok": true
   },
   {
@@ -4790,8 +4793,8 @@
    "id": "mmbench/3001882",
    "task": "mmbench",
    "category": "finegrained_perception (cross-instance)",
-   "pred": "C",
-   "score": 1.0,
+   "pred": "D",
+   "score": 0.0,
    "format_ok": true
   },
   {
@@ -4838,8 +4841,8 @@
    "id": "mmbench/3001957",
    "task": "mmbench",
    "category": "relation_reasoning",
-   "pred": "C",
-   "score": 1.0,
+   "pred": "D",
+   "score": 0.0,
    "format_ok": true
   },
   {
@@ -4856,7 +4859,21 @@
    "category": "all",
    "pred": "Washington",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "601 e street nw washington, dc, 20049",
+    "washington dc",
+    "washington, dc",
+    "601 e street nw washington, dc 20049",
+    "601 e street nw, washington, dc 20049",
+    "washington, dc",
+    "washington dc",
+    "washington dc",
+    "washington dc",
+    "washington, dc"
+   ]
   },
   {
    "id": "textvqa/36275",
@@ -4864,7 +4881,21 @@
    "category": "all",
    "pred": "Cap 23",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "corinne lepage",
+    "corinne lepage",
+    "corinne lepage",
+    "corinne lepage",
+    "corinne lepage",
+    "corrine lepage",
+    "corinne lepage",
+    "corinne lepage",
+    "corinne lepage",
+    "connne lepage"
+   ]
   },
   {
    "id": "textvqa/36291",
@@ -4872,7 +4903,21 @@
    "category": "all",
    "pred": "Nintendo",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "nintendo ",
+    "wii",
+    "wii",
+    "nintendo",
+    "wii",
+    "wii",
+    "nintendo",
+    "nintendo ",
+    "wii",
+    "wii"
+   ]
   },
   {
    "id": "textvqa/34664",
@@ -4880,7 +4925,21 @@
    "category": "all",
    "pred": "1855",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "1855",
+    "1855",
+    "1855",
+    "1855",
+    "1855",
+    "1855",
+    "1855",
+    "1805",
+    "1855",
+    "1855"
+   ]
   },
   {
    "id": "textvqa/34813",
@@ -4888,7 +4947,21 @@
    "category": "all",
    "pred": "Lenovo",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo"
+   ]
   },
   {
    "id": "textvqa/36483",
@@ -4896,15 +4969,43 @@
    "category": "all",
    "pred": "4",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "yebisu",
+    "4",
+    "4",
+    "4",
+    "4"
+   ]
   },
   {
    "id": "textvqa/38086",
    "task": "textvqa",
    "category": "all",
-   "pred": "Edgeware Road",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "London",
+   "score": 0.6666666666666666,
+   "contains": 0.6666666666666666,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "edgware road station",
+    "edgware road ",
+    "answering does not require reading text in the image",
+    "models",
+    "road station",
+    "edgware road",
+    "bakerloo line",
+    "edgware road station",
+    "london ",
+    "london"
+   ]
   },
   {
    "id": "textvqa/36559",
@@ -4912,7 +5013,21 @@
    "category": "all",
    "pred": "\"Torrà: The Greek\"",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.3333333333333333,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "zorba the greek",
+    "zobra",
+    "the greek",
+    "zorba the greek",
+    "zorba",
+    "zorba the greek",
+    "zorba the greek",
+    "zorba the greek",
+    "zorba the greek",
+    "zorba"
+   ]
   },
   {
    "id": "textvqa/36387",
@@ -4920,7 +5035,21 @@
    "category": "all",
    "pred": "SWR",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "swr",
+    "swr",
+    "swr",
+    "swr",
+    "swr",
+    "swr",
+    "swr",
+    "swr",
+    "swr",
+    "swr"
+   ]
   },
   {
    "id": "textvqa/36333",
@@ -4928,7 +5057,21 @@
    "category": "all",
    "pred": "Panic",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "left",
+    "panic",
+    "panic",
+    "panic",
+    "panic",
+    "panic",
+    "panic",
+    "panic",
+    "panic",
+    "panic"
+   ]
   },
   {
    "id": "textvqa/38219",
@@ -4936,23 +5079,65 @@
    "category": "all",
    "pred": "Lexus",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "lexus",
+    "lexus",
+    "lexus",
+    "lexus",
+    "lexus",
+    "215 g",
+    "lexus",
+    "lexus",
+    "lexus",
+    "the make of car is lexus."
+   ]
   },
   {
    "id": "textvqa/38210",
    "task": "textvqa",
    "category": "all",
-   "pred": "Pirates tickets",
+   "pred": "Tickets",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "for pirates tickets",
+    "for pirates tickets",
+    "for pirates tickets",
+    "for pirates tickets",
+    "for pirates tickets",
+    "for pirate tickets",
+    "for pirates tickets",
+    "for pirates tickets",
+    "for pirates tickets",
+    "for pirates tickets"
+   ]
   },
   {
    "id": "textvqa/36380",
    "task": "textvqa",
    "category": "all",
-   "pred": "Purr-ish",
+   "pred": "Cats",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "family fun",
+    "family fun game",
+    "family fun",
+    "the family fun game",
+    "family fun",
+    "family fun",
+    "family fun",
+    "family fun",
+    "the family fun game ",
+    "family fun"
+   ]
   },
   {
    "id": "textvqa/38127",
@@ -4960,7 +5145,21 @@
    "category": "all",
    "pred": "RICO",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "rio",
+    "rio",
+    "rio",
+    "rio",
+    "rio",
+    "ric",
+    "rio",
+    "rio",
+    "rio",
+    "rio"
+   ]
   },
   {
    "id": "textvqa/38065",
@@ -4968,7 +5167,21 @@
    "category": "all",
    "pred": "Coca-Cola",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "coca-cola",
+    "coca cola",
+    "coca cola",
+    "cocacola",
+    "coca cola",
+    "coco cola",
+    "coca cola",
+    "coca cola",
+    "coca cola ",
+    "coca cola"
+   ]
   },
   {
    "id": "textvqa/38061",
@@ -4976,7 +5189,21 @@
    "category": "all",
    "pred": "3",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "12",
+    "12",
+    "12",
+    "12",
+    "12",
+    "11:44",
+    "12",
+    "12",
+    "12",
+    "12"
+   ]
   },
   {
    "id": "textvqa/38017",
@@ -4984,7 +5211,21 @@
    "category": "all",
    "pred": "Apple",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "macbook",
+    "apple macbook",
+    "mac",
+    "macbook",
+    "macbook",
+    "macbook",
+    "macbook",
+    "macbook",
+    "macbook",
+    "apple macbook"
+   ]
   },
   {
    "id": "textvqa/36270",
@@ -4992,7 +5233,21 @@
    "category": "all",
    "pred": "Welcome",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "welcome",
+    "welcome",
+    "welcome",
+    "welcome",
+    "welcome",
+    "rail canada",
+    "welcome",
+    "beer",
+    "welcome",
+    "answering does not require reading text in the image"
+   ]
   },
   {
    "id": "textvqa/36451",
@@ -5000,7 +5255,21 @@
    "category": "all",
    "pred": "M&L Bank",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "m & i",
+    "korean bank",
+    "m & l",
+    "m&i",
+    "m&l bank",
+    "mn bank",
+    "m&l bank",
+    "m&i",
+    "unanswerable",
+    "m & i"
+   ]
   },
   {
    "id": "textvqa/38116",
@@ -5008,7 +5277,21 @@
    "category": "all",
    "pred": "France",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "unanswerable",
+    "luxembourg ",
+    "letzbuerg",
+    "letzebuerg",
+    "letzebuerg",
+    "unanswerable",
+    "letzebuerg",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable"
+   ]
   },
   {
    "id": "textvqa/38281",
@@ -5016,7 +5299,21 @@
    "category": "all",
    "pred": "Hueber",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "cremant d'alsace",
+    "hueber",
+    "cermant d'alsace",
+    "hueber",
+    "cremant d'alsace ",
+    "cremant d'alsace",
+    "hueber",
+    "hueber",
+    "hueber",
+    "hueber"
+   ]
   },
   {
    "id": "textvqa/38306",
@@ -5024,7 +5321,21 @@
    "category": "all",
    "pred": "Sushi",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "sushi",
+    "sushi",
+    "sushi",
+    "sushi",
+    "sushi",
+    "sushi ",
+    "sushi",
+    "sushi",
+    "sushi",
+    "sushi"
+   ]
   },
   {
    "id": "textvqa/36482",
@@ -5032,7 +5343,21 @@
    "category": "all",
    "pred": "Yes",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/34836",
@@ -5040,7 +5365,21 @@
    "category": "all",
    "pred": "No",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "no",
+    "yes",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no"
+   ]
   },
   {
    "id": "textvqa/38188",
@@ -5048,7 +5387,21 @@
    "category": "all",
    "pred": "Iran",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "in iran",
+    "in iran",
+    "in iran",
+    "iran",
+    "iran",
+    "iran",
+    "iran",
+    "iran",
+    "iran",
+    "iran"
+   ]
   },
   {
    "id": "textvqa/36378",
@@ -5056,7 +5409,21 @@
    "category": "all",
    "pred": "17-27 August",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "17-27 august",
+    "august 17-27",
+    "17-27 august",
+    "17-27 august",
+    "17-27 august",
+    "17-27 august ",
+    "17-27 august",
+    "17-27 august",
+    "17-27 august",
+    "17-27 august"
+   ]
   },
   {
    "id": "textvqa/37961",
@@ -5064,15 +5431,43 @@
    "category": "all",
    "pred": "14",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "14",
+    "14",
+    "akhabara",
+    "14 oz",
+    "14",
+    "14 oz",
+    "14",
+    "14",
+    "14",
+    "14 ounces"
+   ]
   },
   {
    "id": "textvqa/36453",
    "task": "textvqa",
    "category": "all",
-   "pred": "Fanatical",
-   "score": 1.0,
-   "format_ok": true
+   "pred": "Fanatical Support",
+   "score": 0.6666666666666666,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "fanatical",
+    "fanatical",
+    "cloud",
+    "fanatical",
+    "fanatical",
+    "rackspace",
+    "fanatical support",
+    "fans",
+    "fanatical support",
+    "rackspace"
+   ]
   },
   {
    "id": "textvqa/37972",
@@ -5080,15 +5475,43 @@
    "category": "all",
    "pred": "Catedraleseiglesias.com",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "catedraleseiglesias.com",
+    "catedralseiglesias.com",
+    "catedraleseiglesias.com",
+    "catedraleseiglesias.com",
+    "catedraleseiglesias.com",
+    "catedralseiglesias.com",
+    "catedraleseiglesias.com",
+    "catedraleseiglesias.com",
+    "catedraleseiglesias.com",
+    "cateredalesiglesias.com"
+   ]
   },
   {
    "id": "textvqa/38187",
    "task": "textvqa",
    "category": "all",
-   "pred": "Team DolMix",
-   "score": 1.0,
-   "format_ok": true
+   "pred": "Team",
+   "score": 0.0,
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix",
+    "team dolmix"
+   ]
   },
   {
    "id": "textvqa/36452",
@@ -5096,7 +5519,21 @@
    "category": "all",
    "pred": "3",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "answering does not require reading text in the image",
+    "3",
+    "answering does not require reading text in the image",
+    "3",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "not a question",
+    "3",
+    "3"
+   ]
   },
   {
    "id": "textvqa/34646",
@@ -5104,7 +5541,21 @@
    "category": "all",
    "pred": "Chase",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "chase",
+    "chase",
+    "chase",
+    "chase",
+    "chase",
+    "chase",
+    "chase",
+    "chase",
+    "chase",
+    "chase"
+   ]
   },
   {
    "id": "textvqa/36278",
@@ -5112,7 +5563,21 @@
    "category": "all",
    "pred": "Acer",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "acer",
+    "acer",
+    "acer",
+    "acer",
+    "acer",
+    "acer",
+    "acer",
+    "acer",
+    "acer",
+    "acer"
+   ]
   },
   {
    "id": "textvqa/37944",
@@ -5120,7 +5585,21 @@
    "category": "all",
    "pred": "Sean McGrath",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "sean mcgrath",
+    "sean mcgrath",
+    "sean mcgrath",
+    "sean mcgrath",
+    "sean mcgrath",
+    "16th avenue",
+    "sean mcgrath",
+    "sean mcgrath",
+    "sean mcrath",
+    "sean mcgrath"
+   ]
   },
   {
    "id": "textvqa/34769",
@@ -5128,15 +5607,43 @@
    "category": "all",
    "pred": "Cards",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "jack of hearts",
+    "9 of clubs",
+    "9",
+    "spades",
+    "unanswerable",
+    "queen of hearts",
+    "ace of hearts",
+    "9 of spades",
+    "9",
+    "jack of hearts"
+   ]
   },
   {
    "id": "textvqa/34666",
    "task": "textvqa",
    "category": "all",
-   "pred": "Black",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "Red",
+   "score": 0.6666666666666666,
+   "contains": 0.6666666666666666,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "white",
+    "red",
+    "red",
+    "white",
+    "white",
+    "white",
+    "white",
+    "white",
+    "white",
+    "white"
+   ]
   },
   {
    "id": "textvqa/34796",
@@ -5144,7 +5651,21 @@
    "category": "all",
    "pred": "Canada",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "canada",
+    "canada",
+    "canada",
+    "canda",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada"
+   ]
   },
   {
    "id": "textvqa/34870",
@@ -5152,7 +5673,21 @@
    "category": "all",
    "pred": "HelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHel",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "hd",
+    "hd",
+    "hd",
+    "hd",
+    "hd",
+    "hd",
+    "hd",
+    "hd",
+    "hd",
+    "hd"
+   ]
   },
   {
    "id": "textvqa/38124",
@@ -5160,7 +5695,21 @@
    "category": "all",
    "pred": "2013",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013"
+   ]
   },
   {
    "id": "textvqa/34660",
@@ -5168,7 +5717,21 @@
    "category": "all",
    "pred": "50 paise",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "25",
+    "25 paise",
+    "20",
+    "25",
+    "25",
+    "25",
+    "25",
+    "25",
+    "25",
+    "25"
+   ]
   },
   {
    "id": "textvqa/38167",
@@ -5176,7 +5739,21 @@
    "category": "all",
    "pred": "Laser Cutting",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "laser cutting",
+    "laser cutting",
+    "creative coders",
+    "laser cutting",
+    "laser cutting",
+    "laser cutting",
+    "laser cutting",
+    "laser cutting",
+    "laser cutting",
+    "laser cutting"
+   ]
   },
   {
    "id": "textvqa/38262",
@@ -5184,31 +5761,87 @@
    "category": "all",
    "pred": "Black beans",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "black beans",
+    "goya",
+    "black beans",
+    "black",
+    "goya",
+    "goya",
+    "goya",
+    "black beans ",
+    "goya",
+    "goya"
+   ]
   },
   {
    "id": "textvqa/36567",
    "task": "textvqa",
    "category": "all",
-   "pred": "12:12",
+   "pred": "2:30",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "8:05",
+    "8:05",
+    "08:05",
+    "8:06",
+    "8.04,8.07",
+    "8:06",
+    "8:05",
+    "8:05",
+    "8:05",
+    "8:07"
+   ]
   },
   {
    "id": "textvqa/38020",
    "task": "textvqa",
    "category": "all",
-   "pred": "Pass Pass Adlenhoen",
+   "pred": "Pass Aldenhoven",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "kompass",
+    "kompass fur aldenhoven ",
+    "kompass",
+    "kompass",
+    "kompass",
+    "kompass aldenhoven",
+    "kompass fur aldenhoven",
+    "kompass",
+    "kompass",
+    "kompass"
+   ]
   },
   {
    "id": "textvqa/38243",
    "task": "textvqa",
    "category": "all",
-   "pred": "12:16",
+   "pred": "2:16",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "9:12",
+    "9:12",
+    "09",
+    "9:11",
+    "9:12",
+    "yes",
+    "9:11",
+    "9:12",
+    "09:12",
+    "9:12"
+   ]
   },
   {
    "id": "textvqa/38230",
@@ -5216,7 +5849,21 @@
    "category": "all",
    "pred": "Hotel",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "\"el capitan\"",
+    "el capitan",
+    "el capitan",
+    "el capitan",
+    "el capitan",
+    "el capitan",
+    "el capitan",
+    "el capitan",
+    "el capitan",
+    "el capitan"
+   ]
   },
   {
    "id": "textvqa/34723",
@@ -5224,23 +5871,65 @@
    "category": "all",
    "pred": "Star",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "racing",
+    "stars",
+    "answering does not require reading text in the image",
+    "star",
+    "answering does not require reading text in the image",
+    "star",
+    "star",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image"
+   ]
   },
   {
    "id": "textvqa/38290",
    "task": "textvqa",
    "category": "all",
-   "pred": "11:30",
+   "pred": "12:30",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "11:45",
+    "10:45",
+    "11:45",
+    "11:45",
+    "10:45",
+    "10:45",
+    "10:45",
+    "10:45",
+    "10:45",
+    "10:45"
+   ]
   },
   {
    "id": "textvqa/34608",
    "task": "textvqa",
    "category": "all",
-   "pred": "10:45",
+   "pred": "10:44",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "5:41",
+    "5:41",
+    "8:00",
+    "5:41",
+    "5:40",
+    "5:41",
+    "5:42",
+    "5:41",
+    "8:00",
+    "5:41"
+   ]
   },
   {
    "id": "textvqa/38005",
@@ -5248,7 +5937,21 @@
    "category": "all",
    "pred": "Edge",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "edge",
+    "edge",
+    "edge",
+    "edge",
+    "edge",
+    "edge",
+    "legend of the zedla",
+    "edge",
+    "stop",
+    "edge"
+   ]
   },
   {
    "id": "textvqa/34753",
@@ -5256,7 +5959,21 @@
    "category": "all",
    "pred": "39",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "39",
+    "39",
+    "19",
+    "39",
+    "39",
+    "19",
+    "39",
+    "39",
+    "39",
+    "39"
+   ]
   },
   {
    "id": "textvqa/38309",
@@ -5264,7 +5981,21 @@
    "category": "all",
    "pred": "Yes",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "unanswerable",
+    "answering does not require reading text in the image",
+    "yes",
+    "yes",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "tom langley",
+    "yes",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image"
+   ]
   },
   {
    "id": "textvqa/36314",
@@ -5272,7 +6003,21 @@
    "category": "all",
    "pred": "Help!",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "help!",
+    "help!",
+    "help",
+    "help",
+    "help",
+    "help",
+    "help",
+    "help",
+    "help",
+    "help!"
+   ]
   },
   {
    "id": "textvqa/36368",
@@ -5280,15 +6025,43 @@
    "category": "all",
    "pred": "P",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "0",
+    "0",
+    "0",
+    "u, i, o, p, n, j, k, l, m",
+    ";",
+    "0",
+    "0",
+    "h",
+    "0",
+    "0"
+   ]
   },
   {
    "id": "textvqa/36391",
    "task": "textvqa",
    "category": "all",
-   "pred": "11:51 AM",
+   "pred": "11:51",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "11:51 am",
+    "old chub",
+    "11:51am",
+    "11:51",
+    "11:51 am",
+    "11:51",
+    "11:51",
+    "11:51 am",
+    "11:51 am",
+    "11:51 am"
+   ]
   },
   {
    "id": "textvqa/34864",
@@ -5296,7 +6069,21 @@
    "category": "all",
    "pred": "Carnegie Hall",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall",
+    "carnegie hall"
+   ]
   },
   {
    "id": "textvqa/36342",
@@ -5304,7 +6091,21 @@
    "category": "all",
    "pred": "Tonight",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "the lisa debereditis bana",
+    "tonight",
+    "tonight",
+    "tonight",
+    "tonight",
+    "tonight",
+    "tonight",
+    "tonight",
+    "tonight",
+    "the lisa deberedictis"
+   ]
   },
   {
    "id": "textvqa/36522",
@@ -5312,15 +6113,43 @@
    "category": "all",
    "pred": "Scotland",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland",
+    "scotland"
+   ]
   },
   {
    "id": "textvqa/38256",
    "task": "textvqa",
    "category": "all",
-   "pred": "Speech recognition",
+   "pred": "Typewriter",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "computer",
+    "apricot portable",
+    "apricot portable ",
+    "answering does not require reading text in the image",
+    "apricot portable",
+    "apricot portable technology",
+    "answering does not require reading text in the image",
+    "apricot portable computer",
+    "answering does not require reading text in the image",
+    "apricot portable"
+   ]
   },
   {
    "id": "textvqa/38070",
@@ -5328,7 +6157,21 @@
    "category": "all",
    "pred": "H",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc"
+   ]
   },
   {
    "id": "textvqa/37938",
@@ -5336,7 +6179,21 @@
    "category": "all",
    "pred": "Blue",
    "score": 0.3333333333333333,
-   "format_ok": true
+   "contains": 0.3333333333333333,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "white",
+    "white",
+    "white",
+    "white",
+    "7",
+    "white",
+    "white",
+    "white",
+    "blue",
+    "white"
+   ]
   },
   {
    "id": "textvqa/34708",
@@ -5344,7 +6201,21 @@
    "category": "all",
    "pred": "Best Cellar",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "contains": 0.6666666666666666,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "best cellar",
+    "best cellars",
+    "best cellars",
+    "best cellars",
+    "best cellars",
+    "best cellars",
+    "best cellars",
+    "best cellar",
+    "dolphin",
+    "best cellars"
+   ]
   },
   {
    "id": "textvqa/34788",
@@ -5352,7 +6223,21 @@
    "category": "all",
    "pred": "No",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yes",
+    "hates you",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/38315",
@@ -5360,15 +6245,43 @@
    "category": "all",
    "pred": "Exile",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "exile",
+    "exile",
+    "exile",
+    "exile ",
+    "exile",
+    "exile",
+    "exile",
+    "exile",
+    "exile",
+    "exile"
+   ]
   },
   {
    "id": "textvqa/34602",
    "task": "textvqa",
    "category": "all",
-   "pred": "Dakota Digital",
+   "pred": "Dakota",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "nous les gosses",
+    "dakota",
+    "clos culombu",
+    "dakota digital",
+    "dakota",
+    "dakota",
+    "dakota digital",
+    "dakota digital",
+    "dakota",
+    "dakota"
+   ]
   },
   {
    "id": "textvqa/38136",
@@ -5376,7 +6289,21 @@
    "category": "all",
    "pred": "No",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "unanswerable",
+    "no, laptop",
+    "answering does not require reading text in the image",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no"
+   ]
   },
   {
    "id": "textvqa/34619",
@@ -5384,7 +6311,21 @@
    "category": "all",
    "pred": "0%",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "5 and 10",
+    "0",
+    "0%",
+    "0",
+    "5% and 10% ",
+    "0",
+    "0",
+    "0",
+    "10",
+    "0"
+   ]
   },
   {
    "id": "textvqa/38222",
@@ -5392,7 +6333,21 @@
    "category": "all",
    "pred": "No",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "unanswerable",
+    "yes",
+    "yes",
+    "answering does not require reading text in the image",
+    "if that flag is of the country the city is in, then yes",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "unanswerable",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/38107",
@@ -5400,15 +6355,43 @@
    "category": "all",
    "pred": "A",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "v",
+    "v",
+    "v",
+    "v",
+    "v",
+    "s",
+    "v",
+    "v",
+    "s",
+    "v"
+   ]
   },
   {
    "id": "textvqa/36446",
    "task": "textvqa",
    "category": "all",
-   "pred": "Camel",
+   "pred": "Camel Light",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "mountain dew",
+    "mountain dew",
+    "mountain dew soda",
+    "mountain dew",
+    "soda",
+    "mountain dew ",
+    "mountain dew",
+    "mountain dew",
+    "dew",
+    "mountain dew"
+   ]
   },
   {
    "id": "textvqa/34809",
@@ -5416,31 +6399,87 @@
    "category": "all",
    "pred": "Same",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "contains": 0.6666666666666666,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "same same ",
+    "same same",
+    "same same",
+    "same same",
+    "same",
+    "same same",
+    "same same",
+    "same",
+    "same same",
+    "same same"
+   ]
   },
   {
    "id": "textvqa/38201",
    "task": "textvqa",
    "category": "all",
-   "pred": "Turbine",
+   "pred": "TURBINE",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "turbine",
+    "dkb",
+    "dkb",
+    "dkb",
+    "dkb",
+    "turbine",
+    "turbine",
+    "dkb",
+    "turbine",
+    "ewp"
+   ]
   },
   {
    "id": "textvqa/36339",
    "task": "textvqa",
    "category": "all",
-   "pred": "Marvel comics",
+   "pred": "Marvel Comics",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "x-men",
+    "xmen",
+    "x-men, avengers, batman",
+    "the amazing spiderman, devi lish",
+    "devilish and batman",
+    "unanswerable",
+    "x-men",
+    "x-men, avengers, the amazing spider-man",
+    "x-men, batman, and halo",
+    "final crisis, wow, x-men"
+   ]
   },
   {
    "id": "textvqa/36403",
    "task": "textvqa",
    "category": "all",
-   "pred": "One troy oz. 999 fine silver",
+   "pred": "One Troy oz. 999 fine silver",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.3333333333333333,
+   "short": false,
+   "format_ok": true,
+   "answers": [
+    "freedom",
+    "freedom",
+    "freedom",
+    "freedom ",
+    "freedom, 2010, one troy oz. .999 fine silver ",
+    "freedom",
+    "fredo 2010 one troy oz. .999 fine silver",
+    "freedom  one troy oz. 999 fine silver",
+    "one troy oz",
+    "one troy oz. .999 fine silver"
+   ]
   },
   {
    "id": "textvqa/38010",
@@ -5448,15 +6487,43 @@
    "category": "all",
    "pred": "Cargo",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo",
+    "cargo"
+   ]
   },
   {
    "id": "textvqa/36281",
    "task": "textvqa",
    "category": "all",
-   "pred": "Cooking",
+   "pred": "Cooking table",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "food",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe"
+   ]
   },
   {
    "id": "textvqa/38283",
@@ -5464,7 +6531,21 @@
    "category": "all",
    "pred": "Royal Legacy",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "the royal legacy",
+    "royal legacy",
+    "the royal legacy of 1745",
+    "the royal legacy of 1745",
+    "31337",
+    "the royal legacy of 1745",
+    "the royal legacy of 1745",
+    "the royal legacy",
+    "the royal legacy",
+    "royal legacy"
+   ]
   },
   {
    "id": "textvqa/36343",
@@ -5472,7 +6553,21 @@
    "category": "all",
    "pred": "De Benedictis Band",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "the lisa debenedictis band",
+    "the lisa debenedictis band",
+    "the lisa deberedictis band",
+    "the lisa debenedictis band",
+    "the lisa debenedictis",
+    "the lisa deberedictis",
+    "the lisa debenedicts band",
+    "the lisa debenedictis band",
+    "the lisa debenedictis band",
+    "tv"
+   ]
   },
   {
    "id": "textvqa/36353",
@@ -5480,15 +6575,43 @@
    "category": "all",
    "pred": "RIOJA",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "contains": 0.6666666666666666,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "unanswerable",
+    "rioia",
+    "rioja",
+    "prado",
+    "unanswerable",
+    "rioja",
+    "prado",
+    "unanswerable",
+    "prado",
+    "there are no abbreviations"
+   ]
   },
   {
    "id": "textvqa/34628",
    "task": "textvqa",
    "category": "all",
-   "pred": "Willis",
+   "pred": "WILLIS",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "willis ",
+    "willis",
+    "willis",
+    "willis",
+    "willis",
+    "willis",
+    "willis",
+    "willis",
+    "willis",
+    "willis"
+   ]
   },
   {
    "id": "textvqa/38161",
@@ -5496,23 +6619,65 @@
    "category": "all",
    "pred": "Fine food",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "fine food",
+    "fine foods",
+    "fine",
+    "fine",
+    "ac",
+    "fine food",
+    "fine food",
+    "fine",
+    "fine",
+    "fine food"
+   ]
   },
   {
    "id": "textvqa/34747",
    "task": "textvqa",
    "category": "all",
-   "pred": "Ref",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "Army",
+   "score": 1.0,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "army",
+    "army",
+    "army",
+    "army",
+    "everlast",
+    "army",
+    "army",
+    "army",
+    "it is army",
+    "army"
+   ]
   },
   {
    "id": "textvqa/38177",
    "task": "textvqa",
    "category": "all",
-   "pred": "Yellow",
+   "pred": "Duplicates",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8"
+   ]
   },
   {
    "id": "textvqa/37982",
@@ -5520,7 +6685,21 @@
    "category": "all",
    "pred": "Silver",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "black",
+    "black",
+    "black",
+    "black",
+    "black ",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black"
+   ]
   },
   {
    "id": "textvqa/36512",
@@ -5528,7 +6707,21 @@
    "category": "all",
    "pred": "15",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "15",
+    "15",
+    "15",
+    "15",
+    "15",
+    "15",
+    "15",
+    "15",
+    "15",
+    "15"
+   ]
   },
   {
    "id": "textvqa/34691",
@@ -5536,7 +6729,21 @@
    "category": "all",
    "pred": "Koala",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "koala bear",
+    "bear",
+    "koala",
+    "koala",
+    "koala",
+    "koala",
+    "koala",
+    "koala bear",
+    "bear",
+    "koala"
+   ]
   },
   {
    "id": "textvqa/38294",
@@ -5544,7 +6751,21 @@
    "category": "all",
    "pred": "YK",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "via amos",
+    "vik embedded",
+    "embedded",
+    "vik",
+    "unanswerable",
+    "nik",
+    "vik embedded",
+    "via",
+    "via",
+    "via"
+   ]
   },
   {
    "id": "textvqa/38314",
@@ -5552,7 +6773,21 @@
    "category": "all",
    "pred": "No",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yes",
+    "yes",
+    "toms",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/37948",
@@ -5560,7 +6795,21 @@
    "category": "all",
    "pred": "James Wong Howe",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "charles grayson",
+    "james wong howe",
+    "james wong howe",
+    "james wong howe",
+    "james wong howe",
+    "james wong howe",
+    "charles grayson",
+    "james wong howe",
+    "james wong howe",
+    "james wong howe"
+   ]
   },
   {
    "id": "textvqa/34722",
@@ -5568,23 +6817,65 @@
    "category": "all",
    "pred": "MUG",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "mug",
+    "mug",
+    "2011",
+    "mug",
+    "mug",
+    "muc",
+    "mug",
+    "mug",
+    "mug",
+    "u"
+   ]
   },
   {
    "id": "textvqa/37989",
    "task": "textvqa",
    "category": "all",
-   "pred": "16435R",
-   "score": 1.0,
-   "format_ok": true
+   "pred": "Train number",
+   "score": 0.0,
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "16435r",
+    "accessible",
+    "16435r",
+    "16435",
+    "16435r",
+    "16435",
+    "16435",
+    "16435r",
+    "16435",
+    "16435r"
+   ]
   },
   {
    "id": "textvqa/36463",
    "task": "textvqa",
    "category": "all",
-   "pred": "Celebrations",
+   "pred": "Sesquicent celebrations",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "sesquicentenary",
+    "newton sesquicentenary",
+    "newton sesquicentennial celebrations",
+    "newton swsquicentenary",
+    "newtown sesquincentenary",
+    "sesquicentennial",
+    "newtown sesquicentenary celebrations",
+    "newtown sesquicententary",
+    "newtown sesquicentenary celebrations",
+    "sesquicentenary"
+   ]
   },
   {
    "id": "textvqa/34800",
@@ -5592,31 +6883,87 @@
    "category": "all",
    "pred": "Red wine",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "la grande blanche",
+    "la grande blanche",
+    "la grande blanche",
+    "la grande blanche",
+    "la grande blanche ",
+    "la grande blanche",
+    "la grande blanche",
+    "la grande blanche",
+    "la grande blanche",
+    "books"
+   ]
   },
   {
    "id": "textvqa/36289",
    "task": "textvqa",
    "category": "all",
-   "pred": "Apple",
-   "score": 0.3333333333333333,
-   "format_ok": true
+   "pred": "Apple phone",
+   "score": 0.0,
+   "contains": 0.3333333333333333,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "iphone",
+    "iphone",
+    "apple",
+    "iphone",
+    "iphone",
+    "iphone",
+    "iphone",
+    "iphone",
+    "iphone",
+    "iphone"
+   ]
   },
   {
    "id": "textvqa/36436",
    "task": "textvqa",
    "category": "all",
-   "pred": "Peppa",
+   "pred": "Peop",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "soft farm",
+    "soft farm",
+    "soft farm",
+    "farm animal",
+    "soft farm",
+    "soft farm",
+    "soft farm",
+    "soft farm",
+    "soft farm",
+    "soft farm"
+   ]
   },
   {
    "id": "textvqa/36277",
    "task": "textvqa",
    "category": "all",
-   "pred": "Carona",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "Corona Extra",
+   "score": 0.6666666666666666,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "corona",
+    "corona extra",
+    "corona",
+    "corona",
+    "corona",
+    "corona",
+    "corona",
+    "corona",
+    "corona",
+    "corona extra"
+   ]
   },
   {
    "id": "textvqa/36424",
@@ -5624,7 +6971,21 @@
    "category": "all",
    "pred": "Lenovo",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "lenovo",
+    "levono",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenova",
+    "lenovo",
+    "lenovo",
+    "lenovo",
+    "lenovo"
+   ]
   },
   {
    "id": "textvqa/36388",
@@ -5632,15 +6993,43 @@
    "category": "all",
    "pred": "Oracle",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "oracle",
+    "oracle ",
+    "oracle",
+    "oracle",
+    "oracle",
+    "oracle",
+    "oracle",
+    "oracle",
+    "oracle",
+    "oracle"
+   ]
   },
   {
    "id": "textvqa/36338",
    "task": "textvqa",
    "category": "all",
-   "pred": "Traffic sign",
+   "pred": "Traffic",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "4-way",
+    "stop",
+    "4-way",
+    "4-way",
+    "4-way",
+    "4 way ",
+    "4-way",
+    "4-way",
+    "4-way",
+    "4-way"
+   ]
   },
   {
    "id": "textvqa/36366",
@@ -5648,7 +7037,21 @@
    "category": "all",
    "pred": "North Carolina",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "north carolina",
+    "north carolina",
+    "north carolina",
+    "north carolina",
+    "north carolina",
+    "north carolina",
+    "abc-0000",
+    "north carolina",
+    "north carolina",
+    "north carolina"
+   ]
   },
   {
    "id": "textvqa/38215",
@@ -5656,15 +7059,43 @@
    "category": "all",
    "pred": "Saab",
    "score": 0.3333333333333333,
-   "format_ok": true
+   "contains": 0.3333333333333333,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "xerox",
+    "xerox",
+    "xerox",
+    "xerox",
+    "xerox",
+    "xerox",
+    "xerox",
+    "xerox",
+    "xerox",
+    "saab"
+   ]
   },
   {
    "id": "textvqa/36361",
    "task": "textvqa",
    "category": "all",
-   "pred": "Locomotive",
+   "pred": "Train",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa",
+    "fepasa"
+   ]
   },
   {
    "id": "textvqa/38093",
@@ -5672,7 +7103,21 @@
    "category": "all",
    "pred": "1, 2, 3",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "contains": 0.6666666666666666,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "123",
+    "123",
+    "123",
+    "123",
+    "123",
+    "123",
+    "123",
+    "1 2 3",
+    "123",
+    "1 2 3"
+   ]
   },
   {
    "id": "textvqa/38110",
@@ -5680,7 +7125,21 @@
    "category": "all",
    "pred": "2:30",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "1:49",
+    "2:49",
+    "1:49",
+    "1:49",
+    "7:18",
+    "1:47",
+    "1:49",
+    "2:48",
+    "1:48",
+    "10:10"
+   ]
   },
   {
    "id": "textvqa/34718",
@@ -5688,15 +7147,43 @@
    "category": "all",
    "pred": "Netherlands",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "holland ",
+    "holland",
+    "holland",
+    "holland",
+    "in memoriam",
+    "holland",
+    "holland",
+    "holland",
+    "holland",
+    "unanswerable"
+   ]
   },
   {
    "id": "textvqa/36534",
    "task": "textvqa",
    "category": "all",
-   "pred": "Banca Transilvania",
-   "score": 1.0,
-   "format_ok": true
+   "pred": "Banca",
+   "score": 0.0,
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "banca transilvania",
+    "banca translivania",
+    "banca transilvania",
+    "banca transilvania",
+    "banca transvilvania",
+    "transilvania",
+    "banca transilvania",
+    "banca transilvania",
+    "banca transilvania",
+    "banca transilvania"
+   ]
   },
   {
    "id": "textvqa/38073",
@@ -5704,7 +7191,21 @@
    "category": "all",
    "pred": "Canada",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada",
+    "canada"
+   ]
   },
   {
    "id": "textvqa/36539",
@@ -5712,7 +7213,21 @@
    "category": "all",
    "pred": "Prescriptions Cosmetics",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "katz",
+    "katz drugs",
+    "katz drugs",
+    "katz drugs ",
+    "katz drugs",
+    "katz drugs",
+    "memorial day",
+    "katz drugs",
+    "katy drugs",
+    "katz drugs"
+   ]
   },
   {
    "id": "textvqa/36545",
@@ -5720,23 +7235,65 @@
    "category": "all",
    "pred": "Left turns",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "no left turns",
+    "no left turns",
+    "left turns",
+    "no left turns",
+    "left turns",
+    "no left turns",
+    "left turns",
+    "no left turns",
+    "no left turns",
+    "no left turns"
+   ]
   },
   {
    "id": "textvqa/36490",
    "task": "textvqa",
    "category": "all",
-   "pred": "Cross Out",
+   "pred": "Cross Bucket",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "track rabbit",
+    "yes",
+    "yes",
+    "yes",
+    "yes, the right one",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/34807",
    "task": "textvqa",
    "category": "all",
-   "pred": "VFW",
-   "score": 1.0,
-   "format_ok": true
+   "pred": "WFV",
+   "score": 0.0,
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "veterans of foreign wars",
+    "vfw",
+    "veterans of foreign wars",
+    "vfw",
+    "vfw",
+    "vfw",
+    "vfw",
+    "vfw veterans of foreign wars",
+    "vfw",
+    "vfw"
+   ]
   },
   {
    "id": "textvqa/36399",
@@ -5744,7 +7301,21 @@
    "category": "all",
    "pred": "Puma",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "puma",
+    "puma",
+    "puma",
+    "puma",
+    "puma",
+    "puma",
+    "puma",
+    "puma",
+    "puma",
+    "puma"
+   ]
   },
   {
    "id": "textvqa/36528",
@@ -5752,7 +7323,21 @@
    "category": "all",
    "pred": "22",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "22",
+    "22",
+    "h",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22 "
+   ]
   },
   {
    "id": "textvqa/38264",
@@ -5760,15 +7345,43 @@
    "category": "all",
    "pred": "Perscriptives",
    "score": 0.3333333333333333,
-   "format_ok": true
+   "contains": 0.3333333333333333,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "prescriptives",
+    "px prescriptives",
+    "px prescriptives",
+    "px prescriptives",
+    "px prescriptives",
+    "px prescriptives",
+    "px perscriptives",
+    "perscriptives",
+    "px presciptives",
+    "px prescriptives"
+   ]
   },
   {
    "id": "textvqa/34869",
    "task": "textvqa",
    "category": "all",
-   "pred": "HelHelHelHelHelHelHelHelHelHelHelHelHelHelHelHel",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "Fox HD",
+   "score": 0.6666666666666666,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "fox",
+    "fox hd",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "joma",
+    "fox hd"
+   ]
   },
   {
    "id": "textvqa/34749",
@@ -5776,7 +7389,21 @@
    "category": "all",
    "pred": "Study",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "do you want to study in the u.s.a.?",
+    "do you want to study in the u.s.a.?",
+    "do you want to study in the usa",
+    "do you want to study in the u.s.a?",
+    "do you want to study in the usa?",
+    "do you want to study in the u.s.a",
+    "do you want to study in the u.s.a.?",
+    "do you want to study in the usa?",
+    "do you want to study in usa?",
+    "do you want to study in the usa?"
+   ]
   },
   {
    "id": "textvqa/38317",
@@ -5784,7 +7411,21 @@
    "category": "all",
    "pred": "No",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "unanswerable",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "no"
+   ]
   },
   {
    "id": "textvqa/38248",
@@ -5792,23 +7433,65 @@
    "category": "all",
    "pred": "4",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "answering does not require reading text in the image",
+    "5",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "5",
+    "5",
+    "5"
+   ]
   },
   {
    "id": "textvqa/36374",
    "task": "textvqa",
    "category": "all",
-   "pred": "Socet",
+   "pred": "Match",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "soccer",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "soccer",
+    "soccer",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image"
+   ]
   },
   {
    "id": "textvqa/36448",
    "task": "textvqa",
    "category": "all",
-   "pred": "Number 27",
+   "pred": "27",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2"
+   ]
   },
   {
    "id": "textvqa/34888",
@@ -5816,7 +7499,21 @@
    "category": "all",
    "pred": "Porcelai",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "portario",
+    "unanswerable",
+    "portland",
+    "portarie",
+    "portaris",
+    "portaria",
+    "portario",
+    "portaric ",
+    "portica",
+    "porter"
+   ]
   },
   {
    "id": "textvqa/38162",
@@ -5824,7 +7521,21 @@
    "category": "all",
    "pred": "Shell",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "shell",
+    "shell",
+    "shell",
+    "shell",
+    "shell",
+    "shell",
+    "shell",
+    "shell",
+    "shell",
+    "shell"
+   ]
   },
   {
    "id": "textvqa/38327",
@@ -5832,7 +7543,21 @@
    "category": "all",
    "pred": "2013",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013",
+    "2013"
+   ]
   },
   {
    "id": "textvqa/36547",
@@ -5840,7 +7565,21 @@
    "category": "all",
    "pred": "Malaysia",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "peachtree",
+    "yes",
+    "no",
+    "no",
+    "yes",
+    "yes",
+    "yes "
+   ]
   },
   {
    "id": "textvqa/34701",
@@ -5848,7 +7587,21 @@
    "category": "all",
    "pred": "Budweiser",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "contains": 0.6666666666666666,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "a clock",
+    "demonized",
+    "unanswerable",
+    "answering does not require reading text in the image",
+    "budweiser",
+    "a",
+    "budweiser",
+    "budweiser logo and clock hands",
+    "bird",
+    "clock"
+   ]
   },
   {
    "id": "textvqa/38062",
@@ -5856,7 +7609,21 @@
    "category": "all",
    "pred": "8 days",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "8",
+    "8 days",
+    "9 days",
+    " 8",
+    "8",
+    "8",
+    "8 days ",
+    "8",
+    "8",
+    "8"
+   ]
   },
   {
    "id": "textvqa/34786",
@@ -5864,7 +7631,21 @@
    "category": "all",
    "pred": "Tapiz",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "tapiz",
+    "tapiz",
+    "school",
+    "tapiz",
+    "tapiz",
+    "tapiz malbec",
+    "tapiz",
+    "tapiz",
+    "tapiz malbec",
+    "tapiz"
+   ]
   },
   {
    "id": "textvqa/34887",
@@ -5872,7 +7653,21 @@
    "category": "all",
    "pred": "SBC Park",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "game time budweiser",
+    "game time budweiser",
+    "game time budweiser",
+    "game time budweiser",
+    "game time  budweiser ",
+    "game time budweiser",
+    "game time budweiser",
+    "gametime",
+    "game time",
+    "game time"
+   ]
   },
   {
    "id": "textvqa/34696",
@@ -5880,15 +7675,43 @@
    "category": "all",
    "pred": "648",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "648-home",
+    "648 home",
+    "684-home",
+    "648-home",
+    "648 home",
+    "648-home",
+    "648-home",
+    "648-home",
+    "648-home",
+    "648 home"
+   ]
   },
   {
    "id": "textvqa/34774",
    "task": "textvqa",
    "category": "all",
-   "pred": "Red Roach",
+   "pred": "Original Ale",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "red hook",
+    "redhook",
+    "redhook esb",
+    "red hook",
+    "redhook esb",
+    "red hook",
+    "red hook",
+    "red hook",
+    "redhook",
+    "red hook"
+   ]
   },
   {
    "id": "textvqa/36427",
@@ -5896,15 +7719,43 @@
    "category": "all",
    "pred": "1919",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "1919",
+    "1919",
+    "since 1919",
+    "1919",
+    "1919",
+    "1919",
+    "1919",
+    "since 1919",
+    "1919",
+    "1919"
+   ]
   },
   {
    "id": "textvqa/34752",
    "task": "textvqa",
    "category": "all",
-   "pred": "Terrace Hotel",
-   "score": 0.3333333333333333,
-   "format_ok": true
+   "pred": "Blair",
+   "score": 0.0,
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "unanswerable",
+    "terrace hotel",
+    "unanswerable",
+    "unanswerable",
+    "stahls",
+    "unanswerable",
+    "unanswerable",
+    "stahls",
+    "stahls",
+    "stahls"
+   ]
   },
   {
    "id": "textvqa/38101",
@@ -5912,7 +7763,21 @@
    "category": "all",
    "pred": "Yield",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yeild",
+    "yield",
+    "yield",
+    "yield",
+    "yield",
+    "yield",
+    "yield",
+    "yield for it",
+    "yield",
+    "yield"
+   ]
   },
   {
    "id": "textvqa/34779",
@@ -5920,7 +7785,21 @@
    "category": "all",
    "pred": "Pepsi",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi",
+    "pepsi"
+   ]
   },
   {
    "id": "textvqa/36498",
@@ -5928,7 +7807,21 @@
    "category": "all",
    "pred": "Neurotransmission",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "schizophrenia and civilization ",
+    "cognitive transformation",
+    "civilization",
+    "neuroscience",
+    "schizophrenia and civilization",
+    "schizophrenia & civilization",
+    "schizophrenia and civilization",
+    "schizophrenia & civilization ",
+    "unanswerable",
+    "schizophrenia & civilization "
+   ]
   },
   {
    "id": "textvqa/34773",
@@ -5936,7 +7829,21 @@
    "category": "all",
    "pred": "Virginia",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "virginia",
+    "virginia",
+    "virginia",
+    "virgina",
+    "virginia",
+    "virgina",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia"
+   ]
   },
   {
    "id": "textvqa/34607",
@@ -5944,15 +7851,43 @@
    "category": "all",
    "pred": "2",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22"
+   ]
   },
   {
    "id": "textvqa/37964",
    "task": "textvqa",
    "category": "all",
-   "pred": "Cebu Ferry 3",
-   "score": 0.3333333333333333,
-   "format_ok": true
+   "pred": "Cebu Ferries",
+   "score": 1.0,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "cebu ferries",
+    "cebu ferries",
+    "cebu ferry 3",
+    "cebu ferries",
+    "cebu ferries",
+    "ceru ferries",
+    "cebu ferries",
+    "ceba ferry 3",
+    "cebu ferries",
+    "cebu ferries"
+   ]
   },
   {
    "id": "textvqa/34895",
@@ -5960,7 +7895,21 @@
    "category": "all",
    "pred": "Japanese",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "english",
+    "english",
+    "english",
+    "english",
+    "english",
+    "english",
+    "english",
+    "english",
+    "english",
+    "english"
+   ]
   },
   {
    "id": "textvqa/38304",
@@ -5968,15 +7917,43 @@
    "category": "all",
    "pred": "Blackbaud",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "blackbaud",
+    "blackbaud",
+    "team blackbaud",
+    "team blackbaud ",
+    "blackbaud",
+    "blackbaud",
+    "team blackbaud",
+    "blackbaud",
+    "blackbaud",
+    "blackbaud"
+   ]
   },
   {
    "id": "textvqa/38171",
    "task": "textvqa",
    "category": "all",
-   "pred": "11870",
-   "score": 1.0,
-   "format_ok": true
+   "pred": "Extraordinary card",
+   "score": 0.0,
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "11870",
+    "11870",
+    "11870",
+    "11870",
+    "11870",
+    "11870",
+    "11870",
+    "nationals.com",
+    "11870",
+    "11870"
+   ]
   },
   {
    "id": "textvqa/34649",
@@ -5984,7 +7961,21 @@
    "category": "all",
    "pred": "One dollar",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "one penny",
+    "one cent",
+    "one penny",
+    "one penny",
+    "one penny",
+    "one penny",
+    "one penny",
+    "one penny",
+    "one penny",
+    "one penny"
+   ]
   },
   {
    "id": "textvqa/34643",
@@ -5992,7 +7983,21 @@
    "category": "all",
    "pred": "No",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "2002",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/36365",
@@ -6000,15 +8005,43 @@
    "category": "all",
    "pred": "Yes",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "answering does not require reading text in the image",
+    "gatdns",
+    "yes",
+    "yes",
+    "unanswerable",
+    "yes",
+    "unanswerable"
+   ]
   },
   {
    "id": "textvqa/38261",
    "task": "textvqa",
    "category": "all",
-   "pred": "El Regalo Reyes Magos",
+   "pred": "gift gift gift gift gift gift gift gift gift gift gift gift gift gift gift gift",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": false,
+   "format_ok": true,
+   "answers": [
+    "el regalo de los reyes magos",
+    "unanswerable",
+    "unanswerable",
+    "el regalo de los reyes magos",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "el regalo de los reyes magos"
+   ]
   },
   {
    "id": "textvqa/38330",
@@ -6016,15 +8049,43 @@
    "category": "all",
    "pred": "9",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "9",
+    "oh, lola!",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9"
+   ]
   },
   {
    "id": "textvqa/36408",
    "task": "textvqa",
    "category": "all",
-   "pred": "New York",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "Brooklyn Bridge",
+   "score": 1.0,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "brooklyn bridge",
+    "brooklyn bridge",
+    "brooklyn bridge",
+    "brooklyn",
+    "brooklyn",
+    "brooklyn ",
+    "brooklyn bridge",
+    "brooklyn",
+    "brooklyn",
+    "brooklyn"
+   ]
   },
   {
    "id": "textvqa/38266",
@@ -6032,7 +8093,21 @@
    "category": "all",
    "pred": "American Apparel",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel",
+    "american apparel"
+   ]
   },
   {
    "id": "textvqa/38004",
@@ -6040,7 +8115,21 @@
    "category": "all",
    "pred": "West",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "contains": 0.6666666666666666,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "now... here's the tip-off!",
+    "west",
+    "west side",
+    "west side",
+    "west",
+    "left",
+    "west side",
+    "west side, left",
+    "west side",
+    "west side"
+   ]
   },
   {
    "id": "textvqa/34825",
@@ -6048,7 +8137,21 @@
    "category": "all",
    "pred": "Green",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "packers",
+    "packers",
+    "packers",
+    "packers",
+    "packers",
+    "packers",
+    "packers",
+    "packers",
+    "packers",
+    "packers"
+   ]
   },
   {
    "id": "textvqa/36459",
@@ -6056,7 +8159,21 @@
    "category": "all",
    "pred": "Virginia",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia",
+    "virginia"
+   ]
   },
   {
    "id": "textvqa/36531",
@@ -6064,7 +8181,21 @@
    "category": "all",
    "pred": "16-18 July 2015",
    "score": 0.3333333333333333,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "16th-18th july 2015",
+    "16-18 july 2015",
+    "july 2015",
+    "16th-18th july 2015",
+    "the fifth elephant",
+    "16th - 18th july 2015",
+    "16th - 18th july 2015",
+    "16th-18th july 2015",
+    "july 2015",
+    "16th-18th july 2015"
+   ]
   },
   {
    "id": "textvqa/37985",
@@ -6072,15 +8203,43 @@
    "category": "all",
    "pred": "Adidas",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "adidas",
+    "adidas",
+    "adidas",
+    "adidas",
+    "adidas",
+    "midnight moon",
+    "adidas",
+    "adidas",
+    "adidas",
+    "adidas"
+   ]
   },
   {
    "id": "textvqa/34731",
    "task": "textvqa",
    "category": "all",
-   "pred": "FurMaster",
+   "pred": "Furmaster",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "ats",
+    "ats",
+    "ats",
+    "ats",
+    "ats",
+    "ats",
+    "ats",
+    "ats",
+    "ats",
+    "ats euromaster"
+   ]
   },
   {
    "id": "textvqa/34782",
@@ -6088,7 +8247,21 @@
    "category": "all",
    "pred": "390",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "390",
+    "390",
+    "390",
+    "390",
+    "390",
+    "390",
+    "390",
+    "390",
+    "390",
+    "390"
+   ]
   },
   {
    "id": "textvqa/34688",
@@ -6096,7 +8269,21 @@
    "category": "all",
    "pred": "Fox",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox",
+    "fox"
+   ]
   },
   {
    "id": "textvqa/38308",
@@ -6104,7 +8291,21 @@
    "category": "all",
    "pred": "Google",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "google",
+    "google",
+    "google",
+    "google",
+    "google",
+    "google",
+    "google",
+    "google",
+    "google ",
+    "google"
+   ]
   },
   {
    "id": "textvqa/38066",
@@ -6112,15 +8313,43 @@
    "category": "all",
    "pred": "Tachymeter",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter",
+    "tachymeter"
+   ]
   },
   {
    "id": "textvqa/38094",
    "task": "textvqa",
    "category": "all",
-   "pred": "30x",
+   "pred": "30",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "456",
+    "456",
+    "456",
+    "456",
+    "456",
+    "456",
+    "456",
+    "456",
+    "456",
+    "456"
+   ]
   },
   {
    "id": "textvqa/38034",
@@ -6128,7 +8357,21 @@
    "category": "all",
    "pred": "Adidas",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "nike",
+    "nike",
+    "nike",
+    "nike",
+    "nike",
+    "nike",
+    "nike",
+    "nike",
+    "nike",
+    "nike"
+   ]
   },
   {
    "id": "textvqa/38125",
@@ -6136,23 +8379,65 @@
    "category": "all",
    "pred": "Yes",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "foreign agents",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes ",
+    "yes",
+    "yes ",
+    "retouch methods co. inc."
+   ]
   },
   {
    "id": "textvqa/38117",
    "task": "textvqa",
    "category": "all",
-   "pred": "2023",
+   "pred": "2006",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "2008",
+    "2002",
+    "2008",
+    "2000",
+    "2008",
+    "2008",
+    "2008",
+    "2000",
+    "2008",
+    "2008"
+   ]
   },
   {
    "id": "textvqa/36449",
    "task": "textvqa",
    "category": "all",
-   "pred": "Karmstrong",
+   "pred": "KAI",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "skol",
+    "skoj",
+    "koi",
+    "skoj",
+    "skoj",
+    "skoi",
+    "skoj",
+    "skol",
+    "skol",
+    "no"
+   ]
   },
   {
    "id": "textvqa/36551",
@@ -6160,15 +8445,43 @@
    "category": "all",
    "pred": "Philips",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "philips ",
+    "philips",
+    "philips",
+    "philips",
+    "philips ",
+    "philips",
+    "phillips",
+    "philips",
+    "phillips",
+    "philips"
+   ]
   },
   {
    "id": "textvqa/34816",
    "task": "textvqa",
    "category": "all",
-   "pred": "Schön um cerveja nova",
+   "pred": "Schneider",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "schin",
+    "schin",
+    "schin",
+    "nova schin um cervejao",
+    "schin um cervejao",
+    "schinum",
+    "schin",
+    "nova schin",
+    "schin",
+    "schin"
+   ]
   },
   {
    "id": "textvqa/38282",
@@ -6176,15 +8489,43 @@
    "category": "all",
    "pred": "Rose wine",
    "score": 0.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "cremant d'alsace rose cuvee valentin",
+    "cremant d'alsace rose",
+    "rose",
+    "rose",
+    "cremant d'alsace",
+    "cremant d'alsace rose",
+    "cremant d'alsace",
+    "rose cuvee valentin",
+    "rose",
+    "rose"
+   ]
   },
   {
    "id": "textvqa/34766",
    "task": "textvqa",
    "category": "all",
-   "pred": "Matchbox",
+   "pred": "Rose",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "rosebud",
+    "rosebud",
+    "rosebud",
+    "rosebud matches",
+    "rosebud",
+    "rosebud",
+    "rosebud",
+    "rosebud",
+    "rosebud",
+    "rosebud"
+   ]
   },
   {
    "id": "textvqa/34705",
@@ -6192,7 +8533,21 @@
    "category": "all",
    "pred": "2011",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "2011",
+    "2011",
+    "2011",
+    "2011",
+    "2011",
+    "2011",
+    "2011",
+    "2011",
+    "2011",
+    "2011"
+   ]
   },
   {
    "id": "textvqa/38147",
@@ -6200,15 +8555,43 @@
    "category": "all",
    "pred": "23",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "23",
+    "23",
+    "23",
+    "23",
+    "23",
+    "23",
+    "23",
+    "23",
+    "23",
+    "23"
+   ]
   },
   {
    "id": "textvqa/34783",
    "task": "textvqa",
    "category": "all",
-   "pred": "Silca",
+   "pred": "ARSINA",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "clor",
+    "clor",
+    "clor",
+    "clor",
+    "heli",
+    "clor",
+    "clor",
+    "clor",
+    "clor",
+    "clor"
+   ]
   },
   {
    "id": "textvqa/38209",
@@ -6216,15 +8599,43 @@
    "category": "all",
    "pred": "Pirates",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "pirates",
+    "2",
+    "pirates",
+    "pirates",
+    "fort pirates",
+    "pirate",
+    "pirates",
+    "the pirates",
+    "none",
+    "fox pirates"
+   ]
   },
   {
    "id": "textvqa/36435",
    "task": "textvqa",
    "category": "all",
-   "pred": "Farm animals",
-   "score": 1.0,
-   "format_ok": true
+   "pred": "Animals",
+   "score": 0.0,
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "farm animals",
+    "farm animals",
+    "farm animals",
+    "farm animals",
+    "farm",
+    "farm animals",
+    "farm",
+    "farm",
+    "farm",
+    "farm"
+   ]
   },
   {
    "id": "textvqa/34822",
@@ -6232,7 +8643,21 @@
    "category": "all",
    "pred": "9:09",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "9:09",
+    "9:09",
+    "9:09",
+    "no",
+    "9:09",
+    "9:09",
+    "9:09",
+    "9:09",
+    "9:09",
+    "9:09"
+   ]
   },
   {
    "id": "textvqa/36402",
@@ -6240,7 +8665,21 @@
    "category": "all",
    "pred": "2010",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "2010",
+    "2010",
+    "2010",
+    "2010",
+    "2010",
+    "2010",
+    "2010",
+    "2010",
+    "2010",
+    "no"
+   ]
   },
   {
    "id": "textvqa/36371",
@@ -6248,7 +8687,21 @@
    "category": "all",
    "pred": "Graffiti",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "bush",
+    "bush",
+    "bush",
+    "bush",
+    "bush.",
+    "busil",
+    "bush.",
+    "bush",
+    "bush.",
+    "all way"
+   ]
   },
   {
    "id": "textvqa/38099",
@@ -6256,15 +8709,43 @@
    "category": "all",
    "pred": "49",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49"
+   ]
   },
   {
    "id": "textvqa/38239",
    "task": "textvqa",
    "category": "all",
-   "pred": "Push over",
+   "pred": "Transliteration",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover",
+    "pushover"
+   ]
   },
   {
    "id": "textvqa/38050",
@@ -6272,7 +8753,21 @@
    "category": "all",
    "pred": "Braos",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio",
+    "scott baio"
+   ]
   },
   {
    "id": "textvqa/38025",
@@ -6280,7 +8775,21 @@
    "category": "all",
    "pred": "Laughter",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "laughter",
+    "laughter",
+    "laughter",
+    "laughter",
+    "laughter",
+    "laughter",
+    "of luaghter",
+    "laughter",
+    "laughter",
+    "laughter"
+   ]
   },
   {
    "id": "textvqa/38006",
@@ -6288,7 +8797,21 @@
    "category": "all",
    "pred": "Alban",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "albany, new york",
+    "albany ny",
+    "albany",
+    "albany",
+    "albany",
+    "albany, ny",
+    "albany",
+    "albany, n.y.",
+    "albany ny",
+    "albany"
+   ]
   },
   {
    "id": "textvqa/38030",
@@ -6296,7 +8819,21 @@
    "category": "all",
    "pred": "B118",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "118",
+    "118",
+    "118",
+    "b118",
+    "118",
+    "b118",
+    "b118",
+    "b118",
+    "b118",
+    "118"
+   ]
   },
   {
    "id": "textvqa/36548",
@@ -6304,15 +8841,43 @@
    "category": "all",
    "pred": "700",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "700",
+    "700",
+    "700",
+    "700",
+    "700",
+    "700",
+    "700",
+    "700",
+    "700",
+    "700"
+   ]
   },
   {
    "id": "textvqa/34714",
    "task": "textvqa",
    "category": "all",
-   "pred": "Page 30",
+   "pred": "32",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "78",
+    "yes",
+    "78",
+    "78",
+    "78",
+    "civic",
+    "78",
+    "78",
+    "78",
+    "78"
+   ]
   },
   {
    "id": "textvqa/37949",
@@ -6320,7 +8885,21 @@
    "category": "all",
    "pred": "James Wong Howe",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "charles grayson",
+    "charles grayson",
+    "charles grayson",
+    "charles grayson",
+    "james wong howe",
+    "charles grayson",
+    "james wong howe",
+    "james wong howe",
+    "charles grayson",
+    "charles grayson"
+   ]
   },
   {
    "id": "textvqa/38237",
@@ -6328,23 +8907,65 @@
    "category": "all",
    "pred": "Cheese",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac",
+    "big mac"
+   ]
   },
   {
    "id": "textvqa/37962",
    "task": "textvqa",
    "category": "all",
-   "pred": "Red Cup Living",
-   "score": 1.0,
-   "format_ok": true
+   "pred": "Living",
+   "score": 0.0,
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "red cup",
+    "red cup living",
+    "red cup living",
+    "bred cup",
+    "red cup",
+    "red cup living",
+    "red cup",
+    "red cup",
+    "red cup",
+    "red cup"
+   ]
   },
   {
    "id": "textvqa/37967",
    "task": "textvqa",
    "category": "all",
-   "pred": "Recycle",
+   "pred": "Packing",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "2009",
+    "saton",
+    "russell",
+    "russel",
+    "russell",
+    "russell st",
+    "russell",
+    "russell",
+    "russell st",
+    "weenjoy"
+   ]
   },
   {
    "id": "textvqa/37955",
@@ -6352,7 +8973,21 @@
    "category": "all",
    "pred": "ATM",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "atam",
+    "atama",
+    "atama",
+    "atam",
+    "atama",
+    "atam",
+    "atama",
+    "atam",
+    "atama",
+    "atam"
+   ]
   },
   {
    "id": "textvqa/38258",
@@ -6360,7 +8995,21 @@
    "category": "all",
    "pred": "2013",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "20.06.2013",
+    "20.06.2013",
+    "20.06.2013",
+    "20.06.2013",
+    "mcdonnell douglas dc-9",
+    "20.06.2013",
+    "20.06.2013",
+    "20.06.2013",
+    "20.06.2013",
+    "20.06.2013"
+   ]
   },
   {
    "id": "textvqa/34655",
@@ -6368,7 +9017,21 @@
    "category": "all",
    "pred": "9",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9"
+   ]
   },
   {
    "id": "textvqa/38170",
@@ -6376,7 +9039,21 @@
    "category": "all",
    "pred": "B",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "b",
+    "b",
+    "b",
+    "b",
+    "b",
+    "b",
+    "b",
+    "b",
+    "b",
+    "b"
+   ]
   },
   {
    "id": "textvqa/34614",
@@ -6384,23 +9061,65 @@
    "category": "all",
    "pred": "Bud Light",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "bud light",
+    "bud light",
+    "bud light",
+    "bud light",
+    "all 2 liters",
+    "bud light",
+    "bud light",
+    "bud light",
+    "bud light",
+    "bud light"
+   ]
   },
   {
    "id": "textvqa/38212",
    "task": "textvqa",
    "category": "all",
-   "pred": "Two",
+   "pred": "2",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "4",
+    "3",
+    "yes",
+    "4",
+    "4",
+    "4",
+    "4",
+    "3",
+    "3",
+    "3"
+   ]
   },
   {
    "id": "textvqa/34837",
    "task": "textvqa",
    "category": "all",
-   "pred": "Laffine",
+   "pred": "Affine",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "immigres",
+    "fin",
+    "la",
+    "la fin des immigres",
+    "la",
+    "la fin",
+    "des",
+    "lafin",
+    "la",
+    "des"
+   ]
   },
   {
    "id": "textvqa/38076",
@@ -6408,7 +9127,21 @@
    "category": "all",
    "pred": "Blobo",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "blobo",
+    "blobo",
+    "blobo",
+    "blobo",
+    "carabina slim",
+    "blobo",
+    "blobo",
+    "blobo",
+    "blobo",
+    "blobo"
+   ]
   },
   {
    "id": "textvqa/34662",
@@ -6416,7 +9149,21 @@
    "category": "all",
    "pred": "Varonita Extra",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "corona",
+    "corona",
+    "corona ",
+    "coronito ",
+    "coronita extra",
+    "coronita",
+    "corona",
+    "beer",
+    "corona extra",
+    "corona"
+   ]
   },
   {
    "id": "textvqa/36481",
@@ -6424,7 +9171,21 @@
    "category": "all",
    "pred": "Digestive aids",
    "score": 0.3333333333333333,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "digestive",
+    "digestive",
+    "digestive aids ",
+    "digestive",
+    "digestive",
+    "digestive",
+    "1:35",
+    "digestive ",
+    "digestive",
+    "digestive"
+   ]
   },
   {
    "id": "textvqa/38122",
@@ -6432,7 +9193,21 @@
    "category": "all",
    "pred": "Command",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "command",
+    "command",
+    "command",
+    "command",
+    "command",
+    "command",
+    "command",
+    "command",
+    "command",
+    "a virgin who can't drive"
+   ]
   },
   {
    "id": "textvqa/34871",
@@ -6440,15 +9215,43 @@
    "category": "all",
    "pred": "Tanamera",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "tanamera",
+    "tanamera",
+    "tanamela",
+    "tanamera",
+    "tanamera",
+    "tanamira",
+    "tanamera",
+    "tanamera",
+    "tanamera",
+    "tanamera"
+   ]
   },
   {
    "id": "textvqa/36313",
    "task": "textvqa",
    "category": "all",
-   "pred": "AUTO",
-   "score": 1.0,
-   "format_ok": true
+   "pred": "AUTEL",
+   "score": 0.0,
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "auto",
+    "auto ",
+    "washington nationals",
+    "auto",
+    "auto",
+    "auto",
+    "auto",
+    "auto",
+    "a",
+    "auto"
+   ]
   },
   {
    "id": "textvqa/37990",
@@ -6456,7 +9259,21 @@
    "category": "all",
    "pred": "Intel NUC",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.6666666666666666,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "nuc5i7ryh ",
+    "intel",
+    "nuc5i7ryh",
+    "nic5i7ryh",
+    "nuc5i7ryh",
+    "nuc",
+    "nuc5i7ryh",
+    "nuc5i7ryh",
+    "nuc5i7ryh",
+    "nuc5i7ryh"
+   ]
   },
   {
    "id": "textvqa/36413",
@@ -6464,7 +9281,21 @@
    "category": "all",
    "pred": "Absinthe",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "absinthe",
+    "absinthe",
+    "absinthe",
+    "thujone",
+    "absinth",
+    "absinthe",
+    "absinthe",
+    "absinthe",
+    "absinthe",
+    "absinthe"
+   ]
   },
   {
    "id": "textvqa/34623",
@@ -6472,7 +9303,21 @@
    "category": "all",
    "pred": "2012",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "2012",
+    "2012",
+    "2012",
+    "2012",
+    "2012",
+    "2012",
+    "2012",
+    "2012",
+    "2012",
+    "2012"
+   ]
   },
   {
    "id": "textvqa/38082",
@@ -6480,15 +9325,43 @@
    "category": "all",
    "pred": "Amazon",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "amazon",
+    "amazon",
+    "amazon",
+    "amazon",
+    "amazon",
+    "amazon.com",
+    "amazon",
+    "amazon.com",
+    "amazon",
+    "amazon"
+   ]
   },
   {
    "id": "textvqa/38080",
    "task": "textvqa",
    "category": "all",
-   "pred": "Emergency exit",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "845-895-2525",
+   "score": 1.0,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "845-895-2525",
+    "845-895-2525 ",
+    "845-895-2525",
+    "845-895-2525",
+    "845-895-2525",
+    "845-895-2525",
+    "845-895-2525",
+    "845-895-2525",
+    "51",
+    "845-895-2525"
+   ]
   },
   {
    "id": "textvqa/38035",
@@ -6496,15 +9369,43 @@
    "category": "all",
    "pred": "Black coffee",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell",
+    "bat out of hell"
+   ]
   },
   {
    "id": "textvqa/37992",
    "task": "textvqa",
    "category": "all",
-   "pred": "Jack",
-   "score": 0.3333333333333333,
-   "format_ok": true
+   "pred": "Number 2",
+   "score": 0.0,
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "40",
+    "40",
+    "40",
+    "jack",
+    "barnes",
+    "40",
+    "jack is 2, barnes is 40",
+    "40",
+    "40",
+    "not a question"
+   ]
   },
   {
    "id": "textvqa/36307",
@@ -6512,7 +9413,21 @@
    "category": "all",
    "pred": "STAINING",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "staining",
+    "staining",
+    "staining",
+    "staining",
+    "unanswerable",
+    "staining",
+    "staining",
+    "staining",
+    "staining",
+    "staining"
+   ]
   },
   {
    "id": "textvqa/34703",
@@ -6520,7 +9435,21 @@
    "category": "all",
    "pred": "Yes",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "answering does not require reading text in the image",
+    "answering does not require reading text in the image",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/38049",
@@ -6528,7 +9457,21 @@
    "category": "all",
    "pred": "88",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "88",
+    "88",
+    "88",
+    "88",
+    "88",
+    "88",
+    "88",
+    "88",
+    "problems of knowledge and freedom",
+    "88"
+   ]
   },
   {
    "id": "textvqa/37959",
@@ -6536,7 +9479,21 @@
    "category": "all",
    "pred": "Cigarette ends",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "contains": 0.6666666666666666,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "cigarette ends",
+    "no butts on the beach",
+    "cigarette butts",
+    "butts",
+    "butts",
+    "butts",
+    "4863 cigarette ends",
+    "cigarette butts",
+    "4863 cigarette ends",
+    "cigarette ends"
+   ]
   },
   {
    "id": "textvqa/36532",
@@ -6544,7 +9501,21 @@
    "category": "all",
    "pred": "2:30",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "12",
+    "12:00",
+    "noon",
+    "12:00",
+    "12:00",
+    "12",
+    "12:00",
+    "12 pm",
+    "12:00",
+    "12:00"
+   ]
   },
   {
    "id": "textvqa/38326",
@@ -6552,23 +9523,65 @@
    "category": "all",
    "pred": "Bergerac Rose",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "rose",
+    "bergerac rose",
+    "rose",
+    "bergerac rose",
+    "bergerac rose",
+    "bergerac rose",
+    "kohacon14",
+    "bergerac rose",
+    "bergerac rose",
+    "bergerac rose"
+   ]
   },
   {
    "id": "textvqa/34638",
    "task": "textvqa",
    "category": "all",
-   "pred": "Blue",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "30",
+   "score": 1.0,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "30"
+   ]
   },
   {
    "id": "textvqa/36398",
    "task": "textvqa",
    "category": "all",
-   "pred": "Steel-reinforced",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "Belt",
+   "score": 1.0,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "belt",
+    "belt",
+    "belt",
+    "belt",
+    "belt",
+    "belt",
+    "belt",
+    "belt",
+    "belt",
+    "belt"
+   ]
   },
   {
    "id": "textvqa/38092",
@@ -6576,7 +9589,21 @@
    "category": "all",
    "pred": "Laffer",
    "score": 0.3333333333333333,
-   "format_ok": true
+   "contains": 0.3333333333333333,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "dr. laffer",
+    "laffer",
+    "dr. laffer",
+    "dr. laffer's",
+    "laffer's",
+    "dr. laffer's",
+    "dr. laffers",
+    "laffers",
+    "dr. laffer's",
+    "dr. laffer´s"
+   ]
   },
   {
    "id": "textvqa/34683",
@@ -6584,7 +9611,21 @@
    "category": "all",
    "pred": "Safeway",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "safeway ",
+    "safeway",
+    "safeway",
+    "safeway",
+    "safeway",
+    "safeway",
+    "safeway",
+    "safeway",
+    "safeway",
+    "calculator"
+   ]
   },
   {
    "id": "textvqa/38183",
@@ -6592,7 +9633,21 @@
    "category": "all",
    "pred": "H",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc"
+   ]
   },
   {
    "id": "textvqa/38134",
@@ -6600,7 +9655,21 @@
    "category": "all",
    "pred": "Yes",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "ues",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/34850",
@@ -6608,7 +9677,21 @@
    "category": "all",
    "pred": "New York",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "new york",
+    "new york",
+    "81",
+    "new youk",
+    "new york city",
+    "new york",
+    "new york city",
+    "new york",
+    "new york",
+    "new york"
+   ]
   },
   {
    "id": "textvqa/36472",
@@ -6616,15 +9699,43 @@
    "category": "all",
    "pred": "McLane",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium",
+    "mclane baseball stadium"
+   ]
   },
   {
    "id": "textvqa/34675",
    "task": "textvqa",
    "category": "all",
-   "pred": "Dewas",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "DEWASA",
+   "score": 1.0,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "dewasa",
+    "dewasa",
+    "dewasa",
+    "dewasa",
+    "alles was du willist",
+    "dewasa",
+    "dewasa",
+    "dewasa",
+    "dewasa",
+    "dewasa"
+   ]
   },
   {
    "id": "textvqa/38267",
@@ -6632,7 +9743,21 @@
    "category": "all",
    "pred": "CBS",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "cbs",
+    "cbs",
+    "cbs",
+    "reebok",
+    "cbs",
+    "cbs",
+    "cbs",
+    "cbs",
+    "cbs",
+    "cbs"
+   ]
   },
   {
    "id": "textvqa/38320",
@@ -6640,15 +9765,43 @@
    "category": "all",
    "pred": "Detour",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "detour",
+    "detour",
+    "detour",
+    "detour",
+    "detour",
+    "detour",
+    "detour",
+    "detour",
+    "detour ",
+    "detour"
+   ]
   },
   {
    "id": "textvqa/38208",
    "task": "textvqa",
    "category": "all",
-   "pred": "KP-52-HH",
-   "score": 0.3333333333333333,
-   "format_ok": true
+   "pred": "KP-52-HN",
+   "score": 0.0,
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "xp-52-hh",
+    "geox",
+    "xp-52-hh",
+    "xp",
+    "xp-52-hh",
+    "xp-52-hh",
+    "kp-52-hh",
+    "xp-52-hh",
+    "xp-52-hh",
+    "xp-52-hh"
+   ]
   },
   {
    "id": "textvqa/34626",
@@ -6656,15 +9809,43 @@
    "category": "all",
    "pred": "Hand wash core",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "warning",
+    "warning",
+    "warning! do not unplug!",
+    "warning",
+    "warning",
+    "smoking",
+    "warning",
+    "warning",
+    "warning",
+    "warning"
+   ]
   },
   {
    "id": "textvqa/34741",
    "task": "textvqa",
    "category": "all",
-   "pred": "Underwood",
-   "score": 0.3333333333333333,
-   "format_ok": true
+   "pred": "Olivetti",
+   "score": 1.0,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "unanswerable",
+    "206",
+    "olivetti",
+    "olivetti underwood",
+    "olivetti underwood",
+    "olivetti",
+    "olivetti",
+    "unanswerable",
+    "marke",
+    "underwood"
+   ]
   },
   {
    "id": "textvqa/36521",
@@ -6672,7 +9853,21 @@
    "category": "all",
    "pred": "Chatter",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "chatter",
+    "chatter",
+    "chatter",
+    "chat",
+    "chatter",
+    "chatter",
+    "a box of chatter",
+    "a box of chatter",
+    "chatter",
+    "chatter"
+   ]
   },
   {
    "id": "textvqa/38165",
@@ -6680,7 +9875,21 @@
    "category": "all",
    "pred": "HB",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "hb",
+    "hb",
+    "hb",
+    "hb",
+    "hb",
+    "hb",
+    "hb",
+    "hb",
+    "hb",
+    "hb"
+   ]
   },
   {
    "id": "textvqa/38263",
@@ -6688,7 +9897,21 @@
    "category": "all",
    "pred": "Flawless",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "flawless",
+    "flawless",
+    "flawless",
+    "flawless",
+    "flawless",
+    "flawless",
+    "flawless skin",
+    "flawless",
+    "flawless",
+    "flawless skin"
+   ]
   },
   {
    "id": "textvqa/36303",
@@ -6696,7 +9919,21 @@
    "category": "all",
    "pred": "22",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22",
+    "22"
+   ]
   },
   {
    "id": "textvqa/36322",
@@ -6704,7 +9941,21 @@
    "category": "all",
    "pred": "Edwards",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "edwards",
+    "edwards",
+    "edwards",
+    "edwards",
+    "edwards",
+    "the dead rabbit",
+    "edwards",
+    "edwards",
+    "gene edwards",
+    "edwards"
+   ]
   },
   {
    "id": "textvqa/38289",
@@ -6712,7 +9963,21 @@
    "category": "all",
    "pred": "Ireland",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "ireland",
+    "ireland",
+    "ireland",
+    "ireland",
+    "ireland",
+    "ireland",
+    "ireland",
+    "irish",
+    "ireland",
+    "the irish"
+   ]
   },
   {
    "id": "textvqa/38089",
@@ -6720,7 +9985,21 @@
    "category": "all",
    "pred": "Yes",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "the thruth about the bp settlement",
+    "yes it is",
+    "matta",
+    "yes",
+    "no",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/34776",
@@ -6728,7 +10007,21 @@
    "category": "all",
    "pred": "Poème",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "dolce vita",
+    "poeme",
+    "poeme",
+    "lancome",
+    "poeme",
+    "poeme",
+    "poeme",
+    "lancome",
+    "poeme",
+    "lancome"
+   ]
   },
   {
    "id": "textvqa/38328",
@@ -6736,7 +10029,21 @@
    "category": "all",
    "pred": "San Luis Water Incident",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "san luis water incident",
+    "san luis water incident",
+    "san luis icp",
+    "unanswerable",
+    "type 3 incident ",
+    "san luis chart",
+    "ic dave",
+    "icp pop",
+    "unanswerable",
+    "san luis water incident"
+   ]
   },
   {
    "id": "textvqa/36377",
@@ -6744,15 +10051,43 @@
    "category": "all",
    "pred": "Manchester Pride Rules",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "our nation's finest...quidditch players",
+    "manchester pride rules",
+    "manchester pride rules",
+    "manchester pride rules",
+    "manchester pride rules",
+    "manchester pride rules",
+    "manchester pride rules",
+    "manchester pride rules",
+    "manchester pride",
+    "manchester pride rules"
+   ]
   },
   {
    "id": "textvqa/34725",
    "task": "textvqa",
    "category": "all",
-   "pred": "Calculator",
+   "pred": "CE",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c",
+    "on/c"
+   ]
   },
   {
    "id": "textvqa/34697",
@@ -6760,7 +10095,21 @@
    "category": "all",
    "pred": "Yamaha",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yamaha",
+    "yamaha",
+    "yamaha",
+    "yamaha",
+    "yahama",
+    "yamaha",
+    "yamaha",
+    "yomoa",
+    "yamaha",
+    "vans"
+   ]
   },
   {
    "id": "textvqa/34644",
@@ -6768,7 +10117,21 @@
    "category": "all",
    "pred": "50",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "50",
+    " 50",
+    "50",
+    "50",
+    "50",
+    "50",
+    "50",
+    "50",
+    "50",
+    "50"
+   ]
   },
   {
    "id": "textvqa/38241",
@@ -6776,15 +10139,43 @@
    "category": "all",
    "pred": "Giessen",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "end of bus lane",
+    "winchester",
+    "winchester",
+    "winchester",
+    "city of winchester",
+    "city of winchester",
+    "winchester",
+    "winchester",
+    "not a question",
+    "winchester"
+   ]
   },
   {
    "id": "textvqa/34613",
    "task": "textvqa",
    "category": "all",
-   "pred": "Herc's",
+   "pred": "Hercos",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "hersheys",
+    "hershey's",
+    "hersheys",
+    "hershey's",
+    "hershey's",
+    "hershey's",
+    "hershey's",
+    "hershey's",
+    "hershey's",
+    "hershey's"
+   ]
   },
   {
    "id": "textvqa/34652",
@@ -6792,7 +10183,21 @@
    "category": "all",
    "pred": "19:00 hs",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "19:00 hs",
+    "19:00 hrs",
+    "19:00 hours",
+    "1900",
+    "19:00",
+    "19:00 hs",
+    "19:00",
+    "19:00",
+    "19:00 hr ",
+    "1900"
+   ]
   },
   {
    "id": "textvqa/34605",
@@ -6800,7 +10205,21 @@
    "category": "all",
    "pred": "Islay",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "bowmore ",
+    "bowmore",
+    "bowmore",
+    "bowmore",
+    "bowmore",
+    "bowmore",
+    "bowmore",
+    "bowmore islay",
+    "dowmore islay",
+    "bowmore islay"
+   ]
   },
   {
    "id": "textvqa/38164",
@@ -6808,7 +10227,21 @@
    "category": "all",
    "pred": "Dark ale",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.3333333333333333,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "dark",
+    "hofbrau dunkel",
+    "hofbrau",
+    "hofbrau",
+    "hofbrau dunkel",
+    "hofbrau",
+    "hofbrau",
+    "hofbrau dunkel",
+    "hofbrau dunkel",
+    "hofbrau dunkel"
+   ]
   },
   {
    "id": "textvqa/34738",
@@ -6816,7 +10249,21 @@
    "category": "all",
    "pred": "Design",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "mojdom",
+    "inspirations",
+    "inspirations",
+    "inspirations",
+    "inspirations",
+    "inspirations",
+    "inspirations",
+    "inspirations",
+    "inspirations ",
+    "volume 2"
+   ]
   },
   {
    "id": "textvqa/37941",
@@ -6824,7 +10271,21 @@
    "category": "all",
    "pred": "Auditorium",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "the auditorium",
+    "auditorium, at night ",
+    "auditorium, wildwood, n.j..",
+    "auditorium ",
+    "auditorium ",
+    "auditorium",
+    "scenario 1: relaying",
+    "auditorium",
+    "auditorium",
+    "audiotorium"
+   ]
   },
   {
    "id": "textvqa/38029",
@@ -6832,7 +10293,21 @@
    "category": "all",
    "pred": "B118",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "118",
+    "b118",
+    "b118",
+    "118",
+    "118",
+    "b118",
+    "b118",
+    "b118",
+    "118",
+    "b118"
+   ]
   },
   {
    "id": "textvqa/36407",
@@ -6840,7 +10315,21 @@
    "category": "all",
    "pred": "Sunliners",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners",
+    "sunliners"
+   ]
   },
   {
    "id": "textvqa/36425",
@@ -6848,7 +10337,21 @@
    "category": "all",
    "pred": "Ctrl",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "alt",
+    "ctrl",
+    "ctrl",
+    "alt",
+    "ctrl",
+    "fn",
+    "fn",
+    "alt",
+    "ctrl",
+    "ctrl"
+   ]
   },
   {
    "id": "textvqa/34640",
@@ -6856,7 +10359,21 @@
    "category": "all",
    "pred": "Wetland",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "the clositers wetland",
+    "the cloisters wetland",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "where does the water come from jesus",
+    "where does water come from?",
+    "the cloisters wetland",
+    "jesus",
+    "the cloisters wetland"
+   ]
   },
   {
    "id": "textvqa/38013",
@@ -6864,7 +10381,21 @@
    "category": "all",
    "pred": "Cats",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "gator",
+    "gators",
+    "gators",
+    "gators",
+    "gators",
+    "gators",
+    "gators",
+    "gators",
+    "gator",
+    "gators"
+   ]
   },
   {
    "id": "textvqa/38059",
@@ -6872,7 +10403,21 @@
    "category": "all",
    "pred": "Bin",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "brute",
+    "brute",
+    "brute",
+    "brute",
+    "brute",
+    "losmocanos.com",
+    "brute",
+    "brute",
+    "brute",
+    "brute"
+   ]
   },
   {
    "id": "textvqa/36350",
@@ -6880,7 +10425,21 @@
    "category": "all",
    "pred": "Benning",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "benringer",
+    "ultra octaver",
+    "behringer",
+    "behringer",
+    "ultra octaver",
+    "benringer",
+    "nehringer",
+    "unanswerable",
+    "behringer",
+    "benringer"
+   ]
   },
   {
    "id": "textvqa/38145",
@@ -6888,7 +10447,21 @@
    "category": "all",
    "pred": "H-mobile",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "htc",
+    "12",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc",
+    "htc"
+   ]
   },
   {
    "id": "textvqa/37981",
@@ -6896,7 +10469,21 @@
    "category": "all",
    "pred": "Rolex",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex",
+    "rolex"
+   ]
   },
   {
    "id": "textvqa/38325",
@@ -6904,7 +10491,21 @@
    "category": "all",
    "pred": "Tow away zone",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "street cleaning",
+    "street cleaning",
+    "street cleaning",
+    "because of street cleaners",
+    "street cleaning",
+    "street cleaning",
+    "street cleaning, you will be towed",
+    "strret cleaning",
+    "street cleaning",
+    "street cleaning"
+   ]
   },
   {
    "id": "textvqa/38276",
@@ -6912,7 +10513,21 @@
    "category": "all",
    "pred": "The Afterlife",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "the afterlife",
+    "the afterlife",
+    "the afterlife and other stories",
+    "1:16",
+    "the afterlife and other stories",
+    "the afterlife and other stories",
+    "the afterlife",
+    "the afterlife and other stories",
+    "the afterlife",
+    "theafterlife"
+   ]
   },
   {
    "id": "textvqa/34849",
@@ -6920,23 +10535,65 @@
    "category": "all",
    "pred": "55",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "59",
+    "59",
+    "59",
+    "59",
+    "59",
+    "59",
+    "59",
+    "59",
+    "59",
+    "59"
+   ]
   },
   {
    "id": "textvqa/36292",
    "task": "textvqa",
    "category": "all",
-   "pred": "Number 12",
+   "pred": "Number 1",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "mirada",
+    "3",
+    "3",
+    "3"
+   ]
   },
   {
    "id": "textvqa/38300",
    "task": "textvqa",
    "category": "all",
-   "pred": "Mini",
+   "pred": "Miniature",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "little",
+    "little",
+    "little",
+    "little printer",
+    "little",
+    "little",
+    "little",
+    "little printer",
+    "little printer",
+    "little"
+   ]
   },
   {
    "id": "textvqa/38120",
@@ -6944,7 +10601,21 @@
    "category": "all",
    "pred": "Clara",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "clara:complete",
+    "ciara",
+    "clara",
+    "clara",
+    "clara",
+    "complete",
+    "complete reference for models",
+    "clara",
+    "person",
+    "height"
+   ]
   },
   {
    "id": "textvqa/36502",
@@ -6952,7 +10623,21 @@
    "category": "all",
    "pred": "7",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "7",
+    "wildcats",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7"
+   ]
   },
   {
    "id": "textvqa/38176",
@@ -6960,7 +10645,21 @@
    "category": "all",
    "pred": "666",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "666",
+    "666 ash",
+    "666",
+    "666ash",
+    "666",
+    "666 ash",
+    "666 ash",
+    "666 ash",
+    "666 ash",
+    "go west"
+   ]
   },
   {
    "id": "textvqa/38112",
@@ -6968,15 +10667,43 @@
    "category": "all",
    "pred": "B",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "g",
+    "g",
+    "h",
+    "h",
+    "g",
+    "g",
+    "g",
+    "g",
+    "g",
+    "g"
+   ]
   },
   {
    "id": "textvqa/36496",
    "task": "textvqa",
    "category": "all",
-   "pred": "8 hours",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "6 hours",
+   "score": 1.0,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "6 hrs",
+    "6 hr",
+    "6hr",
+    "6hr",
+    "6 hr",
+    "6 hours",
+    "6 hours",
+    "6 hr",
+    "6 hours",
+    "6 hr"
+   ]
   },
   {
    "id": "textvqa/34873",
@@ -6984,7 +10711,21 @@
    "category": "all",
    "pred": "Dealing in Desire",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire",
+    "dealing in desire"
+   ]
   },
   {
    "id": "textvqa/34863",
@@ -6992,7 +10733,21 @@
    "category": "all",
    "pred": "Yes",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/38233",
@@ -7000,7 +10755,21 @@
    "category": "all",
    "pred": "No",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "999",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/36540",
@@ -7008,23 +10777,65 @@
    "category": "all",
    "pred": "Yes",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes!",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/36537",
    "task": "textvqa",
    "category": "all",
-   "pred": "Rolandus",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "Rolandinus",
+   "score": 0.3333333333333333,
+   "contains": 0.3333333333333333,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "rolandinus exemplum",
+    "rolandinus exemplum",
+    "rolandinus exemplum ",
+    "rolandinus eremplum.",
+    "rolandinus exemplum",
+    "rolandinus exemplum",
+    "kolandinue eremplum",
+    "rolandinus",
+    "rolandinus exemplum",
+    "rolandinus exemplum"
+   ]
   },
   {
    "id": "textvqa/38090",
    "task": "textvqa",
    "category": "all",
-   "pred": "Alki Recreation Center",
-   "score": 1.0,
-   "format_ok": true
+   "pred": "Alki Recreation",
+   "score": 0.0,
+   "contains": 0.3333333333333333,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "alki recreation center",
+    "alki recreation center",
+    "alki rec center",
+    "alki recreation center",
+    "alki recreation center",
+    "alki recreation center",
+    "alki",
+    "alki rec center",
+    "alki recreation center",
+    "alki recreation center"
+   ]
   },
   {
    "id": "textvqa/34846",
@@ -7032,15 +10843,43 @@
    "category": "all",
    "pred": "1",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ]
   },
   {
    "id": "textvqa/34900",
    "task": "textvqa",
    "category": "all",
-   "pred": "11:25",
+   "pred": "12:25",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "10:10",
+    "10:10",
+    "10:10",
+    "10:10",
+    "9:10",
+    "10:10",
+    "10:10",
+    "10:10",
+    "10:10",
+    "10:10"
+   ]
   },
   {
    "id": "textvqa/38054",
@@ -7048,7 +10887,21 @@
    "category": "all",
    "pred": "No",
    "score": 0.3333333333333333,
-   "format_ok": true
+   "contains": 0.3333333333333333,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "yes",
+    "ywa",
+    "yes",
+    "no",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
   },
   {
    "id": "textvqa/34700",
@@ -7056,15 +10909,43 @@
    "category": "all",
    "pred": "Budweiser",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "7:27",
+    "8:28",
+    "8:28",
+    "8:29",
+    "8:28 pm ",
+    "8:28",
+    "8:30",
+    "8:28",
+    "7:28",
+    "8:28"
+   ]
   },
   {
    "id": "textvqa/36381",
    "task": "textvqa",
    "category": "all",
-   "pred": "Devass",
+   "pred": "Devissa",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "4.8%",
+    "4.8%",
+    "11:37",
+    "4.8%",
+    "devassa",
+    "4.8%",
+    "4.0",
+    "4.5",
+    "4.8%",
+    "4%"
+   ]
   },
   {
    "id": "textvqa/34872",
@@ -7072,15 +10953,43 @@
    "category": "all",
    "pred": "Kimberly Kay Hoang",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "kimberly kay hoang",
+    "kimberly kay hoang",
+    "kimberly kay hoang",
+    "kimberly kay hoant",
+    "kimberly kay hoang",
+    "kimberly kay hoang",
+    "kimberely kay hoang",
+    "kimberly kay hoang",
+    "kimberly kay hoang",
+    "kimberly kay hoang"
+   ]
   },
   {
    "id": "textvqa/38246",
    "task": "textvqa",
    "category": "all",
-   "pred": "Virgin",
+   "pred": "Virginia",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome",
+    "awesome"
+   ]
   },
   {
    "id": "textvqa/34824",
@@ -7088,7 +10997,21 @@
    "category": "all",
    "pred": "Adidas",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "uno",
+    "aldo",
+    "uniqlo",
+    "aldo",
+    "aldo",
+    "aldo",
+    "aldo",
+    "aldo",
+    "aldo",
+    "aldo"
+   ]
   },
   {
    "id": "textvqa/36486",
@@ -7096,7 +11019,21 @@
    "category": "all",
    "pred": "Citizen",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen",
+    "citizen"
+   ]
   },
   {
    "id": "textvqa/38095",
@@ -7104,23 +11041,65 @@
    "category": "all",
    "pred": "Weyerbacher",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "weyerbacher",
+    "weyerbacher",
+    "weyerbacher",
+    "wayerbacher",
+    "weyerbacher",
+    "weyerbacher",
+    "corn ale",
+    "vitamin water",
+    "hippie chic ",
+    "weyerbacher"
+   ]
   },
   {
    "id": "textvqa/34781",
    "task": "textvqa",
    "category": "all",
-   "pred": "GEICO",
+   "pred": "Geico",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "geico",
+    "geico",
+    "geico",
+    "geico",
+    "390",
+    "geico",
+    "geico",
+    "geico ",
+    "geico",
+    "geico"
+   ]
   },
   {
    "id": "textvqa/34748",
    "task": "textvqa",
    "category": "all",
-   "pred": "Core values",
+   "pred": "Core Values",
    "score": 0.6666666666666666,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "core",
+    "core",
+    "core",
+    "core values",
+    "core",
+    "core values",
+    "core",
+    "core",
+    "core",
+    "core"
+   ]
   },
   {
    "id": "textvqa/34724",
@@ -7128,7 +11107,21 @@
    "category": "all",
    "pred": "Pen",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "m",
+    "off",
+    "off"
+   ]
   },
   {
    "id": "textvqa/37999",
@@ -7136,7 +11129,21 @@
    "category": "all",
    "pred": "29",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "29",
+    "rays",
+    "29",
+    "29",
+    "29",
+    "29",
+    "29",
+    "29",
+    "29",
+    "29"
+   ]
   },
   {
    "id": "textvqa/36290",
@@ -7144,7 +11151,21 @@
    "category": "all",
    "pred": "Wii",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "wii",
+    "wii",
+    "wii",
+    "wii",
+    "wii remote jacket",
+    "wii",
+    "wii",
+    "wii",
+    "wii remote",
+    "wii"
+   ]
   },
   {
    "id": "textvqa/36285",
@@ -7152,7 +11173,21 @@
    "category": "all",
    "pred": "Roost",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "roost",
+    "roost",
+    "roost",
+    "roost",
+    "roost",
+    "roost",
+    "topsy's roost ",
+    "roost",
+    "roost",
+    "roost"
+   ]
   },
   {
    "id": "textvqa/36557",
@@ -7160,7 +11195,21 @@
    "category": "all",
    "pred": "X",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "x",
+    "x",
+    "x",
+    "x",
+    "coleman's",
+    "x",
+    "x",
+    "x",
+    "x",
+    "x"
+   ]
   },
   {
    "id": "textvqa/38296",
@@ -7168,7 +11217,21 @@
    "category": "all",
    "pred": "Karen",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "karen",
+    "karen",
+    "karen",
+    "karen",
+    "kar",
+    "karen",
+    "karen",
+    "karen ",
+    "karen",
+    "karen"
+   ]
   },
   {
    "id": "textvqa/34770",
@@ -7176,15 +11239,43 @@
    "category": "all",
    "pred": "Samsung",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung",
+    "samsung"
+   ]
   },
   {
    "id": "textvqa/38131",
    "task": "textvqa",
    "category": "all",
-   "pred": "Belgian beer",
+   "pred": "Belgian ales",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "beer",
+    "beer bottles",
+    "beer",
+    "beer",
+    "beer",
+    "beer",
+    "beer",
+    "beer",
+    "beer",
+    "beer"
+   ]
   },
   {
    "id": "textvqa/38292",
@@ -7192,7 +11283,21 @@
    "category": "all",
    "pred": "Ice pack",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "tv",
+    "television",
+    "tv",
+    "tv",
+    "tv",
+    "tv",
+    "tv",
+    "tv",
+    "tv",
+    "tv"
+   ]
   },
   {
    "id": "textvqa/38323",
@@ -7200,7 +11305,21 @@
    "category": "all",
    "pred": "Hello",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "hello",
+    "hello",
+    "hello",
+    "hello",
+    "hello",
+    "hello",
+    "hello",
+    "hello",
+    "hello",
+    "hello"
+   ]
   },
   {
    "id": "textvqa/34642",
@@ -7208,7 +11327,21 @@
    "category": "all",
    "pred": "57859",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "57859",
+    "57859",
+    "57859 ",
+    "57859",
+    "57859",
+    "57859",
+    "unanswerable",
+    "3",
+    "57859",
+    "46531"
+   ]
   },
   {
    "id": "textvqa/34667",
@@ -7216,15 +11349,43 @@
    "category": "all",
    "pred": "Marvel",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel",
+    "marvel"
+   ]
   },
   {
    "id": "textvqa/36360",
    "task": "textvqa",
    "category": "all",
-   "pred": "Vanilla",
-   "score": 0.0,
-   "format_ok": true
+   "pred": "Chocolate Cookie",
+   "score": 1.0,
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie",
+    "chocolate cookie"
+   ]
   },
   {
    "id": "textvqa/34702",
@@ -7232,7 +11393,21 @@
    "category": "all",
    "pred": "018",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "018 399 5551",
+    "018 399 5551",
+    "0183995551",
+    "018-319-5551",
+    "0183995551",
+    "018 399 5551",
+    "018 399 5551",
+    "0183000200",
+    "018 399 5551",
+    "018 399 5551"
+   ]
   },
   {
    "id": "textvqa/36330",
@@ -7240,7 +11415,21 @@
    "category": "all",
    "pred": "9",
    "score": 1.0,
-   "format_ok": true
+   "contains": 1.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9 ",
+    "9",
+    "9",
+    "9"
+   ]
   },
   {
    "id": "textvqa/34734",
@@ -7248,7 +11437,21 @@
    "category": "all",
    "pred": "Going out",
    "score": 0.0,
-   "format_ok": true
+   "contains": 0.0,
+   "short": true,
+   "format_ok": true,
+   "answers": [
+    "blogs",
+    "blogs",
+    "london underground",
+    "blogs",
+    "london-underground.blogspot.com",
+    "blogs",
+    "london underground",
+    "blogs",
+    "blogs",
+    "blogs"
+   ]
   }
  ]
 }

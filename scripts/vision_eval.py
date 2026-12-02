@@ -34,6 +34,16 @@ scripts/recover.py saved for that run and merges it after pruning, e.g.
     python scripts/vision_eval.py --adapter_root adapters/<model> --configs width_0.2+proportional_4000_kd0.5
 
 --rescore re-scores TextVQA in existing outputs from their stored predictions (no model, no generation).
+
+Round 3 options:
+  --calib image   width pruning calibrated on images: Flickr30k photos with a caption written by the dense model
+                  (cached in checkpoints/calib/; output in results/vision_image/). Ignores the chat recipes.
+  --text_eval     also score the 1,000-question text suite on the same pruned model, GPU and dtype, into
+                  results/eval_t4<_calib>/<model>/<tag>.json (run_eval.py's format); a config whose vision output
+                  exists is then only text-scored.
+  --semi_cpu      2:4 with the masks computed on the CPU (same masks as semistructured.prune); fallback for the 8B
+                  model split over two GPUs, where the GPU version hit an illegal memory access.
+Each config can be run in its own process (one --configs entry per call) so that GPU memory is fully released.
 """
 import argparse
 import dataclasses
