@@ -392,6 +392,15 @@ def rescore(args, out_dir):
             f"short {tv.get('short')}")
 
 
+def safe_text_eval(model, tok, args, cfg, source, text_dir, needed):
+    if not needed:
+        return
+    try:
+        text_eval(model, tok, args, cfg, source, text_dir)
+    except Exception as e:  # e.g. lm_eval missing for IFEval scoring: report it, keep the other configs going
+        log(f"  WARNING: text suite failed for {cfg}: {type(e).__name__}: {e}")
+
+
 def text_eval(model, tok, args, cfg, source, text_dir):
     """The group's 1,000-question text suite on this pruned model, in run_eval.py's format, so text and vision kept
     come from the same GPU and dtype (the group's results/eval/ runs are bf16 on a 4090)."""
@@ -492,9 +501,8 @@ def main():
                "n_per_task": args.n, "max_image_size": args.max_image_size, **summary(model)}
         if run:
             row["recovery"] = {"setting": base, "run": run}
-        if need_text(cfg):
-            text_eval(model, tok, args, cfg, source, text_dir)
         if not need_vision(cfg):
+            safe_text_eval(model, tok, args, cfg, source, text_dir, need_text(cfg))
             del model
             gc.collect()
             torch.cuda.empty_cache()
@@ -533,6 +541,7 @@ def main():
         row.update(scores=scores, minutes=round((time.time() - t0) / 60, 1), items=records)
         (out_dir / f"{cfg}.json").write_text(json.dumps(row, indent=1, ensure_ascii=False), encoding="utf-8")
         log(f"[{cfg}] " + "  ".join(f"{t} {s['acc']:.3f}" for t, s in scores.items()) + f"  ({row['minutes']} min)")
+        safe_text_eval(model, tok, args, cfg, source, text_dir, need_text(cfg))  # after vision: never costs it
         del model
         gc.collect()
         torch.cuda.empty_cache()
