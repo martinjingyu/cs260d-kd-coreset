@@ -5,7 +5,7 @@ Owner: Yidian Chen. Code: `scripts/vision_eval.py`, `scripts/vision_compare.py`,
 Compute: Kaggle 2x T4 (16 GB each, fp16, about 30 GPU-hours a week). Runs are eval only; no training on Kaggle.
 
 **Status (Dec 2).** P1, P2 and P3 are done; the write-up with all results is `docs/vision.md`. P4: the image-text
-calibration ablation (3B, width 20 / 30%) and the 8B 2:4 rerun are running (round 3); Gemma 4 is not planned.
+calibration ablation (3B, width 20 / 30%) and the 8B 2:4 rerun are done (round 3); Gemma 4 is not planned.
 The sections below are the plan as written on Dec 1.
 
 ## Done (Dec 1)

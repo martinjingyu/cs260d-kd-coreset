@@ -13,3 +13,4 @@ Kept = of the questions the dense model gets right, the share the run still gets
 | depth_0.1 | 71 | 77 [74–80] | 95 | 72 | 65 | 74 | 89 |
 | depth_0.2 | 43 | 46 [43–49] | 74 | 49 | 16 | 52 | 29 |
 | depth_0.3 | 21 | 33 [30–36] | 62 | 35 | 1 | 18 | 10 |
+| 24 | 33 | 63 [59–66] | 91 | 49 | 48 | 56 | 89 |

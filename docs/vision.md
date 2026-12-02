@@ -16,10 +16,11 @@ calibration and 8B 2:4). Results: `results/vision/<model>/`, `results/vision/sum
   Mistral language model. Only the language model is pruned, with the group's 7 settings (`GRID`: width 20 / 30 / 40%,
   depth 10 / 20 / 30%, 2:4) and chat calibration. The vision encoder and projector stay dense.
 - **Same pruned models as the text study.** 8B uses the group's recipes (the `.pt` for width 30%, the JSON copies in
-  `results/pruning/` otherwise, with the FLAP bias recomputed on the same calibration data). 3B width 20% uses the `.pt`
-  that recovery was trained on; the other 3B settings were re-pruned on Kaggle with the group's code. WikiText-2
-  perplexity matches `results/pruning/` within 0.2% for every 8B setting and within 2.4% for 3B (width 30%: 29.8 vs.
-  29.1; 2:4: 149.7 vs. 152.6; all others within 0.6%).
+  `results/pruning/` otherwise, with the FLAP bias recomputed on the same calibration data; 2:4, whose masks the JSON
+  does not store, was pruned again with the group's code). 3B width 20% uses the `.pt` that recovery was trained on;
+  the other 3B settings were re-pruned on Kaggle with the group's code. WikiText-2 perplexity matches
+  `results/pruning/` within 0.6% for every 8B setting (within 0.2% except 2:4: 21.29 vs. 21.42) and within 2.4% for
+  3B (width 30%: 29.8 vs. 29.1; 2:4: 149.7 vs. 152.6; all others within 0.6%).
 - **Three image tasks, 300 questions each** (fixed random subsets, seed 0; images capped at 1,024 px):
 
   | task | what it tests | answer | scored by |
@@ -56,10 +57,10 @@ calibration and 8B 2:4). Results: `results/vision/<model>/`, `results/vision/sum
 | depth 10% | 55 | 57 [54, 61] | 71 | 77 [74, 80] |
 | depth 20% | 23 | 31 [28, 35] | 43 | 46 [43, 49] |
 | depth 30% | skipped | 28 [25, 30] | 21 | 33 [30, 36] |
-| 2:4 | 16 | 31 [28, 33] | 33 | round 3 |
+| 2:4 | 16 | 31 [28, 33] | 33 | 63 [59, 66] |
 
 Width pruning keeps 20-31 points more vision than text on 3B and 11-23 on 8B. Depth pruning hits both about equally
-at 10-20% (2-8 points apart); only at 8B depth 30% (12) and 3B 2:4 (15) does vision again keep clearly more.
+at 10-20% (2-8 points apart); at depth 30% (8B: 12) and under 2:4 (3B: 15, 8B: 30) vision again keeps clearly more.
 Perplexity again says little: 3B depth 10% has the lowest perplexity of any pruned 3B setting (10.0) yet keeps less
 vision (57) than width 30% (67, perplexity 29.8).
 
@@ -128,9 +129,31 @@ decision were not broken by language-model pruning in the first place.
 
 ### 6. Calibrating the pruning with images
 
-Round 3, in progress: 3B width 20% and 30% pruned with image-text calibration (128 Flickr30k photos, disjoint from
-the evaluation images, with a caption written by the dense model) instead of the group's chat-text calibration; text
-and vision both scored on the T4.
+The text study found that the calibration text decides much of what pruning keeps (C4 vs. chat). Here 3B was
+width-pruned again with image-text calibration: 128 Flickr30k photos (disjoint from the evaluation images), each with a
+caption written by the dense model in its chat template (`--calib image`). Text and vision were both scored on the Kaggle T4 for this comparison
+(`results/eval_t4*/`, `results/vision_image/`); the chat-calibrated models keep 57 and 35 of their text there, within
+1 point of the group's 4090 runs (56 and 36), so the two setups agree.
+
+![calibration](../results/figures/vision_4_calibration.png)
+
+| setting | calibration | text kept | vision kept | POPE | MMBench | TextVQA | TextVQA ≤ 4 words |
+|---|---|---|---|---|---|---|---|
+| width 20% | chat | 57 [53, 62] | 84 [81, 86] | 92 | 89 | 71 | 100 |
+| | image-text | 41 [38, 44] | 84 [81, 87] | 97 | 86 | 69 | 99 |
+| width 30% | chat | 35 [32, 39] | 67 [63, 70] | 83 | 72 | 44 | 99 |
+| | image-text | 26 [23, 29] | 65 [62, 68] | 96 | 72 | 28 | 68 |
+
+Paired intervals of image − chat: text -21 to -12 (width 20%) and -14 to -6 (30%); vision -3 to +3 and -5 to +2;
+TextVQA -9 to +5 and -23 to -9.
+
+- **Mean vision kept does not change**, but its content moves: POPE rises (97 and 96 against 92 and 83).
+- **Text and reading pay for it**: text kept falls by 16 and 9 points, TextVQA by 16 points at width 30%, where a
+  third of the answers also stop being short (68% of four words or fewer, against 99%). Perplexity is worse at 30%
+  (44.2 vs. 29.8) and slightly better at 20% (18.5 vs. 19.8).
+- **Reading.** Calibration decides which channels count as important. Photos with captions favor what object
+  recognition uses and give up what the language side needs, the same trade as C4 text against chat in the text
+  study. Calibrating on images does not protect vision; it protects one part of it at the cost of text.
 
 ## Limitations
 

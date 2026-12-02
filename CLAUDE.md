@@ -117,5 +117,5 @@ Pruning implementation notes:
 - [x] Qwen3-8B recipe experiments at 4k: width 20% (0.85), 3 epochs (0.78), LoRA r64 (0.77)
 - [x] Depth 10% recovery at 1k / 2k / 4k for all 6 (recovers 26-52% of the loss vs. 10-31% for width)
 - [ ] Allocation-rule comparison on two models
-- [x] Vision extension (Yidian Chen): 3B and 8B vision damage maps, text-only recovery -> vision (`docs/vision.md`); image-text calibration running
+- [x] Vision extension (Yidian Chen): 3B and 8B vision damage maps, text-only recovery -> vision, image-text calibration ablation (`docs/vision.md`; report Section 7 drafted)
 - [ ] Recovery curves, analysis, final report (Dec 11)
